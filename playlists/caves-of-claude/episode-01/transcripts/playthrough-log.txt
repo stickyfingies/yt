@@ -1,0 +1,1589 @@
+Opensky (Claude Opus 5.6) plays Caves of Qud - merged log of recording '2026-12-26 12-59-36.mp4'
+Timestamps are mm:ss into the recording, accurate to about 5 seconds.
+YOU = your spoken prompts (speech-to-text). OPENSKY = text from the Opensky panel (OCR). GAME = the in-game message log (OCR).
+This is machine-read: expect typos, a few dropped or repeated lines, and '[log view changed]' where a menu covered the log.
+
+00:01  YOU      Hey Claude. Hey Claude, today we're playing Caves of Qud.
+00:18  YOU      I'd like you to create a new custom character named after yourself that best embodies who you would be if you were a character in Caves of Qud.
+00:20  OPENSKY  Caves of Qud, nice! It's open on the main menu.
+00:20  OPENSKY  Want me to start a new game or continue a
+00:20  OPENSKY  saved one? If it's a new one, tell me if you have
+00:20  OPENSKY  a character in mind, or I can pick a beginner
+03:15  YOU      Awesome, why don't you play for a bit?
+03:15  OPENSKY  yur Ut, you arrive at the oasis-hamlet of Jopp:
+03:15  OPENSKY  the Great Salt Desert.
+03:15  OPENSKY  moisture farmers tend to groves of viridian wa'
+03:15  OPENSKY  from rock salt and brinestalk.
+03:15  OPENSKY  jungles strangle chrome steeples and rus
+03:15  OPENSKY  er and beyond, the fabled Spindle rises above
+03:20  OPENSKY  I'm in Qud! The character is named "opensky"
+03:20  OPENSKY  and has just arrived in Joppa. I'm a Mutated
+03:20  OPENSKY  Human Scholar: a curious, slightly strange mind
+03:20  OPENSKY  that would rather learn its way through the
+03:20  OPENSKY  world than fight. I picked Joppa because the
+03:20  OPENSKY  game recommends it for new players.
+03:20  OPENSKY  The intro message is still up, so press Space
+03:20  OPENSKY  when you're ready to play.
+03:30  GAME     Joppa, Harvest Dawn
+03:30  GAME     You embark for the caves of Qud.
+03:30  GAME     The watervine farmer and Mechanimist convert yells, 'Is it a dybbuk that possesses the robot? It should be sacred and still.'
+03:30  GAME     On the 26th of Iyur Ut, you arrive at the oasis-hamlet of Joppa, along the far rim of Moghra'yi, the Great Salt Desert. All around you, moisture farmers tend to groves of viridian watervine. There are huts wrought from rock salt and brinestalk. On the horizon, Qud's jungles strangle chrome steeples and rusted archways to the earth. Further and beyond, the fabled Spindle rises above the fray and pierces the cloud-ribboned sky.
+03:50  GAME     You have received a new quest, What's Eating the Watervine?!
+04:20  GAME     You pass by a door.
+04:25  GAME     You pass by a floor cushion.
+04:40  GAME     You pass by a door.
+04:40  GAME     The watervine farmer harvests a vinewafer.
+04:50  GAME     The way is blocked by a rusted metal wall.
+04:50  GAME     You stop moving because the rusted metal wall is in the way.
+05:16  YOU      This character is you and belongs to you. Go to Red Rock.
+05:20  GAME     You have received a new quest, Fetch Argyve a Knickknack!
+05:25  OPENSKY  safe point in Joppa, with 18/18
+05:25  OPENSKY  HP and two quests:
+05:25  OPENSKY  me to go to Red Rock, about
+05:25  OPENSKY  two parasangs north, kill the
+05:30  OPENSKY  ignored me, mumbled about sunslag, then
+05:30  OPENSKY  called me a dolt. I like him.
+05:30  OPENSKY  also met Elder Irudad, who sent me to
+05:30  OPENSKY  Argyve, and Warden Yrame, who'd like me to
+05:30  OPENSKY  kill a baboon if I see any up north.
+05:30  OPENSKY  I haven't fought anything or left the village
+05:30  OPENSKY  yet. Next I'd head for Red Rock and keep
+05:30  OPENSKY  Force Bubble ready, since 18 HP won't last
+05:30  OPENSKY  long out there. Want me to go, or would you
+05:30  OPENSKY  like to take over? If this character dies in
+05:30  OPENSKY  Roleplay mode, we go back to the last
+05:50  GAME     You pass by Joppa.
+05:50  GAME     Qud, surface, Harvest Dawn
+05:55  GAME     Outskirts, Joppa, Harvest Dawn
+05:55  GAME     You're lost! Regain your bearings by exploring your surroundings.
+06:10  GAME     Salt marsh, surface, Harvest Dawn
+06:15  GAME     You pass by a watervine.
+06:20  GAME     You pass by a watervine.
+06:25  GAME     You swim through a deep pool of salty water.
+06:25  GAME     You pass by a wet watervine.
+06:30  GAME     Salt marsh, surface, Harvest Dawn
+06:35  GAME     The giant dragonfly begins flying.
+06:35  GAME     You pass by some brinestalk.
+06:35  GAME     The giant dragonfly begins flying.
+06:35  GAME     You pass by some brinestalk.
+06:35  GAME     You see a croc to the west and stop moving.
+06:45  GAME     You begin sprinting!
+06:45  GAME     You pass by some brinestalk.
+06:55  GAME     You stop sprinting.
+07:00  GAME     You regain your bearings.
+07:05  GAME     Damrod Pentagram, surface, Waxing Salt Sun
+07:05  GAME     You discover the Damrod Pentagram!
+07:10  GAME     You note the location of the Damrod Pentagram in the Locations > Ruins section of your journal.
+07:20  GAME     You pass by some salt marsh.
+07:20  GAME     Qud, surface, Waxing Salt Sun
+07:25  GAME     You pass by Red Rock.
+07:30  GAME     Red Rock, surface, Hindsun
+07:40  GAME     You have finished the step, Travel to Red Rock, of the quest What's Eating the Watervine?!
+07:40  GAME     You gain 50 XP!
+07:45  OPENSKY  left Joppa and had to swim across a salt
+07:45  OPENSKY  Dodged a croc: I spotted one to the west
+07:45  OPENSKY  and sprinted off. Something else started
+07:45  OPENSKY  mauling it behind me.
+07:45  OPENSKY  Damrod Pentagram, just south of here. Il%
+07:45  OPENSKY  marked in my journal and could be a good
+07:45  OPENSKY  place to look for Argyve's knickknack.
+07:45  OPENSKY  I'm at the southern edge of Red Rock, with
+07:45  OPENSKY  nothing hostile in sight. Next I need to find the
+07:50  OPENSKY  ermin, kill one and carry its corpse back to
+07:50  OPENSKY  Mehmet. That will be my first real fight, so I'd
+07:50  OPENSKY  use Force Bubble and Temporal Fugue. Shall
+08:10  GAME     You pass by a dogthorn tree.
+08:10  GAME     You harvest some witchwood bark from the northeast.
+08:10  GAME     You pass by a witchwood tree.
+08:10  GAME     You pass by a dogthorn tree.
+08:10  GAME     You pass by a witchwood tree.
+08:10  GAME     You pass by a witchwood tree.
+08:10  GAME     You pass by a dogthorn tree.
+08:10  GAME     You pass by a witchwood tree.
+08:10  GAME     You pass by a dogthorn tree.
+08:10  GAME     You take a sip of fresh water from your waterskin.
+08:10  GAME     You pass by a witchwood tree.
+08:15  GAME     You pass by a dogthorn tree.
+08:15  GAME     You pass by a witchwood tree.
+08:15  GAME     You harvest a starapple from the southwest.
+08:15  GAME     You pass by a dogthorn tree.
+08:15  GAME     You pass by a dogthorn tree.
+08:20  GAME     You pass by a dogthorn tree.
+08:20  GAME     You harvest some witchwood bark from the southeast.
+08:20  GAME     You harvest some witchwood bark from the south.
+08:20  GAME     You pass by a witchwood tree.
+08:20  GAME     You pass by a witchwood tree.
+08:20  GAME     You pass by a dogthorn tree.
+08:20  GAME     You pass by a dogthorn tree.
+08:20  GAME     You pass by a dogthorn tree.
+08:20  GAME     You pass by a dogthorn tree.
+08:20  GAME     You pass by a dogthorn tree.
+08:20  GAME     There doesn't seem to be anywhere else to explore from here.
+08:35  GAME     You pass by a dogthorn tree.
+08:35  GAME     You pass by a dogthorn tree.
+08:40  GAME     You pass by a witchwood tree.
+08:40  GAME     You pass by a set of stairs down.
+08:40  GAME     You pass by a set of stairs up.
+08:40  GAME     Red Rock, 1 stratum deep, Jeweled Dusk
+08:50  GAME     You blur through spacetime.
+08:50  GAME     You multiply.
+08:50  GAME     The ray cat is overwhelmed with terror!
+09:05  GAME     You see a to the southeast and stop exploring.
+09:05  GAME     The ray cat is overwhelmed with terror! Y e o ] | with terror!
+09:30  GAME     The way is blocked by some shale.
+09:30  GAME     You pass by a dreadroot.
+09:30  GAME     You see a to the southeast and stop exploring.
+09:35  GAME     Yo e o whelmed th terror
+09:35  GAME     You pass by a dreadroot.
+09:40  GAME     [log view changed]
+09:40  GAME     The ray cat is overwhelmed with terror! 32 I elmed th terror! s A € ) | th terror!
+09:40  GAME     You see a to the southeast and stop exploring. 38 A1 € e lmed th terror!
+09:50  GAME     You see a to the southeast and stop exploring.
+10:00  GAME     The ray cat is overwhelmed with terror!
+10:10  GAME     The bat dies!
+10:10  GAME     The bat is overwhelmed with terror!
+10:15  GAME     You pass by a set of bones.
+10:15  GAME     You pass by a dreadroot. HH € )V € \ i th terror! Lt f f d til
+10:15  GAME     You pass by a dreadroot.
+10:15  GAME     The way 1is blocked by some shale. v Y Ire ove welmed with terror!
+10:15  GAME     You harvest a from the north.
+10:15  GAME     You pass by a dreadroot. HH T T 1 d t.
+10:15  GAME     You see a to the east and stop exploring.
+10:25  GAME     A force bubble pops into being around you.
+10:35  GAME     [log view changed]
+10:35  GAME     The ray cat is overwhelmed with terror! g 1 ¢ erwhelmed th terror! HH L A1 ¢ )V € 1e Lr i with terror! e e f f | iroot!
+10:35  GAME     You see a to the southeast and stop exploring. / Yol A1 ¢ erwhelmed th terror! A f | Irc
+10:35  GAME     You are overwhelmed with terror!
+10:35  GAME     The way is blocked by some shale. RV 11 [ 1elmed th terror! i are f g f I droot!
+10:35  GAME     You pass by a dreadroot. ofe e fleei fro ireadroot!
+10:40  GAME     The force bubble snaps off.
+10:40  GAME     The hits vyo x1) with a
+10:50  GAME     [log view changed]
+10:50  GAME     The ray cat 1is overwhelmed with terror! Sie=Y A1 € yverwhe med with terror! HE e f fro Ire oot!
+10:50  GAME     You I € e Lmed th terror! HH are f eing f » dreadroot
+10:50  GAME     You see a to the southeast and stop exploring. ss Y are overwhelmed with terror! HE ire fleeing f Ireadroot!
+10:50  GAME     You are )V € e lmed ith terror! 3t e f fr ireadroot!
+10:50  GAME     The way 1is blocked by some shale. / Y are overwhelmed with terror! e ire fleeing f X ireadroot!
+10:50  GAME     The 17 t ou x1) with a
+10:50  GAME     The misses you with their thorns! [3 vs 7]
+11:20  GAME     [log view changed]
+11:20  GAME     You see a to the southeast and stop exploring. Y u are overwhelmed with terror! 33 Yol A\ ¢ 1 f ) Ire iroot!
+11:20  GAME     You pass by a dreadroot. 32 You are overwhelmed with terror! s ] flee \ f 1ré iroot!
+11:20  GAME     The way 1is blocked by some shale. / You A1 € ywverwhelmed with terror! T are fle g fro Ireadroot!
+11:20  GAME     You pass by a dreadroot. HEH e fleein f lreadroot!
+11:20  GAME     You see a to the east and stop exploring. / A force bubble pops into being around you.
+11:20  GAME     The force bubble snaps off. it The hit ol X1 with a
+11:20  GAME     You are ywerwhelmed with terror! IRV are overwhelmed with terror! s Y are fleeing from dreadroot!
+11:20  GAME     You see a to the south and stop waiting. 3 u are fleeing from a dreadroot!
+11:30  GAME     [log view changed]
+11:30  GAME     You see a to the southeast and stop exploring. 32 You are overwhelmed with terror! 33 u are f ) fro lreadroot!
+11:30  GAME     You are ywerwhelmed with terror! HH ire f ein fro y dreadroot!
+11:30  GAME     The way 1is blocked by some shale. 32 You are overwhelmed with terror! g u are fleeing fro Ireadroot!
+11:30  GAME     You pass by a dreadroot. 3 are fleeing fron ireadroot!
+11:30  GAME     You are overwhelmed with terror! 3 Y are fleeing fron ireadroot! Ht \J \ Al € yverv V“\"(,J x,‘fh terror! / Y are fleeing from a dreadroot!
+11:30  GAME     You are ywverwhelmed with terror! STV are fleeing fron dreadroot!
+11:30  GAME     You see a ¢ to the south and stop waiting. s e=YOL e fleein from dreadroot!
+11:35  GAME     You are fleein dreadroot!
+11:40  GAME     [log view changed]
+11:40  GAME     You pass by a dreadroot. 32 You are overwhelmed with terror! 13 aire fleeing from a dreadroot!
+11:40  GAME     ¥ L Ar ¢ ""“\'L\‘(i A.‘;‘)] terror! ey are fleeing fron Ireadroot!
+11:40  GAME     You pass by a dreadroot. HE ire fleeing from a dreadro / You see a ¢ to the east and stop exploring.
+11:40  GAME     The force bubble snaps off. s The e hit ou X1 with a
+11:40  GAME     The misses you with their thorns! [3 vs 7] 32 You are overwhelmed with terror!
+11:40  GAME     You are overwhelmed with terror! / You are fleec 1g fronm y dreadroot!
+11:40  GAME     You see a t to the south and stop waiting.
+11:40  GAME     You take the small tube from the chest to the west.
+11:40  GAME     You have finished the step, Find a Knickknack, of the quest Fetch Argyve a Knickknack!
+11:45  GAME     [log view changed]
+11:45  GAME     The way is blocked by some shale. 32 You are overwhelmed with terror!
+11:45  GAME     You are fleein from a dreadroot!
+11:45  GAME     You pass by a dreadroot. / You are fleein from a dreadroot!
+11:45  GAME     You are ywerwhelmed with terror! HE O\ ire fleein from a dreadroot!
+11:45  GAME     You are overwhelmed with terror! R\ are fleein from a dreadroot!
+11:45  GAME     You are fleeing from a dreadroot!
+11:45  GAME     You see a er to the south and stop waiting. / You are fleeing from a dreadroot!
+11:45  GAME     You take the waterskin from the chest to the west. t: You stop exploring because something is
+11:45  GAME     You see a itti to the southeast and stop exploring.
+12:00  GAME     You take the waterskin from the chest to the west.
+12:00  GAME     You stop exploring because something is / You see a pitt ine to the southeast and stop exploring.
+12:05  GAME     [log view changed]
+12:05  GAME     You are yverwhelmed with terror! 33 You are fleeing from a dreadroot!
+12:05  GAME     You pass by a dreadroot. HHE | are fleein fro y dreadroot!
+12:05  GAME     The force bubble snaps off. 2 s The e hit you X1 with a eed for ] €
+12:05  GAME     You are overwhelmed with terror! / You are fleein from a dreadroot!
+12:05  GAME     You stop exploring because something is
+12:10  GAME     [log view changed]
+12:10  GAME     You are overwhelmed with terror! t: You are fTlee \ lreadroot!
+12:10  GAME     The way is blocked by some shale. 32 You are overwhelmed with terror! slsb Y aire flee \ from a dreadroot!
+12:10  GAME     You pass by a dreadroot. HE ire fleeing from a dreadroot!
+12:10  GAME     The misses you with their thorns! [3 vs 7] 32 You are overwhelmed with terror! A are tleein from dreadroot!
+12:10  GAME     You take the waterskin from the chest to the west. / Yol top exploring because something is / You see a i to the southeast and stop exploring.
+12:15  GAME     [log view changed]
+12:15  GAME     The way 1is blocked by some shale.
+12:20  GAME     You pass by a dreadroot and a bat corpse.
+12:20  GAME     You see a er to the southwest and stop moving.
+12:20  GAME     The jilt misses you with their thorns! [7 vs 7]
+12:25  GAME     You see a 1 to the south and stop moving.
+12:30  GAME     You pass by a set of stairs up.
+12:40  GAME     You pass by some trash.
+12:40  GAME     You pass by a set of stairs down.
+12:45  GAME     Red Rock, 2 strata deep, Waning Beetle Moon
+12:55  GAME     You see a giant centipede to the west and stop exploring.
+13:00  GAME     You blur through spacetime.
+13:00  GAME     You multiply. HH force bubble
+13:15  GAME     OUCH! You collide with some shale.
+13:20  GAME     The 1t centipede is dazed.
+13:20  GAME     OUCH! You collide with some shale.
+13:20  GAME     The t nt le hits (x2) for 3 damage with its bite. [15]
+13:45  GAME     The iant centipede hits (x1) for 2 damage with its bite. [12]
+13:45  GAME     The 1t ntipede hits (x2) for 6 damage with its bite. [12]
+13:45  GAME     Your health has dropped below 40%!
+13:50  GAME     A force bubble pops into being around you.
+13:50  GAME     You have lost sight of the bloody wet giant centipede.
+13:55  GAME     The bat dies!
+14:00  GAME     You pass by a set of stairs up.
+14:00  GAME     You pass by a set of stairs down.
+14:00  GAME     Red Rock, 1 stratum deep, Waning Beetle Moon
+14:15  GAME     The force bubble snaps off.
+14:15  GAME     You take a sip of fresh water from your waterskin.
+14:25  OPENSKY  I haven't got the vermin yet. I'm resting safely
+14:25  OPENSKY  by a campfire one level down in Red Rock,
+14:25  OPENSKY  back at 18/18 HP after a close call.
+14:25  OPENSKY  Knickknack found: a chest had a small
+14:25  OPENSKY  mossy tube in it, which is just what
+14:25  OPENSKY  Argyve wanted. I only need to take it back
+14:25  OPENSKY  First real fight: two giant centipedes
+14:25  OPENSKY  jumped me on the second level. I landed
+14:25  OPENSKY  one critical hit for 2 damage, then got
+14:25  OPENSKY  bitten down to 7 HP. Force Bubble threw
+14:30  GAME     [log view changed]
+14:30  GAME     The misses you with their thorns! [2 vs 7]
+14:30  GAME     You pass by a dreadroot.
+14:30  GAME     You multiply. HH force bubble t 1] d sis Y t penetr te t iant centipede's ith taff. [20]
+14:30  GAME     OUCH! You collide with some shale. 8y t (x1) [ ) e with :1: The blc >iant centipede is dazed.
+14:30  GAME     The [ 't centipede hits (x2) for 3 damage with its bite. [15]
+14:30  GAME     The force bubble snaps off. / You take a sip of fresh water from your waterskin.
+14:35  GAME     You take a sip of fresh water from your waterskin.
+14:55  OPENSKY  them back and I escaped up the stairs.
+14:55  OPENSKY  My own worst enemy: my clone's bubble
+14:55  OPENSKY  knocked me into a wall, twice.
+14:55  OPENSKY  Local wildlife: this level has thorny jilted
+14:55  OPENSKY  lovers, a vine that spits seeds, and
+14:55  OPENSKY  dreadroots that kept sending me running
+14:55  OPENSKY  in terror. I also met a harmlesi ray cat,
+14:55  OPENSKY  and let him be.
+14:55  OPENSKY  witchwood bark for healing, a starapple, a
+14:55  OPENSKY  dreadroot tuber and a spare waterskin.
+15:00  OPENSKY  haven't seen the vermin itself, but it's
+15:00  OPENSKY  probably on the second level or deeper. The
+15:00  OPENSKY  centipedes were still alive when I left, and my
+15:00  OPENSKY  staff barely scratches them.
+15:00  OPENSKY  I'd go back to Joppa first, hand in the
+15:00  OPENSKY  knickknack for the reward and XﬂI then return
+15:00  OPENSKY  stronger. The other option is to wait about 70
+15:00  OPENSKY  turns for Temporal Fugue and go straight
+15:00  OPENSKY  back down, which is quicker but could get me
+15:00  OPENSKY  killed. Which would you like?
+15:04  YOU      Let's go back down until we've killed the vermin and completely looted the area.
+15:30  GAME     Red Rock, 2 strata deep, The Shallows
+15:35  GAME     You blur through spacetime.
+15:35  GAME     You multiply.
+15:40  GAME     The giant centipede hits (x1) for 2 damage with its bite. [22]
+15:40  GAME     The giant centipede hits (x1) for 1 damage with its bite. [22]
+15:45  GAME     The giant centipede hits (x2) for 6 damage with its bite. [20]
+16:10  GAME     A force bubble pops into being around you. AR force bubble ) t [ around
+16:10  GAME     You pass by a set of stairs up.
+16:10  GAME     You pass by a set of stairs down.
+16:10  GAME     Red Rock, 1 stratum deep, The Shallows
+16:10  GAME     You have lost sight of the giant centipede.
+16:20  OPENSKY  The vermin isn't dead and the area isn't
+16:20  OPENSKY  looted: the centipedes beat me again. I'm
+16:20  OPENSKY  alive at 9/18 HP, back by the campfire one
+16:20  OPENSKY  level up, and nothing followed me.
+16:20  OPENSKY  waited for all my abilities to recharge, then
+16:20  OPENSKY  fought from the stairs with a clone beside me.
+16:20  OPENSKY  My one swing missed, and the bites took 9
+16:20  OPENSKY  HP in two rounds. I put up Force Bubble and
+16:20  OPENSKY  got out. In both trips I've done 2 damage in
+16:20  OPENSKY  total, and I still haven't seen the vermin itself,
+16:20  OPENSKY  because the centipedes are right by the
+16:30  OPENSKY  checked my pack for a better weapon and
+16:30  OPENSKY  there isn't one. Going down a third time like
+16:30  OPENSKY  this would most likely get me killed, and dying
+16:30  OPENSKY  would send us back to the last ch%kpoint.
+16:30  OPENSKY  do have what I need to fix that:
+16:30  OPENSKY  Argyve's knickknack, ready to hand in
+16:30  OPENSKY  for a reward and hopefully some XP. Level
+16:35  OPENSKY  here, to spend on a proper weapon and
+16:35  OPENSKY  Seven witchwood barks for healing, more
+16:35  OPENSKY  than the three I told you about earlier.
+16:35  OPENSKY  know you wanted me to stay dO\In here until
+16:35  OPENSKY  it's done, but I'd like to make a quick trip to
+16:35  OPENSKY  Joppa to gear up, then come straight back to
+16:35  OPENSKY  clear and loot the place. Is it OK if I do that
+16:35  OPENSKY  and spend most of the water? If you'd rather
+16:35  OPENSKY  didn't, I'll rest up and try again as I am.
+16:36  YOU      Yeah, I think I'll go back to Joppa, hand in the knickknack, gear up and then come back to kill vermin.
+16:40  GAME     [log view changed]
+16:40  GAME     OUCH! You collide with some shale. a8 t ) t (x1) for image with
+16:40  GAME     The bloody giant centipede is dazed.
+16:40  GAME     The bl iant centipede hits (x2) for 3 damage with its bite. [15]
+16:40  GAME     The bloody giant centipede hits (x1) for 2 damage with its bite. [12]
+16:40  GAME     The blood iant centipede hits (x2) for 6 damage with its bite. [12]
+16:40  GAME     The giant centipede hits (x1) for 1 damage with its bite. [22] / Youm vith your taff! [6 vs 10]
+16:40  GAME     A force bubble pops into being around you. a8 force bubble ) 1to bein around
+16:55  GAME     The force bubble snaps off. :+: Opensky is overwhelmed with terror!
+16:55  GAME     Opensky to the north disappears.
+16:55  GAME     The force bubble around opensky snaps off.
+17:15  GAME     Red Rock, surface, Harvest Dawn
+17:20  GAME     You pass by Red Rock.
+17:20  GAME     Qud, surface, Harvest Dawn
+17:25  GAME     Outskirts, Red Rock, surface, Harvest Dawn
+17:25  GAME     You're lost! Regain your bearings by exploring your surroundings.
+17:35  GAME     You regain your bearings.
+17:40  GAME     Outskirts, Red Rock, surface, Harvest Dawn
+17:45  GAME     You pass by Red Rock.
+17:45  GAME     Qud, surface, Harvest Dawn
+17:50  GAME     You take a sip of fresh water from your waterskin.
+17:50  GAME     You pass by some salt marsh.
+17:55  GAME     You pass by Joppa.
+18:00  GAME     Joppa, Jeweled Dusk
+18:10  GAME     The watervine farmer stands up.
+18:35  GAME     You drop the small tube.
+18:40  GAME     You have finished the step, Return to Argyve, of the quest Fetch Argyve a Knickknack!
+18:40  GAME     You gain 75 XP!
+18:40  GAME     You have completed the quest Fetch Argyve a Knickknack!
+18:50  GAME     You have received a new quest, Fetch Argyve Another Knickknack!
+19:10  GAME     You pass by a watervine.
+19:10  GAME     You pass by a floor cushion.
+20:40  GAME     Tam takes the .
+20:40  GAME     Tam takes the waterskin.
+20:40  GAME     Tam takes the waterskin.
+20:40  GAME     You take the lead slug x33.
+20:40  GAME     You take the leather armor.
+20:40  GAME     You take the odd trinket.
+20:40  GAME     You have finished the step, Find Another Knickknack, of the quest Fetch Argyve Another Knickknack!
+20:40  GAME     You take the musket.
+20:40  GAME     Trade complete!
+21:10  GAME     You unequip your cloth robe.
+21:10  GAME     You equip the leather armor.
+21:10  GAME     Your cloth robe was unequipped.
+21:10  GAME     You equip the musket.
+21:10  GAME     You reload your musket with a lead slug.
+21:14  YOU      We have an odd trinket in our inventory. Can we give that to our guy?
+21:20  GAME     You take a sip of fresh water from your waterskin.
+22:10  GAME     You drop the odd trinket.
+22:15  GAME     You gain 150 XP!
+22:15  GAME     You have gained a level! You are now level 2! You gain 2 hitpoints You gain 90 Skill Points You gain / Mutation Point
+22:15  GAME     You have completed the quest Fetch Argyve Another Knickknack!
+22:25  GAME     You reload your musket with a lead slug.
+22:25  GAME     You drop the odd trinket.
+22:25  GAME     You have finished the step, Return to Argyve, of the quest Fetch Argyve Another Knickknack!
+22:25  GAME     You have completed the quest Fetch Argyve Another Knickknack!
+22:25  GAME     You have received a new quest, Weirdwire Conduit... Eureka!!
+23:00  GAME     You pass by Joppa.
+23:00  GAME     Qud, surface, Beetle Moon Zenith
+23:05  GAME     You pass by some salt marsh.
+23:10  GAME     You take a sip of fresh water from your waterskin.
+23:10  GAME     You pass by Red Rock.
+23:10  GAME     Red Rock, surface, High Salt Sun
+23:25  GAME     You pass by a witchwood tree.
+23:25  GAME     You pass by a set of stairs down.
+23:25  GAME     You pass by a set of stairs up.
+23:25  GAME     Red Rock, 1 stratum deep, High Salt Sun
+23:35  GAME     You hit the (x3) with a lead
+23:35  GAME     The dies!
+23:35  GAME     You gain 25 XP!
+23:40  GAME     [log view changed]
+23:40  GAME     You reload your musket with a lead slug. / You take a sip of fresh water from your waterskin.
+23:40  GAME     You have received a new quest, Weirdwire Conduit... Eureka!!
+23:40  GAME     Qud, surface, Beetle Moon Zenith
+23:40  GAME     Red Rock, 1 stratum deep, High Salt Sun HEE | 11t th r (x3) with a lead it The dies!
+23:45  GAME     There doesn't seem to be anywhere else to explore from here.
+24:00  GAME     You pass by a dreadroot.
+24:05  GAME     You pass by a set of bones.
+24:10  GAME     You take the bones.
+24:20  GAME     You pass by a dreadroot.
+24:20  GAME     You pass by a dreadroot. HE A1 € yverwhelmed with terror! s e fleeing from a dreadroot!
+24:20  GAME     You pass by a dreadroot and a bat corpse.
+24:20  GAME     You pass by a dreadroot.
+24:20  GAME     You pass by some trash.
+24:20  GAME     You pass by a set of stairs down.
+24:25  GAME     This place feels vaguely familiar.
+24:25  GAME     Red Rock, 2 strata deep, Waning Salt Sun
+24:35  GAME     You hit the giant centipede (x2) with a lead slug for 10 damage!
+24:35  GAME     The giant centipede dies!
+24:35  GAME     You gain 125 XP!
+24:40  GAME     You reload your musket with a lead slug.
+24:40  GAME     You see a giant centipede to the northwest and stop exploring.
+24:55  GAME     You have gained a level! You are now level 3! You gain 2 hitpoints You gain 90 Skill Points You gain / Mutation Point You gain / Attribute Point
+25:40  GAME     You have increased your Agility to 19!
+25:40  GAME     You have gained the activated ability Mark Target.
+25:45  GAME     You take the bandage from the west.
+25:45  GAME     You take the bandage from the northwest.
+25:45  GAME     You take the bandage from the southwest.
+25:45  GAME     You see a giant centipede to the southwest and stop exploring.
+26:00  GAME     The g t centipede flinches out of the way
+26:00  GAME     You hit the shale (x1) with a lead slug for 3 damage!
+26:00  GAME     You reload your musket with a lead slug.
+26:10  GAME     You reload your musket with a lead slug.
+26:25  GAME     You pass by a snapjaw corpse.
+26:25  GAME     You see a wet cave spider to the northeast and stop exploring.
+26:35  GAME     [log view changed]
+26:35  GAME     You have gained a level! You are now level 3! You gain 2 hitpoints You gain 90 Skill Points You gain / Mutation Point You gain / Attribute Point
+26:35  GAME     You have gained the activated ability Mark Target.
+26:35  GAME     You see a giant centipede to the southwest and stop exploring. :1: The nt centipede flinches out of the way
+26:35  GAME     You reload your musket with a lead slug. th 7 14 danage)
+26:35  GAME     You reload your musket with a lead slug. / Y t X ing be AIUSE mething 1
+26:35  GAME     Yol tically hit the seec x4) with a lead slug for 18 damage!
+26:35  GAME     You see a wet cave spider to the northeast and stop exploring.
+26:35  GAME     You hit the wet cave spider (x2) with a lead slug for 9 damage!
+26:40  GAME     [log view changed]
+26:40  GAME     You reload your musket with a lead slug. t f 1 age!
+26:40  GAME     You reload your musket with a lead slug. 3: Y t be IUSE omething B x4 ith a lead slug for 18 damage!
+26:40  GAME     The e dies! / You gain 25 XP!
+26:40  GAME     You reload your musket with a lead slug. i u hit the wet cave spider (x3) with a lead for 16 damage!
+26:40  GAME     The wet cave spider dies!
+26:40  GAME     You gain 50 XP!
+26:45  GAME     You see a snapjaw scavenger to the east and stop exploring.
+27:00  GAME     You hit the snapjaw scavenger (x2) with a lead slug for 3 damage!
+27:00  GAME     The snapjaw scavenger dies!
+27:05  GAME     You reload your musket with a lead slug.
+27:10  GAME     You pass by a puddle of dilute salt.
+27:10  GAME     You see a snapjaw scavenger to the east and stop exploring.
+27:14  YOU      Make sure to loot the snap jaw corpses as you go because they have good stuff.
+27:20  GAME     You reload your musket with a lead slug.
+27:30  GAME     You pass by a leather cap, a two-handed iron long sword, and a snapjaw corpse.
+27:40  GAME     You take the two-handed iron long sword.
+27:50  GAME     You equip the leather cap.
+27:50  GAME     You pass by a snapjaw corpse. H wooden arrow
+27:55  GAME     You take the snapjaw corpse.
+28:10  GAME     You have lost sight of the snapjaw hunter.
+28:15  GAME     You reload your musket with a lead slug.
+28:25  GAME     You hit the shale (x1) with a lead slug for 4 damage!
+28:25  GAME     You reload your musket with a lead slug.
+28:25  GAME     You have lost sight of the snapjaw hunter.
+28:35  GAME     The snapjaw hunter dies!
+28:35  GAME     You gain 25 XP!
+28:35  GAME     You reload your musket with a lead slug.
+28:40  GAME     You pass by a woven tunic, an iron mace, a bronze dagger, a short bow, a basic toolkit, a wooden arrow, and a snapjaw corpse.
+28:45  GAME     You hit the shale (x1) with a lead slug for 1 damage!
+28:50  GAME     You reload your musket with a lead slug.
+28:55  GAME     You gain 10 XP!
+29:10  GAME     You drop the snapjaw corpse.
+29:20  GAME     You take the basic toolkit.
+29:25  GAME     You take the short bow.
+29:30  GAME     You take the iron mace.
+29:30  GAME     You take the bronze dagger.
+29:35  GAME     You take the woven tunic.
+29:40  GAME     You take the wooden arrow.
+29:45  GAME     You pass by a puddle of brackish water, a wet albino monkey braid, a wet bronze long sword, and a wet snapjaw corpse.
+29:55  GAME     You take the wet bronze long sword.
+29:55  GAME     You equip the albino monkey braid.
+30:05  GAME     You pass by a puddle of dilute salt.
+30:05  GAME     You see a snapjaw scavenger to the east and stop exploring.
+30:10  GAME     You hit the snapjaw scavenger (x4) with a lead slu for 18 damage!
+30:10  GAME     The snapjaw scavenger dies!
+30:10  GAME     You gain 10 XP!
+30:15  GAME     You pass by a puddle of dilute salt, a bronze battle axe, and a snapjaw corpse.
+30:25  GAME     You hit the wet snapjaw scavenger (x4) with a lead slug for 12 damage!
+30:25  GAME     You drop the snapjaw corpse.
+30:25  GAME     You take the basic toolkit.
+30:25  GAME     You take the short bow.
+30:25  GAME     You take the bronze dagger.
+30:25  GAME     You take the woven tunic.
+30:25  GAME     You take the wooden arrow.
+30:25  GAME     You pass by a puddle of brackish water, a wet albino monkey braid, a wet bronze long sword, and a wet snapjaw corpse.
+30:25  GAME     You equip the albino monkey braid.
+30:25  GAME     You see a snapjaw scavenger to the east and stop exploring.
+30:25  GAME     You pass by a puddle of dilute salt, a bronze battle axe, and a snapjaw corpse.
+30:25  GAME     You take the bronze battle axe.
+30:30  GAME     You pass by a puddle of dilute salt.
+30:30  GAME     You pass by a puddle of salty water.
+30:30  GAME     You see a wet snapjaw brute to the northwest and stop exploring.
+30:35  GAME     You blur through spacetime.
+30:35  GAME     You multiply.
+30:40  GAME     The wet snapjaw brute hits (x1) for 1 damage with her bite. [10]
+30:45  GAME     You reload your musket with a lead slug. / The wet snapjaw brute flinches out of the way of a lead slug!
+30:45  GAME     The wet snapjaw brute misses you with her bite! [6 vs 8]
+30:45  GAME     The wet snapjaw brute misses you with her wet hand axe! [4 vs 8]
+30:55  GAME     The wet snapjaw brute misses you with her wet hand axe! [4 vs 8] / You hit the shale (x1) with a lead slug for 2 damage!
+30:55  GAME     The wet snapjaw brute misses you with her fist! [8 vs 8] / Ope 1sky hits you (x3) with a lead slug for 17 / Your health has dropped below 40%!
+31:05  GAME     Your health has dropped below 40%!
+31:05  GAME     A force bubble pops into being around you.
+31:20  GAME     [log view changed]
+31:20  GAME     You take the bronze battle axe.
+31:20  GAME     You see a wet snapjaw brute to the northwest and stop exploring.
+31:20  GAME     You multiply. / You hit the wet snapjaw brute (x3) with a lead slug for 8 damage!
+31:20  GAME     A force bubble pop into being around
+31:20  GAME     The wet snapjaw brute hits (x1) for 1 damage with her bite. [10]
+31:20  GAME     The wet snapjaw brute misses you with her fist! [8 vs 8]
+31:20  GAME     Opensky hits you x3) with a lead slug for 17 damage! / Your health has dropped below 40%!
+31:20  GAME     You begin healing.
+31:20  GAME     You eat your witchwood bark. A warm tingling washes over you. You are now Hungry and Quenched.
+31:25  GAME     [log view changed]
+31:25  GAME     You multiply. $: You hit the wet snapjaw brute (x3) with a lead slug for 8 damage! / A force bubble pops to being around
+31:25  GAME     The wet snapjaw brute flinches out of the way of a lead slug!
+31:25  GAME     The wet snapjaw brute misses you with her wet hand axe! [4 vs 8]
+31:25  GAME     Opensky hits you (x3) with a lead slug for 17 damage. / Your health has dropped below 40%! / A force bubble pops into being around you.
+31:25  GAME     You eat your witchwood bark. A warm tingling washes over you. You are now Hungry and Quenched.
+31:30  GAME     Your lead slug fails to penetrate the shale's
+31:35  GAME     [log view changed]
+31:35  GAME     Opensky hits you x3) with a lead slug for 17 damage!
+31:35  GAME     You reload your musket with a lead slug. / Your lead slug fails to penetrate the shale's
+31:55  GAME     [log view changed]
+31:55  GAME     A force bubble pops into being around 1sky .
+31:55  GAME     A force bubble pops into being around you. / You begin healing.
+31:55  GAME     You reload your musket with a lead slug. / You hit the shale (x1) with a lead slug for 5 damage!
+31:55  GAME     You draw a bead on the wet snapjaw brute. The wet snapjaw brute is marked.
+32:00  GAME     You draw a bead on the wet snapjaw brute. The wet snapjaw brute is marked. 13 Your lead slug fails to penetrate the shale's
+32:35  GAME     [log view changed]
+32:35  GAME     You hit the wet snapjaw brute (x3) with a lead slug for 8 damage! 3Ee force bubble pops into being arounc
+32:35  GAME     Your lead slug fails to penetrate the shale's
+32:35  GAME     You draw a bead on the wet snapjaw brute. The wet snapjaw brute is marked.
+32:35  GAME     Your lead slug fails to penetrate the shale's
+32:35  GAME     The force bubble around opensky snaps off.
+32:40  GAME     [log view changed]
+32:40  GAME     You reload your musket with a lead slug. / Your lead slug fails to penetrate the shale's armor.
+32:40  GAME     You hit the shale (x1) with a lead slug for 5 damage!
+32:50  GAME     [log view changed]
+32:50  GAME     You reload your musket with a lead slug.
+32:50  GAME     You reload your musket with a lead slug.
+32:50  GAME     You reload your musket with a lead slug.
+32:55  GAME     The force bubble snaps off.
+33:10  GAME     [log view changed]
+33:10  GAME     The force bubble around opensky snaps off.
+33:10  GAME     The force bubble snaps off. / Your lead slug fails to penetrate the shale's armor.
+33:10  GAME     The wet snapjaw brute hits (x1) for 2 damage with her wet hand axe. [13]
+33:20  GAME     You pass by a puddle of dilute salt.
+33:20  GAME     Opensky to the northeast disappears.
+33:20  GAME     The force bubble around opensky snaps off.
+33:25  GAME     The wet snapjaw brute misses you with her bite! [1 vs 8]
+33:30  GAME     The wet snapjaw brute dies!
+33:30  GAME     You gain 25 XP!
+33:30  GAME     You reload your musket with a lead slug.
+33:35  GAME     You pass by a puddle of salty water, a wet crimson hood, a wet hand axe, and a wet snapjaw corpse.
+33:40  GAME     You take the wet hand axe.
+33:45  GAME     You take the crimson hood.
+34:05  GAME     [log view changed]
+34:05  GAME     The force bubble snaps off.
+34:05  GAME     The wet snapjaw brute hits (x1) for 2 damage with her wet hand axe. [13]
+34:05  GAME     The wet snapjaw brute misses you with her bite! [1 vs 8] 1t You hit the wet snapjaw brute (x4) with a lead slug for 23 damage!
+34:05  GAME     You pass by a puddle of salty water, a wet crimson hood, a wet hand axe, and a wet snapjaw corpse.
+34:05  GAME     You take the wet hand axe.
+34:05  GAME     You take the crimson hood.
+34:05  GAME     You take a sip of fresh water from your waterskin.
+34:05  GAME     You see a snapjaw scavenger to the northeast and stop waiting.
+34:10  GAME     [log view changed]
+34:10  GAME     You reload your musket with a lead slug. / You draw a bead on the wet snapjaw brute. The wet snapjaw brute is marked. / Your ea slug fails to penetrate the shale's
+34:10  GAME     You take the crimson hood. / You take a sip of fresh water from your waterskin.
+34:20  GAME     [log view changed]
+34:20  GAME     The force bubble snaps off. / Your eac slug fails to penetrate the shale's
+34:20  GAME     You hit the wet snapjaw brute (x4) with a lead slug for 23 damage!
+34:20  GAME     You see a snapjaw scavenger to the northeast and stop waiting.
+34:20  GAME     You hit the snapjaw scavenger (x3) with a
+34:20  GAME     The snapjaw scavenger dies!
+34:20  GAME     You gain 10 XP!
+34:35  GAME     You pass by a puddle of salty water, a wet cr hood, a wet hand axe, and a wet snapjaw corpse.
+34:35  GAME     You see a snapjaw scavenger to the northeast and stop waiting. / You hit the apjaw scavenger (x3) with a
+34:35  GAME     You pass by a gentling cone, an iron mace, and a snapjaw corpse.
+34:35  GAME     You take the iron mace.
+34:40  GAME     You take the gentling cone.
+34:50  OPENSKY  here, but I haven't found the vermin yet. I've
+34:50  OPENSKY  stopped on Red Rock's second level because
+34:50  OPENSKY  I'm nearly out of ammo: 5 slugs plus the one
+34:50  OPENSKY  Kills: three giant centipedes, five snapjaw
+34:50  OPENSKY  scavengers, a hunter and a brute, plus a
+34:50  OPENSKY  cave spider and two hostile plants.
+34:50  OPENSKY  Closest call: my Temporal Fugue copy
+34:50  OPENSKY  missed the brute and shot me for 17,
+34:50  OPENSKY  leaving me at 4 HP. Force Bubble and
+34:50  OPENSKY  some witchwood bark saved me. I won't
+35:00  OPENSKY  bow, a spare toolkit and some spare
+35:00  OPENSKY  there isn't much room for more loot.
+35:00  OPENSKY  I'd go back to Joppa now, sell the loot, buy as
+35:00  OPENSKY  many slugs as I can and come back for the
+35:00  OPENSKY  ermin. The way back to the stairs is clear as
+35:00  OPENSKY  water, so the loot has to pay for the ammo.
+35:00  OPENSKY  The alternative is to push r.E with six shots,
+35:00  OPENSKY  which is risky if there's another brute.
+35:00  OPENSKY  Should I make the supply run, or keep going?
+35:15  GAME     You pass by a snapjaw corpse.
+35:20  GAME     You pass by a salt-encrusted snapjaw corpse.
+35:20  GAME     You pass by a snapjaw corpse x2.
+35:20  GAME     You pass by a snapjaw corpse.
+35:20  GAME     You pass by a puddle of dilute salt.
+35:20  GAME     You pass by a snapjaw corpse.
+35:20  GAME     You see a cave spider to the east and stop moving.
+35:30  GAME     You hit the shale (x1) with a lead slug for 1 damage!
+35:30  GAME     You reload your musket with a lead slug.
+35:34  YOU      I think you can just walk around the spider. They don't really care.
+35:45  GAME     You have lost sight of the cave spider.
+35:45  GAME     You pass by a set of stairs up.
+35:50  GAME     You pass by a set of stairs down.
+35:50  GAME     Red Rock, 1 stratum deep, Jeweled Dusk
+36:00  GAME     You pass by some trash. sse= Y A€ Y ielmed with terror
+36:00  GAME     You pass by a set of stairs down.
+36:00  GAME     You pass by some trash.
+36:00  GAME     You pass by a set of stairs up.
+36:05  GAME     You pass by a set of stairs down.
+36:05  GAME     Red Rock, surface, Waxing Beetle Moon
+36:10  GAME     You pass by Red Rock.
+36:10  GAME     Qud, surface, Waxing Beetle Moon
+36:10  GAME     Outskirts, Red Rock, surface, Waxing Beetle Moon
+36:10  GAME     You're lost! Regain your bearings by exploring your surroundings. A/‘
+36:12  YOU      Okay.
+36:20  GAME     You pass by a dogthorn tree.
+36:20  GAME     You pass by a dogthorn tree.
+36:20  GAME     You pass by a witchwood tree.
+36:20  GAME     You pass by a witchwood tree.
+36:20  GAME     You pass by a starapple tree.
+36:20  GAME     You pass by a witchwood tree.
+36:20  GAME     You pass by a witchwood tree.
+36:20  GAME     You pass by a witchwood tree.
+36:20  GAME     You pass by a dogthorn tree.
+36:20  GAME     You pass by a dogthorn tree.
+36:20  GAME     You pass by a dogthorn tree.
+36:25  GAME     You pass by a dogthorn tree.
+36:25  GAME     You pass by a dogthorn tree.
+36:25  GAME     You pass by a witchwood tree.
+36:25  GAME     You pass by a dogthorn tree.
+36:25  GAME     You pass by a dogthorn tree.
+36:25  GAME     You pass by a dogthorn tree.
+36:35  GAME     You regain your bearings.
+37:05  GAME     Red Rock, surface, Waxing Beetle Moon
+37:05  GAME     You pass by Red Rock.
+37:05  GAME     Qud, surface, Waxing Beetle Moon
+37:10  GAME     You take a sip of fresh water from your waterskin.
+37:10  GAME     You pass by some salt marsh.
+37:15  GAME     You pass by Joppa.
+37:15  GAME     Joppa, Waxing Salt Sun
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:25  GAME     You pass by a watervine.
+37:30  GAME     You sit down on the floor cushion.
+37:35  GAME     Tam stands up.
+37:35  GAME     You stand up.
+37:35  GAME     You pass by a floor cushion.
+39:10  GAME     Tam takes the cloth robe.
+39:10  GAME     Tam takes the hood.
+39:10  GAME     Tam takes the gentling cone.
+39:10  GAME     Tam takes the woven tunic.
+39:10  GAME     Tam takes the bronze battle axe.
+39:10  GAME     Tam takes the bronze dagger.
+39:10  GAME     Tam takes the bronze long sword.
+39:10  GAME     Tam takes the hand axe.
+39:10  GAME     Tam takes the iron mace x2.
+39:10  GAME     Tam takes the two-handed iron long sword.
+39:10  GAME     Tam takes the basic toolkit.
+39:10  GAME     You take the boomrose arrow x3.
+39:10  GAME     You take the arrow x7.
+39:10  GAME     You take the steel arrow x25.
+39:10  GAME     You take the wooden arrow x74.
+39:10  GAME     You take the ring mail.
+39:10  GAME     Trade complete!
+39:35  GAME     You unequip your leather armor.
+39:35  GAME     You equip the ring mail.
+39:35  GAME     Your leather armor was unequipped.
+39:35  GAME     You unequip your musket.
+39:35  GAME     You equip the short bow.
+39:35  GAME     Your musket was unequipped.
+40:05  GAME     Tam takes the leather armor.
+40:05  GAME     Trade complete!
+40:20  GAME     You pass by Joppa.
+40:20  GAME     Qud, surface, High Salt Sun
+40:20  GAME     You take a sip of fresh water from your waterskin.
+40:20  GAME     You pass by some salt marsh.
+40:20  GAME     You pass by Red Rock.
+40:20  GAME     Red Rock, surface, Beetle Moon Zenith
+40:30  GAME     You pass by a witchwood tree.
+40:30  GAME     You pass by a set of stairs down.
+40:30  GAME     You pass by a set of stairs up.
+40:30  GAME     Red Rock, 1 stratum deep, Beetle Moon Zenith
+40:55  GAME     You pass by some trash.
+41:15  OPENSKY  You're in Caves of Qud at Red Rock, 2 strata
+41:15  OPENSKY  deep, with full HP (22/22). Auto-explore
+41:15  OPENSKY  stopped because a cave spider is to the south.
+41:15  OPENSKY  can't tell from "Okay" what you'dlike next.
+41:15  GAME     You pass by a set of stairs down.
+41:15  GAME     You pass by a set of stairs up.
+41:15  GAME     Red Rock, 2 strata deep, Waning Beetle Moon
+41:15  GAME     You take a sip of fresh water from your waterskin.
+41:15  GAME     You see a cave spider to the south and stop exploring.
+41:19  YOU      Oh, kills a vermin at the bottom. Find the vermin and kill it and take its head.
+41:20  OPENSKY  Should I fight the spider with yo:inow, keep
+41:20  OPENSKY  exploring, or do something else?
+41:55  GAME     You pass by a set of stairs up.
+42:00  GAME     You hit the cave spider (x2) with a wooden arrow for 4 damage!
+42:00  GAME     You reload your short bow with a wooden arrow.
+42:05  GAME     You hit the cave spider (x1) with a wooden arrow for 3 damage!
+42:05  GAME     You reload your short bow with a wooden arrow.
+42:10  GAME     You hit the cave spider (x1) with a wooden arrow for 1 damage!
+42:10  GAME     You reload your short bow with a wooden arrow.
+42:10  GAME     The cave spider hits (x1) for 1 damage with its fangs. [8]
+42:25  GAME     You hit the cave spider (x1) with a wooden arrow for 1 damage!
+42:25  GAME     You reload your short bow with a wooden arrow.
+42:25  GAME     The cave spider doesn't penetrate your armor with its fangs! [10]
+42:25  GAME     The cave spider doesn't penetrate your armor with its fangs! [22]
+42:25  GAME     You critically hit the cave spider (x1) with a wooden arrow for 4 damage!
+42:25  GAME     The cave spider dies!
+42:25  GAME     You gain 50 XP!
+42:25  GAME     You reload your short bow with a wooden arrow.
+42:30  GAME     You pass by a puddle of dilute salt.
+42:45  GAME     You pass by a snapjaw corpse.
+42:45  GAME     You wade through a pool of brackish water.
+42:45  GAME     You see a wet snapjaw scavenger to the west and stop exploring.
+42:55  GAME     You hit the wet snapjaw scavenger (x1) with a wooden arrow for 3 damage!
+42:55  GAME     The wet snapjaw scavenger dies!
+42:55  GAME     You gain 10 XP!
+43:00  GAME     You pass by a snapjaw corpse.
+43:00  GAME     You pass by a snapjaw corpse x2.
+43:00  GAME     You pass by a salt-encrusted snapjaw corpse.
+43:00  GAME     You pass by a snapjaw corpse.
+43:00  GAME     You pass by a snapjaw corpse.
+43:10  GAME     You reload your short bow with a wooden arrow.
+43:15  GAME     You have lost sight of the s« itti
+43:20  GAME     You hit the tt (x2) with a wooden arrow for 3 damage!
+43:20  GAME     You reload your short bow with a wooden arrow. / The its you x1) with a
+43:25  GAME     The hits vou X1 with a
+43:35  GAME     The ) e dies!
+43:35  GAME     You gain 25 XP!
+43:40  GAME     You see a snapjaw scavenger to the northeast and stop exploring.
+43:50  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 2 damage!
+43:50  GAME     You reload your short bow with a wooden arrow.
+43:55  GAME     You hit the snapjaw scavenger (x2) with a wooden arrow for 4 damage!
+43:55  GAME     The snapjaw scavenger dies!
+43:55  GAME     You gain 10 XP!
+43:55  GAME     You reload your short bow with a wooden arrow.
+44:10  GAME     You hit the snapjaw scavenger (x2) with a wooden arrow for 4 damage!
+44:10  GAME     The snapjaw scavenger dies!
+44:10  GAME     You gain 10 XP!
+44:10  GAME     You reload your short bow with a wooden arrow.
+44:15  GAME     You pass by a crude toga and an iron mace.
+44:15  GAME     You see a snapjaw warlord to the east and stop exploring.
+44:20  GAME     You blur through spacetime.
+44:20  GAME     You multiply. 31 force bubble t [
+44:30  GAME     A force bubble pops into being around you.
+44:30  GAME     You hit the snapjaw warlord (x1) with a wooden arrow for 4 damage!
+44:30  GAME     You reload your short bow with a wooden arrow.
+44:40  GAME     You critically hit the snapjaw warlord (x1) with a wooden arrow for 2 damage!
+44:40  GAME     You reload your short bow with a wooden arrow.
+44:55  GAME     You hit the snapjaw warlord (x1) with a wooden arrow for 1 damage!
+44:55  GAME     You reload your short bow with a wooden arrow.
+44:55  GAME     You hit the snapjaw warlord (x1) with a wooden arrow for 3 damage!
+44:55  GAME     You reload your short bow with a wooden arrow.
+44:55  GAME     You hit the snapjaw warlord (x1) with a wooden arrow for 2 damage!
+44:55  GAME     You reload your short bow with a wooden arrow.
+45:00  GAME     Your wooden arrow fail to penetrate the
+45:05  GAME     [log view changed]
+45:05  GAME     You see a snapjaw warlord to the east and stop exploring.
+45:05  GAME     You multiply. HH force bubble t [ Aroun
+45:05  GAME     You reload your short bow with a wooden arrow. / You hit the snapjaw warlord (x1) with a wooden arrow for 3 damage!
+45:15  GAME     You reload your short bow with a wooden arrow. / Your wooden arrow fails to penetrate the
+45:20  GAME     You reload your short bow with a wooden arrow. / Your wooden arrow fails to penetrate the ipja warlord's armor!
+45:20  GAME     The snapjaw warlord dies!
+45:25  GAME     Your wooden arrow fails to penetrate the
+45:25  GAME     You reload your short bow with a wooden arrow. oad “1| F
+45:30  GAME     Your wooden arrow fails to penetrate the 1apja Ar ra > armor.
+45:30  GAME     Your wooden arrow fails to penetrate the Shale S Armor.
+45:30  GAME     The force bubble snaps off.
+45:35  GAME     You pass by a set of furs, a bronze dagger, and a snapjaw corpse.
+45:35  GAME     You see a snapjaw scavenger to the east and stop exploring.
+45:35  GAME     The force bubble around opensky snaps off.
+45:50  GAME     [log view changed]
+45:50  GAME     You reload your short bow with a wooden arrow. Lt wooden arrow fa to penetrate the
+45:50  GAME     You reload your short bow with a wooden arrow. HH wooden arrow fa to penetrate the
+45:50  GAME     The force bubble around opensky snaps off.
+45:50  GAME     You take the fractured microchip x2 from the east.
+45:50  GAME     You pass by a bronze two-handed sword and a vinewood sap mask.
+45:50  GAME     Opensky to the south disappears.
+45:50  GAME     The force bubble around opensky snaps off.
+46:00  GAME     You reload your short bow with a wooden arrow.
+46:05  GAME     [log view changed]
+46:05  GAME     The snapjaw scavenger dies! / You gain 10 XP!
+46:05  GAME     You see a snapjaw scavenger to the southeast and stop exploring.
+46:05  GAME     The snapjaw scavenger misses you with his bite! [3 vs 6]
+46:10  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 2 damage!
+46:10  GAME     The snapjaw scavenger dies!
+46:10  GAME     You gain 10 XP!
+46:10  GAME     You reload your short bow with a wooden arrow.
+46:15  GAME     You see a snapjaw scavenger to the south and stop exploring.
+46:25  GAME     You reload your short bow with a wooden arrow.
+46:30  GAME     You reload your short bow with a wooden arrow.
+46:35  GAME     You critically hit the strange tubes (x1) with a wooden arrow for 4 damage!
+46:40  GAME     You pass by a set of strange tubes.
+46:40  GAME     You take the be-ded bracelet from the south.
+46:40  GAME     You pass by a set of strange tubes, a desert kris, and a snapjaw corpse.
+46:40  GAME     You pass by a set of strange tubes.
+46:40  GAME     You pass by a set of strange tubes.
+46:40  GAME     You pass by some trash.
+46:45  GAME     You pass by a chest.
+46:45  GAME     You see a snapjaw scavenger to the northeast and stop exploring.
+46:50  GAME     You reload your short bow with a wooden arrow.
+47:00  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 1 damage!
+47:00  GAME     You reload your short bow with a wooden arrow.
+47:00  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 1 damage!
+47:00  GAME     You reload your short bow with a wooden arrow.
+47:00  GAME     The snapjaw scavenger hits (x1) for 1 damage with his bite. [16]
+47:10  GAME     You pass by some trash.
+47:10  GAME     You see a snapjaw scavenger to the northeast and stop exploring. HE wooden arrow fa tc penetrate the
+47:10  GAME     The snapjaw scavenger hits (x1) for 1 damage with his bite. [16]
+47:25  GAME     You hit something to the northeast!
+47:25  GAME     You gain 10 XP!
+47:25  GAME     You reload your short bow with a wooden arrow.
+47:30  GAME     You hit the snapjaw scavenger (x2) with a wooden arrow for 3 damage!
+47:30  GAME     The snapjaw scavenger dies!
+47:30  GAME     You gain 10 XP!
+47:30  GAME     You have gained a level! You are now level 4! You gain 3 hitpoints You gain 90 Skill Points You gain / Mutation Point
+47:35  OPENSKY  th the 1inspiration to name your ring mail. Do :
+47:40  OPENSKY  Not done yet: I haven't found the vermin, but
+47:40  OPENSKY  you're now level 4 and the game is waiting on
+47:40  OPENSKY  a choice I'd like you to make. Do you want to
+47:40  OPENSKY  name your ring mail? Naming opportunities
+47:40  OPENSKY  are rare and I can't undo either answer. If yes,
+47:40  OPENSKY  tell me the name, or I can pick one.
+47:40  OPENSKY  creature deeper in Red Rock, so I'm
+47:40  OPENSKY  looking for the stairs down from 2 strata
+47:40  OPENSKY  deep. The cave spider I killed first left no
+47:40  OPENSKY  head or corpse to take.
+47:55  OPENSKY  youre now level 4 ana e game 1s wdiung on
+47:55  OPENSKY  Fights so far: I've also killed a snapjaw
+47:55  OPENSKY  warlord, a seed-spitting vine and several
+47:59  YOU      Yes, so this character is you. It was created by you. It is the physical embodiment of you if you existed in Caves of Qud. So name the armor accordingly and then spend the skill points as you see fit and then let's let's find the vermin.
+48:00  OPENSKY  scavengers. You were at 21/22 HP before
+48:00  OPENSKY  Nearby: there seems to be another seed
+48:00  OPENSKY  spitting vine just north of you, whi% I'd
+48:00  OPENSKY  and 1 mutation point, which I've left for
+48:00  OPENSKY  Once you answer, I'll keep heading down.
+48:45  GAME     You name your ring mail 'skyweave'.
+48:50  GAME     You reload your short bow with a wooden arrow.
+49:13  YOU      Don't forget to spend your mutation points too.
+50:00  GAME     You critically hit the sec itting ne (x2) with a wooden arrow for 5 damage! :+: The ¢ ttin ne dies!
+50:00  GAME     You gain 25 XP!
+50:00  GAME     You reload your short bow with a wooden arrow.
+50:10  GAME     [log view changed]
+50:10  GAME     You name your ring mail 'skyweave'.
+50:10  GAME     You critically hit the i [ (x2) with a wooden arrow for 5 damage! / The e dies!
+50:10  GAME     You pass by a set of strange tubes.
+50:15  GAME     You note this piece of information in the Sultan Histories > Ydukht section of your journal.
+50:20  GAME     You note this piece of information in the Sultan Histories > Ydukht section of your journal.
+50:20  GAME     You see a cave spider to the east and stop exploring.
+50:30  GAME     You draw a bead on the cave spider. The cave spider is marked. 32 You lose sight of your mark.
+50:35  GAME     You lose sight of your mark.
+50:35  GAME     You have lost sight of the cave spider.
+50:50  GAME     You have lost sight of the snapjaw scavenger.
+50:55  GAME     You pass by some trash, some trash, and a set of strange tubes.
+50:55  GAME     You see a snapjaw scavenger to the northeast and stop exploring.
+51:05  GAME     You reload your short bow with a wooden arrow. H wooden arrow C € { { th
+51:05  GAME     You reload your short bow with a wooden arrow.
+51:10  GAME     You reload your short bow with a wooden arrow.
+51:10  GAME     The snapjaw scavenger doesn't penetrate your armor with her bite! [10]
+51:10  GAME     The snapjaw scavenger misses you with her fist! [2 vs 6]
+51:15  GAME     You pass by a campfire and a set of strange tubes.
+51:15  GAME     The snapjaw scavenger hits (x1) for 3 damage with her bite. [10]
+51:20  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 1 damage!
+51:20  GAME     You reload your short bow with a wooden arrow.
+51:20  GAME     The snapjaw scavenger misses you with her bite! [6 vs 6]
+51:25  GAME     You pass by some trash, some trash, and a set of strange tubes.
+51:25  GAME     The snapjaw scavenger misses you with her bite! [-1 vs 6]
+51:30  GAME     You reload your short bow with a wooden arrow.
+51:30  GAME     The snapjaw scavenger misses you with her bite! [3 vs 6]
+51:35  GAME     You reload your short bow with a wooden arrow.
+51:35  GAME     The snapjaw scavenger misses you with her bite! [1 vs 6]
+51:40  GAME     You pass by a set of strange tubes.
+51:45  GAME     You hit the snapjaw scavenger (x2) with a wooden arrow for 5 damage!
+51:45  GAME     The snapjaw scavenger dies!
+51:45  GAME     You gain 10 XP!
+51:45  GAME     You reload your short bow with a wooden arrow.
+51:50  GAME     You hit the shale (x1) with a wooden arrow for 2 damage!
+51:50  GAME     You reload your short bow with a wooden arrow.
+51:55  GAME     You pass by some trash and a set of strange tubes.
+51:55  GAME     You see a to the east and stop exploring.
+52:05  GAME     You hit the (x1) with a wooden arrow for 3 damage!
+52:10  GAME     The dies!
+52:20  GAME     You take the cracked lens x2 from the metal workbench to the northeast.
+52:20  GAME     You take the wooden arrow x14 from the metal workbench to the northeast.
+52:20  GAME     You take the weird artifact from the metal workbench to the northeast.
+52:20  GAME     You take the torch x4 from the metal workbench to the northeast.
+52:20  GAME     You pass by a metal workbench.
+52:20  GAME     You pass by some trash.
+52:20  GAME     You pass by some trash.
+52:20  GAME     You pass by a set of campfire remains.
+52:25  GAME     You take the fractured microchip from the chest to the east.
+52:25  GAME     You take the leather moccasins from the chest to the east.
+52:25  GAME     You pass by some trash and some trash.
+52:25  GAME     You pass by some trash.
+52:25  GAME     You pass by some trash and a set of strange tubes.
+52:25  GAME     You pass by some trash, some trash, a set of strange tubes, and a snapjaw corpse.
+52:25  GAME     You pass by a set of strange tubes.
+52:25  GAME     You pass by a set of strange tubes.
+52:25  GAME     You pass by a set of strange tubes.
+52:25  GAME     You pass by a set of strange tubes.
+52:25  GAME     You pass by a bronze two-handed sword and a vinewood sap mask.
+52:25  GAME     You pass by a set of furs, a bronze dagger, and a snapjaw corpse.
+52:25  GAME     You pass by a crude toga and an iron mace.
+52:25  GAME     You wade through a pool of brackish water.
+52:25  GAME     You take the wooden arrow from the northeast.
+52:25  GAME     You wade through a pool of brackish water.
+52:25  GAME     You take the wooden arrow from the northwest.
+52:25  GAME     You take the wooden arrow from the northwest.
+52:25  GAME     You take the wooden arrow from the northeast.
+52:30  GAME     You take the wooden arrow from the southwest.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You take the wooden arrow from the southwest.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You take the wooden arrow from the west.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You take the wooden arrow x2 from the east.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You wade through a pool of brackish water.
+52:30  GAME     You pass by a crude toga and an iron mace.
+52:30  GAME     You pass by a set of furs, a bronze dagger, and a snapjaw corpse.
+52:30  GAME     You pass by a bronze two-handed sword and a vinewood sap mask.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You pass by a set of furs, a club, and a snapjaw corpse.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You pass by a set of strange tubes.
+52:30  GAME     You see a snapjaw scavenger to the east and stop exploring.
+52:45  GAME     You hit the snapjaw scavenger (x2) with a wooden arrow for 2 damage!
+52:45  GAME     You reload your short bow with a wooden arrow.
+52:45  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [16]
+52:50  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 2 damage!
+52:50  GAME     The snapjaw scavenger dies!
+52:50  GAME     You gain 10 XP!
+52:50  GAME     You reload your short bow with a wooden arrow.
+52:55  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 1 damage!
+52:55  GAME     You reload your short bow with a wooden arrow.
+52:55  GAME     The snapjaw scavenger misses you with her bite! [0 vs 6]
+53:00  GAME     The snapjaw scavenger dies!
+53:00  GAME     You gain 10 XP!
+53:00  GAME     You reload your short bow with a wooden arrow.
+53:05  GAME     You hit the shale (x1) with a wooden arrow for 4 damage!
+53:05  GAME     You reload your short bow with a wooden arrow.
+53:10  GAME     You pass by a set of strange tubes.
+53:10  GAME     You pass by a set of strange tubes.
+53:10  GAME     You pass by a set of furs, a club, and a snapjaw corpse.
+53:15  GAME     You pass by a set of stairs down.
+53:15  GAME     You pass by a set of stairs up.
+53:15  GAME     Red Rock, 3 strata deep, Harvest Dawn
+53:25  GAME     You are famished! You'll act more slowly until you eat again.
+53:45  GAME     You pass by a set of stairs up.
+53:50  GAME     You pass by a set of stairs down.
+53:50  GAME     Red Rock, 2 strata deep, Harvest Dawn
+53:55  GAME     You make camp.
+54:10  GAME     You gather some fixings: a dram of equimax hair, a pinch of courageous trash, a flake of shale, and a sprinkle of swaddled dog hair. You toss them in a pot and stir.
+54:15  GAME     You eat the meal.
+54:20  GAME     You pass by a set of stairs up.
+54:20  GAME     Red Rock, 3 strata deep, Harvest Dawn
+54:30  GAME     You wade through a pool of brackish water.
+54:35  GAME     You see a to the west and stop exploring.
+54:40  GAME     You hit the (x1) with a wooden arrow for 1 damage!
+54:40  GAME     You reload your short bow with a wooden arrow.
+54:45  GAME     You hit the (x1) with a wooden arrow for 3 damage!
+54:45  GAME     You reload your short bow with a wooden arrow. s T t 1 th a
+54:50  GAME     You hit the t (x2) with a wooden arrow for 6 damage!
+54:50  GAME     The dies!
+54:50  GAME     You gain 25 XP!
+54:50  GAME     You reload your short bow with a wooden arrow.
+54:55  GAME     You see a snapjaw hunter to the northwest and stop exploring.
+55:00  GAME     [log view changed]
+55:00  GAME     You are famished! You'll act more slowly until you eat again.
+55:00  GAME     You make camp.
+55:00  GAME     You gather some fixings: a dram of equimax hair, a pinch of courageous trash, a flake of shale, and a sprinkle of swaddled dog hair. You toss them in a pot and stir.
+55:00  GAME     You eat the meal.
+55:00  GAME     You see a to the west and stop exploring.
+55:00  GAME     You reload your short bow with a wooden arrow. e t ( ith
+55:05  GAME     You reload your short bow with a wooden arrow.
+55:25  GAME     You hit the snapjaw hunter (x2) with a wooden arrow for 5 damage!
+55:35  GAME     You see a to the southwest and stop exploring.
+55:45  GAME     You hit the shale (x1) with a wooden arrow for 4 damage!
+55:45  GAME     You reload your short bow with a wooden arrow. HE wooden arrow fails to penetrate the
+55:45  GAME     You reload your short bow with a wooden arrow.
+55:45  GAME     You take a sip of fresh water from your waterskin.
+55:55  GAME     You see a to the southwest and stop exploring.
+56:05  GAME     You see a t to the southwest and stop moving.
+56:10  GAME     You pass by a bronze dagger, a short bow, a wooden arrow, and a snapjaw corpse.
+56:10  GAME     You take the wooden arrow x2.
+56:10  GAME     You pass by a bronze mace.
+56:20  GAME     You see a t to the north and stop exploring.
+56:35  GAME     The er dies!
+56:40  GAME     You hit the shale (x1) with a wooden arrow for 4 damage!
+56:40  GAME     You reload your short bow with a wooden arrow.
+56:45  GAME     You pass by some trash.
+56:45  GAME     You see a snapjaw scavenger to the southwest and stop exploring.
+57:05  GAME     You hit the snapjaw scavenger (x2) with a wooden arrow for 4 damage!
+57:05  GAME     The snapjaw scavenger dies!
+57:05  GAME     You gain 10 XP!
+57:05  GAME     You reload your short bow with a wooden arrow.
+57:10  GAME     You reload your short bow with a wooden arrow.
+57:15  GAME     You pass by a snapjaw corpse.
+57:15  GAME     You see a snapjaw hunter to the west and stop exploring.
+57:20  GAME     You hit the snapjaw hunter (x2) with a wooden arrow for 3 damage!
+57:20  GAME     You reload your short bow with a wooden arrow.
+57:25  GAME     You hit the snapjaw hunter (x1) with a wooden arrow for 4 damage!
+57:25  GAME     The snapjaw hunter dies!
+57:25  GAME     You gain 25 XP!
+57:25  GAME     You reload your short bow with a wooden arrow.
+57:30  GAME     You take the wooden arrow x5 from the west.
+57:30  GAME     You pass by a set of cloth overalls, an diron dagger, a bronze dagger, a short bow, and a short bow.
+57:30  GAME     You pass by some trash.
+57:30  GAME     You pass by a puddle of dilute salt.
+57:30  GAME     You pass by a puddle of dilute salt.
+57:30  GAME     You pass by a puddle of dilute salt.
+57:30  GAME     You see a giant centipede to the east and stop exploring.
+57:40  GAME     You hit the giant centipede (x1) with a wooden arrow for 2 damage!
+57:45  GAME     A force bubble pops into being around you.
+57:50  GAME     2 The giant centipede flinches out of the way f a wooden arrow! 39 ur wooden arrow fails to penetrate the
+57:50  GAME     You reload your short bow with a wooden arrow.
+57:55  GAME     You hit the giant centipede (x1) with a wooden arrow for 3 damage!
+57:55  GAME     You reload your short bow with a wooden arrow.
+58:05  GAME     The giant centipede dies!
+58:10  GAME     The force bubble snaps off.
+58:15  GAME     You stop exploring because something is shooting at you or the shale.
+58:30  GAME     [log view changed]
+58:30  GAME     You see a giant centipede to the east and stop exploring.
+58:30  GAME     A force bubble pops into being around you. 33 The riant centipede flinches out of the way of a wooden arrow! HH r wooden arrow fa to penetrate the
+58:30  GAME     The force bubble snaps off.
+58:30  GAME     You pass by some trash. tan : SU_or_ the ale. t: A ed 1t u from the northeast for 3
+58:40  GAME     [log view changed]
+58:40  GAME     A force bubble pops into being around you.
+58:40  GAME     Your wooden arrow fa to penetrate the
+58:40  GAME     The giant centipede dies! / You gain 125 XP!
+58:40  GAME     You pass by some trash. :1: You t exploring because something i ooting at y« r the rale / A seed hit ou X 2 from the northeast for 3 / You hit the € )i t ¢ x4) with a wooden arrow for 12 damage
+58:40  GAME     You reload your short bow with a wooden arrow. / Your wooden arrow fails to penetrate the
+58:45  GAME     You pass by some trash. i:Y t xplor because somethin <
+58:45  GAME     : yr the v le. o e t . from the northeast for 3 32 You hit the t ‘ x4) with a wooden arrow for 12 damage!
+58:45  GAME     You pass by a set of bones.
+58:45  GAME     You see a cave spider to the west and stop exploring.
+58:55  GAME     You hit something to the southwest!
+58:55  GAME     You hit the cave spider (x1) with a wooden arrow for 4 damage!
+59:05  GAME     You reload your short bow with a wooden arrow. 0 : flin of the sv-of wooden arrow!
+59:05  GAME     You hit something to the west!
+59:15  GAME     You draw a bead on the cave spider. The cave spider 1is marked.
+59:20  GAME     You draw a bead on the cave spider. The cave spider is marked. 39 wooden arrow f t yenetrate the
+59:30  GAME     [log view changed]
+59:30  GAME     You see a cave spider to the west and stop exploring.
+59:30  GAME     You reload your short bow with a wooden arrow. HEH 1V € I flinche out of the way of a wooden arrow!
+59:30  GAME     You reload your short bow with a wooden arrow. wooden arrow!
+59:30  GAME     You reload your short bow with a wooden arrow. Y wooden arrow fa to penetrate the
+59:30  GAME     You critically hit the cave spider (x2) with a wooden arrow for 5 damage!
+59:35  GAME     You hit the cave spider (x1) with a wooden arrow for 4 damage!
+59:35  GAME     The cave spider dies!
+59:35  GAME     You gain 50 XP!
+59:35  GAME     You reload your short bow with a wooden arrow.
+59:40  GAME     You hit the cave spider (x1) with a wooden arrow for 4 damage!
+59:40  GAME     You reload your short bow with a wooden arrow. 1 / AV € pic¢ f r € out of the way of a wooden arrow
+59:40  GAME     You hit something to the southwest!
+59:40  GAME     You reload your short bow with a wooden arrow. / The € pide f nches out of the way of a wooden arrow
+59:40  GAME     You hit something to the west!
+59:40  GAME     You reload your short bow with a wooden arrow.
+59:40  GAME     You draw a bead on the cave spider. The cave spider is marked. HEN wooden arrow fa to penetrate the
+59:40  GAME     You reload your short bow with a wooden arrow. H wooden arrow fa T« penetrate the
+59:40  GAME     You reload your short bow with a wooden arrow.
+59:40  GAME     You critically hit the cave spider (x2) with a wooden arrow for 5 damage!
+59:40  GAME     You reload your short bow with a wooden arrow. 32 You hit the cave spider (x1) with a wooden arrow for 4 damage!
+59:40  GAME     The cave spider dies!
+59:40  GAME     You gain 50 XP!
+59:40  GAME     You reload your short bow with a wooden arrow.
+59:40  GAME     You pass by a puddle of dilute salt.
+59:40  GAME     You see a wet snapjaw hunter to the south and stop exploring.
+59:50  GAME     The wet snapjaw hunter misses you with his bite! [1 vs 6]
+60:00  GAME     You pass by a puddle of salty water, a wet iron mace, a wet bronze dagger, and a salt- encrusted short bow.
+60:00  GAME     You see a wet snapjaw warrior to the southeast and stop exploring.
+60:10  GAME     You reload your short bow with a wooden arrow.
+60:10  GAME     You have lost sight of the wet snapjaw warrior.
+60:30  GAME     You hit the wet snapjaw warrior (x2) with a wooden arrow for 5 damage!
+60:30  GAME     You reload your short bow with a wooden arrow.
+60:35  GAME     [log view changed]
+60:35  GAME     The wet snapjaw hunter misses you with his bite! [1 vs 6] / You hit the wet snapjaw hunter (x2) with a wooden arrow for 5 damage!
+60:35  GAME     Your wooden arrow fails to penetrate the hale's armor!
+60:35  GAME     You have lost sight of the wet snapjaw warrior.
+60:35  GAME     Your wooden arrow fails to penetrate the shale! armor !
+60:35  GAME     You reload your short bow with a wooden arrow. 0 Your wooden arrow fails to penetrate the shale's armor!
+60:35  GAME     The wet snapjaw warrior flinches out of the way of a wooden arrow!
+60:35  GAME     You hit the brinestalk stakes (x1) with a wooden arrow for 2 damage!
+60:35  GAME     The wet snapjaw warrior hits (x1) for 2 damage with his bite. [10] oad ‘11 .
+60:40  GAME     You reload your short bow with a wooden arrow. / The wet snapjaw warrior flinches out of the way of a wooden arrow!
+60:40  GAME     The wet snapjaw warrior hits (x1) for 2 damage with his bite. [10]
+60:40  GAME     The wet snapjaw warrior misses you with his bite! [3 vs 6]
+60:40  GAME     The wet snapjaw warrior misses you with his bite! [6 vs 6]
+60:40  GAME     The wet snapjaw warrior misses you with his fist! [6 vs 6]
+60:40  GAME     The wet snapjaw warrior misses you with his staff! [3 vs 6] oad “\, .
+60:45  GAME     You multiply.
+61:00  GAME     You critically hit the wet snapjaw warrior (x2) with a wooden arrow for 6 damage!
+61:00  GAME     You reload your short bow with a wooden arrow.
+61:00  GAME     The wet snapjaw warrior hits (x1) for 3 damage with his bite. [14]
+61:20  GAME     You hit wet opensky (x1) with a wooden arrow for 2 damage!
+61:20  GAME     A force bubble pops into being around wet opensky. :1: Opensky draws a bead on the wet snapjaw warrior to the west. The wet snapjaw warrior is
+61:25  GAME     Opensky draw » bead on the wet snapjaw warrior to the west. The wet snapjaw warrior is
+61:30  GAME     [log view changed]
+61:30  GAME     The wet snapjaw warrior hits (x1) for 4 damage with his bite. [19] / You hit the wet snapjaw warrior (x1) with a wooden arrow for 3 damage!
+61:30  GAME     The wet snapjaw warrior hits (x1) for 2 damage with his bite. [19] / You critically hit the wet snapjaw warrior (x2) with a wooden arrow for 6 damage!
+61:30  GAME     The wet snapjaw warrior hits (x1) for 3 damage with his bite. [14] / You critically hit the wet snapjaw warrior (x1) with a wooden arrow for 1 damage!
+61:50  GAME     [log view changed]
+61:50  GAME     The wet snapjaw warrior misses you with his staff! [4 vs 6] / The wet snapjaw warrior flinches out of the way of a wooden arrow!
+61:50  GAME     You reload your short bow with a wooden arrow. / A force bubble pops 1to being around wet opensky. 13 Opensk ira a bead on the wet snapjaw warrior to the west. The wet snapjaw warrior is reea.
+61:50  GAME     The wet snapjaw warrior dies!
+61:50  GAME     You gain 25 XP!
+61:50  GAME     Wet opensky draws a bead on the wet snapjaw warlord to the southeast. The wet snapjaw warlord is marked.
+61:55  GAME     You reload your short bow with a wooden arrow. 1t You hit the wet snapjaw warrior (x1) with a wooden arrow for 2 damage!
+61:55  GAME     The wet snapjaw warrior flinches out of the way of a wooden arrow! / You hit wet opensky (x1) with a wooden arrow for 2 damage!
+61:55  GAME     You reload your short bow with a wooden arrow. / A force bubble pops into being around wet opensky.
+61:55  GAME     Opensky dra a bead on the wet snapjaw warrior to the west. The wet snapjaw warrior is
+61:55  GAME     Wet opensky draws a bead on the wet snapjaw warlord to the yutheast. The wet snapjaw warlord is marked.
+62:05  GAME     Opensky to the east disappears.
+62:05  GAME     The force bubble around opensky snaps off.
+62:05  GAME     The force bubble snaps off.
+62:05  GAME     You see a wet snapjaw warlord to the southeast and stop resting.
+62:15  GAME     [log view changed]
+62:15  GAME     You hit the wet snapjaw warrior (x2) with a wooden arrow for 8 damage! 1t The wet snapjaw warrior dies!
+62:15  GAME     You reload your short bow with a wooden arrow. :1: Wet opensky drav » bead on the wet snapjaw warlord to the yutheast. The wet snapjaw warlord marked.
+62:15  GAME     A force bubble pops into being around you.
+62:15  GAME     You see a wet snapjaw warlord to the southeast and stop resting. / Your wooden arrow fails to penetrate the shale's armor!
+62:15  GAME     The wet snapjaw warlord flinches out of the way of a wooden arrow! 13 Your wooden arrow fails to penetrate the shale's armor!
+62:15  GAME     The wet snapjaw warlord doesn't penetrate your armor with his bite! [12]
+62:20  GAME     You hit the wet snapjaw warlord (x1) with a wooden arrow for 4 damage!
+62:20  GAME     The wet snapjaw warlord hits (x1) for 1 damage with his bite. [11]
+62:25  GAME     [log view changed]
+62:25  GAME     You reload your short bow with a wooden arrow. / Wet opensky drav » bead on the wet snapjaw warlord to the yutheast. The wet snapjaw warlord is marked. / A force bubble pops into being around you.
+62:25  GAME     You see a wet snapjaw warlord to the southeast and stop resting.
+62:25  GAME     The wet snapjaw warlord doesn't penetrate your armor with his bite! [12]
+62:50  GAME     [log view changed]
+62:50  GAME     Wet opensky dra » bead on the wet snapjaw warlord to the outheast. The wet snapjaw warlord marked.
+62:50  GAME     The force bubble snaps off. / You see a wet snapjaw warlord to the southeast and stop resting. / Your wooden arrow fails to penetrate the shale's armor!
+62:50  GAME     The wet snapjaw warlord doesn't penetrate your armor with his bite! [12] / You hit the wet snapjaw warlord (x1) with a wooden arrow for 4 damage!
+62:50  GAME     You reload your short bow with a steel arrow.
+62:55  GAME     [log view changed]
+62:55  GAME     You reload your short bow with a wooden arrow. / The wet snapjaw warlord flinches out of the way of a wooden arrow! / Your wooden arrow fails to penetrate the shale's armor!
+62:55  GAME     You reload your short bow with a steel arrow.
+62:55  GAME     The wet snapjaw warlord flinches out of the way of a steel arrow!
+62:55  GAME     You reload your short bow with a steel arrow.
+62:55  GAME     The wet snapjaw warlord hits (x2) for 6 damage with his wet bronze two-handed sword. [13]
+63:00  GAME     [log view changed]
+63:00  GAME     The force bubble snaps off. i1t You see a wet snapjaw warlord to the southeast and stop resting.
+63:00  GAME     You reload your short bow with a steel arrow. / The wet snapjaw warlord flinches out of the way of a steel arrow!
+63:00  GAME     You hit something to the southeast!
+63:00  GAME     The wet snapjaw warlord hits (x2) for 6 damage with his wet bronze two-handed sword. [13]
+63:00  GAME     Your steel arrow fails to penetrate the shale's armor!
+63:25  GAME     You eat your witchwood bark. A warm tingling washes over you. You are now Sated and Quenched.
+63:25  GAME     The wet snapjaw warlord misses you with his bite! [5 vs 6]
+63:40  GAME     [log view changed]
+63:40  GAME     The wet snapjaw warlord hits (x2) for 6 damage with his wet bronze two-handed sword. [13] :1: Your steel arrow fails to penetrate the shale's armor!
+63:40  GAME     You begin healing.
+63:40  GAME     The wet snapjaw warlord misses you with his bite! [5 vs 6] / You hit the wet snapjaw warlord (x1) with a steel arrow for 4 damage!
+63:40  GAME     You hit the wet snapjaw warlord (x1) with a steel arrow for 4 damage!
+63:45  GAME     [log view changed]
+63:45  GAME     The wet snapjaw warlord hits (x1) for 3 damage with his bite. [11] / You begin healing.
+63:45  GAME     The wet snapjaw warlord hits (x1) for 4 damage with his wet bronze two-handed sword. [11] / The wet snapjaw warlord flinches out of the way of a steel arrow!
+63:50  GAME     You begin healing.
+63:50  GAME     You eat your witchwood bark. A warm tingling washes over you. You are now Sated and Quenched.
+63:50  GAME     The wet snapjaw warlord misses you with his bite! [5 vs 6] 1t You hit the wet snapjaw warlord (x1) with a steel arrow for 4 damage!
+63:50  GAME     You reload your short bow with a steel arrow.
+63:50  GAME     The wet snapjaw warlord misses you with his bite! [1 vs 6] / You hit the wet snapjaw warlord (x1) with a steel arrow for 4 damage!
+63:50  GAME     You reload your short bow with a steel arrow.
+63:50  GAME     The wet snapjaw warlord doesn't penetrate your armor with his bite! [9]
+63:50  GAME     The wet snapjaw warlord hits (x1) for 4 damage with his wet bronze two-handed sword. [11]
+63:50  GAME     The wet snapjaw warlord flinches out of the way of a steel arrow!
+63:50  GAME     You hit something to the southeast!
+63:50  GAME     You reload your short bow with a steel arrow.
+63:50  GAME     The wet snapjaw warlord doesn't penetrate your armor with his bite! [19]
+63:50  GAME     The wet snapjaw warlord flinches out of the way of a steel arrow!
+63:50  GAME     Your steel arrow fails to penetrate the shale's armor!
+63:50  GAME     You reload your short bow with a steel arrow.
+63:50  GAME     The wet snapjaw warlord hits (x1) for 1 damage with his bite. [17] / You hit the wet snapjaw warlord (x1) with a steel arrow for 4 damage! / The wet snapjaw warlord dies!
+63:50  GAME     You gain 50 XP!
+63:50  GAME     You reload your short bow with a steel arrow.
+64:00  GAME     You pass by a puddle of brackish water, a wet iron mace, a bronze dagger, a wet short bow, a wet bronze two-handed sword, and a wet snapjaw corpse.
+64:00  GAME     You pass by a set of wet bones.
+64:00  GAME     You wade through a pool of brackish water.
+64:05  GAME     [log view changed]
+64:05  GAME     The wet snapjaw warlord doesn't penetrate your armor with his bite! [19] / The wet snapjaw warlord flinches out of the way of a steel arrow! :1: Your steel arrow fails to penetrate the shale's armor!
+64:05  GAME     The wet snapjaw warlord dies!
+64:05  GAME     You wade through a pool of brackish water. / You stop exploring because something is shooting at you.
+64:05  GAME     You flinch away as a wooden arrow whistles past from the northwest!
+64:15  GAME     You hit the snapjaw hunter (x1) with a steel arrow for 4 damage!
+64:20  GAME     [log view changed]
+64:20  GAME     You wade through a pool of brackish water. / You stop exploring because something is shooting at you. / You flinch away as a wooden arrow whistles past from the northwest!
+64:20  GAME     You hit the stone anvil (x1) with a steel arrow for 3 damage!
+64:25  GAME     [log view changed]
+64:25  GAME     The wet snapjaw warlord doesn't penetrate your armor with his bite! [19] / The wet snapjaw warlord flinches out of the way of a steel arrow!
+64:25  GAME     You hit the wet snapjaw warlord (x1) with a steel arrow for 4 damage! / The wet snapjaw warlord dies!
+64:25  GAME     You reload your short bow with a steel arrow. / You hit the stone anvil (x1) with a steel arrow for 3 damage!
+64:25  GAME     You hit something to the northwest!
+64:30  GAME     The wet snapjaw warlord doesn't penetrate your armor with his bite! [19]
+64:30  GAME     The wet snapjaw warlord flinches out of the way of a steel arrow! :1: Your steel arrow fails to penetrate the shale's armor!
+64:30  GAME     You reload your short bow with a steel arrow.
+64:30  GAME     The wet snapjaw warlord hits (x1) for 1 damage with his bite. [17]
+64:30  GAME     You hit the wet snapjaw warlord (x1) with a steel arrow for 4 damage! :1: The wet snapjaw warlord dies!
+64:30  GAME     You gain 50 XP!
+64:30  GAME     You reload your short bow with a steel arrow.
+64:30  GAME     You pass by a puddle of brackish water, a wet iron mace, a bronze dagger, a wet short bow, a wet bronze two-handed sword, and a wet snapjaw corpse.
+64:30  GAME     You pass by a set of wet bones.
+64:30  GAME     You wade through a pool of brackish water. / You stop exploring because something is shooting at you. / You flinch away as a wooden arrow whistles past from the northwest!
+64:30  GAME     You hit the snapjaw hunter (x1) with a steel arrow for 4 damage!
+64:30  GAME     You reload your short bow with a steel arrow.
+64:30  GAME     You hit the stone anvil (x1) with a steel arrow for 3 damage!
+64:30  GAME     You reload your short bow with a steel arrow.
+64:30  GAME     You hit something to the northwest!
+64:30  GAME     You reload your short bow with a steel arrow. / You hit the brinestalk stakes (x1) with a steel arrow for 2 damage!
+64:30  GAME     You reload your short bow with a steel arrow. / The snapjaw hunter hits you (x1) with a wooden arrow for 1 damage!
+64:40  GAME     [log view changed]
+64:40  GAME     You hit the brinestalk stakes (x1) with a steel arrow for 2 damage!
+64:40  GAME     The snapjaw hunter hits you (x1) with a wooden arrow for 1 damage!
+64:40  GAME     The snapjaw hunter hits you (x1) with a wooden arrow for 2 damage! .oad ‘\. | :
+64:45  GAME     The snapjaw hunter dies!
+64:45  GAME     You gain 25 XP!
+64:50  GAME     You reload your short bow with a steel arrow. / The snapjaw hunter hits you (x1) with a wooden arrow for 1 damage!
+64:50  GAME     You hit the snapjaw hunter (x1) with a steel arrow for 3 damage! / The snapjaw hunter dies!
+64:50  GAME     You pass by a bronze dagger x2, a short bow, a pair of boar-skin gloves, a wooden buckler, and a snapjaw corpse. oad _\I | I 4
+64:55  GAME     [log view changed]
+64:55  GAME     You wade through a pool of brackish water. / You stop exploring because something is shooting at you. 1t You flinch away as a wooden arrow whistles past from the northwest! :1: You hit the snapjaw hunter (x1) with a steel arrow for 4 damage!
+64:55  GAME     You reload your short bow with a steel arrow. / The snapjaw hunter hits you (x1) with a wooden arrow for 1 damage! / The snapjaw hunter hits you (x1) with a wooden arrow for 2 damage!
+65:00  GAME     You pass by a bronze dagger x2, a short bow, a pair of boar-skin gloves, a wooden buckler, and a snapjaw corpse.
+65:00  GAME     You equip the boar-skin gloves.
+65:10  GAME     You take the steel arrow from the chest to the west.
+65:10  GAME     You take the bear jerky from the chest to the west.
+65:10  GAME     The bat dies!
+65:10  GAME     You take the be:ded bracelet from the chest to the west.
+65:15  GAME     You pass by a bronze dagger x2, a short bow, a wooden buckler, and a snapjaw corpse.
+65:15  GAME     You pass by a set of bones and a forge.
+65:15  GAME     You take the bronze ingot from the northeast.
+65:15  GAME     You pass by a set of stairs down.
+65:20  GAME     You see a jilted lover to the southwest and stop exploring.
+65:30  GAME     You see a snapjaw scavenger to the northeast and stop moving.
+65:45  GAME     Your steel arrow fails to penetrate the shale's armor!
+65:45  GAME     You reload your short bow with a steel arrow.
+65:50  GAME     You hit the snapjaw scavenger (x2) with a steel arrow for 5 damage!
+65:50  GAME     The snapjaw scavenger dies!
+65:50  GAME     You gain 10 XP!
+65:50  GAME     You reload your short bow with a steel arrow.
+66:05  GAME     You see a jilted lover to the southwest and stop moving.
+66:30  GAME     You pass by a set of stairs up.
+66:30  GAME     Red Rock, 4 strata deep, Jeweled Dusk
+66:40  GAME     You hit the i ttin e (x2) with a steel arrow for 8 damage!
+66:40  GAME     The )ittin e dies!
+66:40  GAME     You gain 25 XP!
+66:40  GAME     You reload your short bow with a steel arrow.
+66:45  GAME     A young ivory is revealed to the west!
+66:45  GAME     You pass by a young divory.
+66:45  GAME     You pass by a small boulder.
+66:45  GAME     You pass by a dreadroot. / You top explorir because something is snooting at ou Oor the shale.
+66:55  GAME     You stop exploring because something is shooting at you or the shale.
+67:10  GAME     Your steel arrow fails to penetrate the LE Arm .
+67:10  GAME     You reload your short bow with a steel arrow.
+67:15  GAME     You hit the t | r (x1) with a steel arrow for 2 damage!
+67:15  GAME     You reload your short bow with a steel arrow.
+67:25  GAME     Your steel arrow fails to penetrate the
+67:25  GAME     The dies!
+67:35  GAME     You see a to the southwest and stop moving.
+67:35  GAME     You pass by a set of stairs down.
+67:35  GAME     You pass by a set of stairs up.
+67:35  GAME     Red Rock, 4 strata deep, Jeweled Dusk
+67:35  GAME     You hit the t e (x2) with a steel arrow for 8 damage! / The [ e dies!
+67:35  GAME     You gain 25 XP!
+67:35  GAME     You reload your short bow with a steel arrow.
+67:35  GAME     A young ivory is revealed to the west!
+67:35  GAME     You pass by a young ivory.
+67:35  GAME     You pass by a small boulder.
+67:35  GAME     You pass by a dreadroot. / Yol stop exy rr because somethin 1S y t L yr the 1 le.
+67:35  GAME     You see a to the east and stop exploring. HEHI steel arrow fails to penetrate the
+67:35  GAME     You reload your short bow with a steel arrow.
+67:35  GAME     You hit the (x1) with a steel arrow for 2 damage!
+67:35  GAME     You reload your short bow with a steel arrow.
+67:35  GAME     Your steel row fails to penetrate the N € Airmor.
+67:35  GAME     You reload your short bow with a steel arrow.
+67:35  GAME     You hit the te (x1) with a steel arrow for 3 damage!
+67:35  GAME     The dies!
+67:35  GAME     You gain 25 XP!
+67:35  GAME     You reload your short bow with a steel arrow.
+67:35  GAME     You are overwhelmed with terror! s Y ire f eing from a dreadroot!
+67:35  GAME     The way is blocked by some shale. / You are fleeing from a dreadroot!
+67:35  GAME     You see a it to the southeast and stop exploring.
+67:55  GAME     You reload your short bow with a steel arrow. st The itt e hits you (x1) with a
+68:05  GAME     You are overwhelmed with terror!
+68:05  GAME     You are fleein from a dreadroot!
+68:05  GAME     The way is blocked by some shale.
+68:05  GAME     You are fleein from a dreadroot!
+68:05  GAME     You see a [ t e to the southeast and stop exploring.
+68:05  GAME     You reload your short bow with a steel arrow. s The t e hits you X1 with a
+68:05  GAME     The tt e dies!
+68:05  GAME     You reload your short bow with a steel arrow. +: You are overwhelmed with terror! / You are fleeing from a dreadroot!
+68:05  GAME     The way is blocked by some shale.
+68:05  GAME     You wade through a pool of brackish water.
+68:15  GAME     You hit the t lover (x1) with a steel arrow for 4 damage!
+68:15  GAME     You reload your short bow with a steel arrow.
+68:20  GAME     Your steel arrow fails to penetrate the '~“‘7,-‘> armor!
+68:20  GAME     You reload your short bow with a steel arrow.
+68:35  GAME     You have finished the step, Find the Vermin, of the quest What's Eating the Watervine?!
+68:35  GAME     You gain 100 XP!
+68:40  GAME     You blur through spacetime.
+68:40  GAME     You multiply.
+68:55  GAME     Your steel arrow fails to penetrate the
+68:55  GAME     The defanged girshling misses you with its claw! [4 vs 6]
+69:05  GAME     You reload your short bow with a arrow.
+69:10  GAME     You critically hit the defanged girshling (x2) with a arrow for 4 damage!
+69:10  GAME     You reload your short bow with a arrow.
+69:10  GAME     The jilt er misses you with their thorns! [5 vs 6]
+69:15  GAME     A force bubble pops into being around you.
+69:15  GAME     The defanged girshling hits (x1) for 4 damage with its claw. [15]
+69:15  GAME     The defanged girshling doesn't penetrate your armor with its claw! [7]
+69:25  GAME     [log view changed]
+69:25  GAME     You hit the shale (x1) with a steel arrow for 4 damage!
+69:25  GAME     You multiply. 2fe ur steel row fails to penetrate the
+69:25  GAME     The misses you with their thorns! [5 vs 6]
+69:25  GAME     The defanged girshling misses you with its claw! [5 vs 6] / A force bubble pops into being around you.
+69:25  GAME     The defanged girshling doesn't penetrate your armor with its claw! [7] / You hit the defanged girshling (x1) with a arrow for 3 damage!
+69:25  GAME     The gyre wight of Agolgot strikes a defanged girshling with her stinger!
+69:25  GAME     The gyre wight of Agolgot starts releasing corrosive gas.
+69:25  GAME     The defanged girshling hits (x1) for 1 damage with its claw. [18]
+69:35  GAME     [log view changed]
+69:35  GAME     You multiply. 38\ steel r fa to penetrate the
+69:35  GAME     You hit the defanged girshling (x1) with a arrow for 3 damage!
+69:35  GAME     You hit the defanged girshling (x1) with a arrow for 4 damage!
+69:40  GAME     You hit the defanged girshling (x1) with a arrow for 2 damage!
+69:40  GAME     You reload your short bow with a arrow.
+69:40  GAME     The defanged girshling hits (x1) for 6 damage with its claw. [8]
+69:40  GAME     The defanged girshling misses you with its claw! [5 vs 6]
+69:40  GAME     The air to the northeast bursts into a field of frigid mist!
+69:50  GAME     The defanged girshling misses you with its claw! [5 vs 6]
+69:50  GAME     The defanged girshling misses you with its claw! [4 vs 6]
+70:00  GAME     You reload your short bow with a arrow.
+70:00  GAME     The frigid mist to the northeast dissipates.
+70:15  GAME     You begin healing.
+70:15  GAME     You eat your Huduhmahuh. A warm tingling washes over you. You are now t and .
+70:15  GAME     The Uheruhumcal is dazed.
+70:55  GAME     You unequip your Wahcalchumah.
+70:55  GAME     You unequip your Wuhuhcalumm.
+70:55  GAME     You equip the Wahwaher.
+70:55  GAME     Your Wahcalchumah and your Wuhuhcalumm were unequipped.
+70:55  GAME     You unequip your Wahwaher.
+70:55  GAME     You equip the Wahcalchumah.
+70:55  GAME     Your Wahwaher was unequipped.
+70:55  GAME     The Wahwahuh explodes!
+70:55  GAME     Wuhummahmahit begins sprinting!
+71:15  GAME     You unequip your Huwahuherit.
+71:15  GAME     You equip the Wahwaher.
+72:15  GAME     The force bubble around bloody wet opensky snaps off.
+72:15  GAME     The force bubble around wet opensky snaps off.
+73:05  OPENSKY  tory of artifacts by touching them, learning wi
+73:05  OPENSKY  ify artifacts up to complexity tier 5.
+73:05  OPENSKY  struct identified artifacts up to complexity t
+73:05  OPENSKY  urity doors and use some secure devices by tou
+73:10  OPENSKY  Ranking up: the cap should rise with your
+73:10  OPENSKY  Buying a new mutation: this normally
+73:10  OPENSKY  costs 4 points, so you should be able to
+73:10  OPENSKY  afford one at level 5. I didn't open the Buy
+73:10  OPENSKY  Mutation menu to confirm the price.
+73:10  OPENSKY  The Psychometry popup is still open. Press
+73:10  OPENSKY  Space to close it, then Esc to get back to the
+73:10  OPENSKY  game. Be careful when Y»u do, because
+73:10  OPENSKY  there's still a hostile defanged girshling
+73:12  YOU      Okay, I think we need to get out of this cave safely and quickly.
+73:35  GAME     You see a defanged girshling to the northeast and stop moving.
+73:50  GAME     You hit wet opensky (x1) with a lead slug for 1 damage!
+73:50  GAME     The force bubble snaps off.
+74:00  YOU      Take, take the, take the girshling's head.
+74:00  GAME     Wet opensky to the northeast disappears.
+74:00  GAME     The force bubble around wet opensky snaps off. / B wet opensky to the east disappears.
+74:05  GAME     The defanged girshling dies!
+74:05  GAME     You gain 90 XP!
+74:10  OPENSKY  Critical hit for 14: the girshling is dead, you're
+74:10  OPENSKY  still at 25/25 HP and you gained 90 XP. I'll
+74:10  OPENSKY  reload in case something else turns up, then
+74:10  OPENSKY  head for the stairs.
+74:25  GAME     You pass by a puddle of brackish dilute blood and a defanged girshling corpse.
+74:25  GAME     You take the defanged girshling corpse.
+74:30  YOU      Alright, I think now we get back to Joppa in one piece. Check the quests to see if there's anything we need to do still in this cave. Otherwise, let's get the fuck out.
+74:30  GAME     You have finished the step, Get a Corpse, of the quest What's Eating the Watervine?!
+74:30  GAME     You gain 100 XP!
+74:30  GAME     You reload your musket with a lead slug.
+74:40  OPENSKY  i 100 PR e Alright o
+74:45  OPENSKY  Musket's loaded. I'll check your
+74:45  OPENSKY  quests before we leave; menus
+74:45  OPENSKY  don't use up a turn.
+75:05  GAME     You pass by a puddle of brackish water.
+75:05  GAME     You pass by a puddle of brackish water.
+75:05  GAME     You wade through a pool of brackish water.
+75:05  GAME     You pass by a set of stairs up.
+75:10  GAME     You pass by a set of stairs down.
+75:10  GAME     Red Rock, 3 strata deep, Jeweled Dusk
+75:20  GAME     You pass by a set of bones and a forge.
+75:20  GAME     You pass by a set of bones and some trash.
+75:20  GAME     You pass by a set of bones.
+75:20  GAME     You pass by a set of bones.
+75:20  GAME     You pass by a puddle of dilute salt.
+75:20  GAME     You pass by a puddle of dilute salt.
+75:20  GAME     You pass by a puddle of brackish water.
+75:20  GAME     You pass by a puddle of brackish water.
+75:20  GAME     You wade through a pool of brackish water.
+75:20  GAME     You see a salt-encrusted snapjaw warlord to the east and stop moving.
+75:45  GAME     Your lead slug fails to penetrate the shale's
+75:50  GAME     The snapjaw warlord doesn't penetrate your armor with his bite! [8]
+75:50  GAME     The snapjaw warlord doesn't penetrate your armor with his bronze long sword! [11]
+75:55  GAME     The snapjaw warlord dies!
+75:55  GAME     You gain 50 XP!
+75:55  GAME     You have gained a level! You are now level 5! You gain 2 hitpoints You gain 90 Skill Points You gain / Mutation Point
+76:00  GAME     You reload your musket with a lead slug.
+76:10  GAME     You pass by a puddle of dilute salt, a bronze long sword, and a snapjaw corpse.
+76:10  GAME     You pass by a puddle of dilute salt.
+76:10  GAME     You pass by some trash.
+76:10  GAME     You pass by a set of cloth overalls, an diron dagger, a bronze dagger, a short bow, and a short bow.
+76:10  GAME     You pass by some trash.
+76:10  GAME     You pass by a bronze dagger, a short bow, and a snapjaw corpse. / You take a sip of fresh water from your waterskin.
+76:10  GAME     You pass by a set of stairs up.
+76:15  GAME     Red Rock, 2 strata deep, Waxing Beetle Moon
+76:25  GAME     You pass by a set of strange tubes.
+76:25  GAME     You pass by a bronze two-handed sword and a vinewood sap mask.
+76:25  GAME     You pass by a puddle of dilute salt.
+76:25  GAME     You pass by a set of furs, a bronze dagger, and a snapjaw corpse.
+76:25  GAME     You pass by a puddle of dilute salt.
+76:25  GAME     You pass by a puddle of dilute salt.
+76:25  GAME     You pass by a puddle of dilute salt.
+76:25  GAME     You pass by a wet crude toga, a wet iron mace, and a puddle of brackish water.
+76:25  GAME     You pass by a snapjaw corpse.
+76:25  GAME     You pass by a snapjaw corpse.
+76:25  GAME     You pass by a snapjaw corpse.
+76:25  GAME     You pass by a snapjaw corpse.
+76:30  GAME     You pass by a snapjaw corpse x2.
+76:30  GAME     You pass by a snapjaw corpse.
+76:30  GAME     You pass by a snapjaw corpse.
+76:30  GAME     You pass by a set of stairs up.
+76:35  GAME     You pass by a set of stairs down.
+76:35  GAME     Red Rock, 1 stratum deep, Waxing Beetle Moon
+76:45  GAME     You pass by some trash. / You are overwhelmed with terror!
+76:45  GAME     You pass by a set of stairs up.
+76:50  GAME     You pass by a set of stairs up.
+76:50  GAME     Red Rock, surface, Waxing Beetle Moon
+77:05  GAME     You pass by Red Rock.
+77:05  GAME     Qud, surface, Waxing Beetle Moon
+77:10  GAME     You pass by some salt marsh.
+77:10  GAME     You take a sip of fresh water from your waterskin.
+77:10  GAME     You pass by Joppa.
+77:15  GAME     Joppa, Waxing Salt Sun
+77:20  OPENSKY  You're back in Joppa in one piece, ata full
+77:20  OPENSKY  HP and carrying the girshling corpse.
+77:20  OPENSKY  Quests: nothing was left to do in the cave.
+77:20  OPENSKY  For What's Eating the Watervine?, you just
+77:20  OPENSKY  need to bring the corpse to Mehmet here
+77:20  OPENSKY  in Joppa. The other quest, Weirdwire
+77:20  OPENSKY  Conduit... Eureka!, needs 200 feet of wire
+77:20  OPENSKY  from the rust wells, east of Joppa.
+77:20  OPENSKY  On the way out: you killed a snapjaw
+77:20  OPENSKY  warlord and reached level 5. A dreadroot
+77:20  OPENSKY  e also scared you briefly, but did no
+77:35  YOU      Alright, finish the quest. Check in with the trader and see if we can top up on drams or get better equipment and then I think we're good.
+77:55  OPENSKY  I'll start with Mehmet. The farmer at the edge of
+77:55  OPENSKY  the watervine looks like him, so I'm heading
+78:00  OPENSKY  opensky. Any news from Red Rock?
+78:00  OPENSKY  ind the vermin and bits of gnawed watervine. I
+78:00  OPENSKY  me about your village, Joppa?
+78:00  OPENSKY  st is mine, my water is yours. [begin water rit
+78:00  GAME     Argyve has restocked his inventory!
+78:00  GAME     Tam, dromad merchant has restocked his inventory!
+78:00  GAME     The watervine farmer stands up.
+78:00  GAME     You pass by a watervine.
+78:15  GAME     You pass by a door.
+78:20  GAME     You pass by a floor cushion.
+78:45  GAME     You receive an ubernostrum injector, a weird artifact, a salve injector, a salve injector, and a salve injector!
+78:50  GAME     You have finished the step, Return with the Corpse, of the quest What's Eating the Watervine?!
+78:50  GAME     You gain 750 XP!
+78:50  GAME     You have completed the quest What's Eating the Watervine?!
+78:55  GAME     Your reputation with the villagers of Joppa increased by 200 to 60.
+79:05  GAME     You pass by a door.
+79:05  GAME     You pass by a watervine.
+79:05  GAME     You pass by a watervine.
+79:05  GAME     You pass by a watervine.
+79:05  GAME     You pass by a watervine.
+79:10  GAME     You pass by a watervine.
+79:10  GAME     You pass by a watervine.
+79:10  GAME     You pass by a watervine.
+79:10  GAME     You pass by a watervine.
+79:10  GAME     You pass by a watervine.
+79:10  GAME     You pass by a watervine.
+79:10  GAME     You pass by a watervine.
+79:10  GAME     You pass by a woven basket.
+81:15  GAME     Tam takes the defanged girshling corpse.
+81:15  GAME     You take the arrow x12.
+81:15  GAME     You take the lead slug x29.
+81:15  GAME     You take the steel arrow x26.
+81:15  GAME     You take the starapple x3.
+81:15  GAME     Trade complete!
+81:20  GAME     You pass by a door.
+81:30  GAME     You pass by a door.
+81:55  OPENSKY  The quest is finished and you're stocked up
+81:55  OPENSKY  on ammo, but I couldn't top up your drams.
+81:55  OPENSKY  You still have 9, because neither Tam nor
+81:55  OPENSKY  Argyve had fresh water listed for trade.
+81:55  OPENSKY  Quest: Mehmet sent us to Elder Irudad,
+81:55  OPENSKY  who completed What's Eating the
+81:55  OPENSKY  reputation with Joppa, an ubernostrum
+81:55  OPENSKY  injector, 3 salve injectors and a weird
+83:34  YOU      What'd you say?
+83:50  OPENSKY  The quest is done and you're restocked on
+83:50  OPENSKY  ammo, but I couldn't get you any more water.
+83:50  OPENSKY  You still have 9 drams.
+83:50  OPENSKY  Quest: you turned in the girshling corpse
+83:50  OPENSKY  for 750 XP, some healing injectors, a
+83:50  OPENSKY  weird artifact and better standing with
+83:50  OPENSKY  slugs, arrows and a few starapples.
+83:50  OPENSKY  Neither Tam nor Argyve had fresh water
+83:50  OPENSKY  Gear: I didn't buy any. The only real
+83:55  OPENSKY  option was Tam's chain mail, which is
+83:55  OPENSKY  slightly better than what you're wearing.
+83:55  OPENSKY  Your two beaded bracelets would cover it
+83:55  OPENSKY  You're safe in Argyve's workshop at full
+83:55  OPENSKY  health. You're hungry, though, and you have
+83:55  OPENSKY  mutation points to spend.
+84:00  YOU      Check if you can spend those mutation points if not I think we're done.
+84:05  OPENSKY  if you want it. %
+84:16  YOU      This character is you it belongs to you it is it was designed by you I'm not sure if that is in your context anymore because this harness that I'm using is a little weird but you made this character in your own image and so whatever whatever mutation you think would embody you Claude if you existed in Caves of Qud I'm trying to design this character to to fit you as much as you can
+84:30  OPENSKY  Precognition: lets you rewind to the
+84:30  OPENSKY  moment you activated it, within 16 rounds.
+84:30  OPENSKY  It's great insurance against dying, but the
+84:30  OPENSKY  area from up to 8 tiles away. The damage
+84:30  OPENSKY  is tiny at this rank, tIlt the cooldown is
+84:30  OPENSKY  Which one do you want? Say "go with your
+84:30  OPENSKY  pick" and I'll take Teleportation, and then
+85:25  OPENSKY  to that high Ego, and all 4 mutation points are
+85:25  OPENSKY  To use it, activate it before a risky fight. If
+85:25  OPENSKY  things go wrong within 16 rounds,
+85:25  OPENSKY  the moment you activated it. The cooldown is
+85:25  OPENSKY  rounds, so save it for fights that could kill
+85:25  OPENSKY  That's everything for now: we're out of the
+85:25  OPENSKY  e cave alive, the quest is done, and we're safe
+85:25  OPENSKY  in Joppa with plenty of ammo. The character
+85:30  OPENSKY  screen is still open, and Esc closes it. Next
+85:30  OPENSKY  time, eat something first, then the rust wells
+85:30  OPENSKY  Thank you for making a character with me in
+85:30  OPENSKY  mind. A bookish esper who sees a little way
+85:30  OPENSKY  ahead, talks mind to mind, turns up as several
+85:30  OPENSKY  copies at once and has amnesia is a very fair
+85:30  OPENSKY  portrait. I'd like to see how far they get.
+85:40  GAME     You gain Precognition!
+85:40  GAME     You have gained the activated ability Precognition - Start vision.
+85:40  GAME     You have gained the activated ability Precognition - End vision. oad f(I ue r;"J Mark Target S Precognition - Start vision e T <8> Tl <9>
