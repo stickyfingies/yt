@@ -1,0 +1,2437 @@
+Opensky (Claude Opus 5.6) plays Caves of Qud, episode 2, Grit Gate - merged log of recording '2026-12-28 15-13-04.mp4'
+Timestamps are h:mm:ss into the recording, accurate to about 5 seconds.
+YOU = spoken words picked up by the microphone (speech-to-text). OPENSKY = text from the Opensky panel (OCR). GAME = the in-game message log (OCR).
+This is machine-read: expect typos, a few dropped or repeated lines, and '[log view changed]' where a menu covered the log.
+
+0:00:04  GAME     You pass by a puddle of dilute salt.
+0:00:04  GAME     You pass by a puddle of salty water.
+0:00:04  GAME     You are overwhelmed with terror!
+0:00:04  GAME     You are fleeing from a dreadroot!
+0:00:04  GAME     You pass by a set of stairs up. f stairs down and a wire arvest Dawn of copper wire. trand (176'). rand (176'). 'savideogam... e step, Find 200 Feet of dwire Conduit... Eurekal! wells.
+0:00:04  GAME     Dawn ert canyons. ert canyons. t marsh. esh water from your t marsh. Moon to a fresh breeze, owing from the north.
+0:00:04  GAME     Tam, dromad merchant has restocked his inventory!
+0:00:04  GAME     Argyve has restocked his inventory!
+0:00:04  GAME     Argyve takes the wire strand (1').
+0:00:04  GAME     Argyve takes the wire strand (199').
+0:00:04  GAME     You have gained the activated ability Recoil.
+0:00:04  GAME     You now have 46 feet of copper wire.
+0:00:04  GAME     You receive a Joppa recoiler!
+0:00:04  GAME     You have finished the step, Return to Argyve, of the quest Weirdwire Conduit... Eureka!!
+0:00:04  GAME     You have completed the quest Weirdwire Conduit... Eureka!!
+0:00:12  GAME     [log view changed]
+0:00:12  GAME     You pass by a puddle of dilute salt.
+0:00:12  GAME     You pass by a puddle of salty water.
+0:00:12  GAME     You are overwhelmed with terror!
+0:00:12  GAME     You are fleeing from a dreadroot!
+0:00:12  GAME     You pass by a set of stairs up.
+0:00:12  GAME     You pass by a set of stairs down and a wire strand (20').
+0:00:12  GAME     Rustwell, surface, Harvest Dawn
+0:00:12  GAME     You take the wire strand (20').
+0:00:12  GAME     You now have 70 feet of copper wire.
+0:00:12  GAME     You pass by a wire strand (176').
+0:00:12  GAME     You take the wire strand (176').
+0:00:12  GAME     You have finished the step, Find 200 Feet of Wire, of the quest Weirdwire Conduit... Eurekal!
+0:00:12  GAME     You pass by the rust wells.
+0:00:12  GAME     Qud, surface, Harvest Dawn
+0:00:12  GAME     You pass by some desert canyons.
+0:00:12  GAME     You pass by some desert canyons.
+0:00:12  GAME     You pass by some salt marsh.
+0:00:12  GAME     You take a sip of fresh water from your waterskin.
+0:00:12  GAME     You pass by some salt marsh.
+0:00:12  GAME     You pass by Joppa.
+0:00:12  GAME     Joppa, Waxing Beetle Moon
+0:00:12  GAME     The wind intensifies to a fresh breeze, blowing from the north.
+0:00:12  GAME     Tam, dromad merchant has restocked his inventory!
+0:00:12  GAME     Argyve has restocked his inventory!
+0:00:12  GAME     Argyve takes the wire strand (1').
+0:00:12  GAME     Argyve takes the wire strand (199').
+0:00:12  GAME     You have gained the activated ability Recoil.
+0:00:12  GAME     You now have 46 feet of copper wire.
+0:00:12  GAME     You receive a Joppa recoiler!
+0:00:12  GAME     You have finished the step, Return to Argyve, of the quest Weirdwire Conduit... Eureka!!
+0:00:12  GAME     You have completed the quest Weirdwire Conduit... Eureka!!
+0:00:12  OPENSKY  Sreat! NJjw, continue on the| = o
+0:00:16  OPENSKY  lest chaiIE to reach Grit Gratd = o
+0:01:06  GAME     You receive a droid scrambler and a stamped data disk!
+0:01:06  GAME     You have received a new quest, A Canticle for Barathrum!
+0:01:52  GAME     You pass by a sign.
+0:01:52  GAME     You pass by a watervine.
+0:01:52  GAME     You pass by a watervine.
+0:01:52  GAME     You pass by some brinestalk.
+0:01:52  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a watervine.
+0:01:56  GAME     You pass by a floor cushion.
+0:02:34  GAME     Tam takes the reinforced pocketed vest.
+0:02:34  GAME     Tam takes the 1iron vinereaper.
+0:02:34  GAME     Tam takes the beaded bracelet.
+0:02:34  GAME     You take the wooden arrow x73.
+0:02:34  GAME     You take the clastyne slippers.
+0:02:34  GAME     Trade complete!
+0:02:58  GAME     You unequip your feathered leather moccasins.
+0:02:58  GAME     You equip the clastyne slippers.
+0:02:58  GAME     Your feathered leather moccasins were unequiipped.
+0:03:06  GAME     You reload your short bow with a wooden arrow.
+0:03:15  GAME     You make camp.
+0:03:27  GAME     You toss a sprinkle of croc meat, a luminous hatter's right hand, a swaddled dogthorn leaf, and a pinch of retrieved glowfish cheek into a pot and stir.
+0:03:31  GAME     You eat the meal.
+0:03:35  GAME     You pass by Joppa.
+0:03:40  GAME     Qud, surface, Waning Beetle Moon
+0:04:17  GAME     You take a sip of fresh water from your waterskin.
+0:04:17  GAME     You pass by some salt marsh.
+0:04:21  GAME     Salt marsh, surface, The Shallows
+0:04:21  GAME     You're lost! Regain your bearings by exploring your surroundings.
+0:04:30  GAME     You pass by a watervine.
+0:04:30  GAME     You pass by some brinestalk.
+0:04:30  GAME     You pass by some brinestalk.
+0:04:30  GAME     You harvest a vinewafer from the southwest.
+0:04:30  GAME     You pass by some brinestalk.
+0:04:30  GAME     You harvest a vinewafer from the southwest.
+0:04:30  GAME     You pass by a watervine.
+0:04:30  GAME     You pass by a watervine.
+0:04:30  GAME     You pass by a watervine.
+0:04:30  GAME     You pass by a watervine.
+0:04:30  GAME     You harvest a vinewafer from the west.
+0:04:30  GAME     You pass by a watervine.
+0:04:30  GAME     You harvest a vinewafer from the southwest.
+0:04:34  GAME     You pass by some brinestalk.
+0:04:38  GAME     You pass by some brinestalk.
+0:04:38  GAME     You pass by a watervine.
+0:04:38  GAME     You harvest a vinewafer from the northwest.
+0:04:38  GAME     You pass by a watervine and some brinestalk.
+0:04:38  GAME     You see a croc to the northwest and stop exploring.
+0:04:38  GAME     You see a croc to the northwest and stop exploring.
+0:04:42  GAME     You see a croc to the northwest and stop exploring.
+0:04:46  GAME     You see a croc to the northwest and stop moving.
+0:04:50  GAME     You pass by some brinestalk.
+0:04:50  GAME     You see a croc to the northwest and stop moving.
+0:04:55  GAME     You see a croc to the northwest and stop exploring.
+0:05:03  GAME     You hit the croc (x1) with a wooden arrow for 1 damage!
+0:05:03  GAME     You reload your short bow with a wooden arrow.
+0:05:11  GAME     You hit something to the northwest!
+0:05:11  GAME     You reload your short bow with a wooden arrow.
+0:05:15  GAME     You hit the croc (x1) with a wooden arrow for 4 damage!
+0:05:15  GAME     You reload your short bow with a wooden arrow.
+0:05:20  GAME     You hit the croc (x1) with a wooden arrow for 2 damage!
+0:05:20  GAME     You reload your short bow with a wooden arrow.
+0:05:20  GAME     You blur through spacetime.
+0:05:20  GAME     You multiply.
+0:05:36  GAME     A force bubble pops into being around opensky «
+0:05:45  GAME     The croc dies!
+0:05:45  GAME     You gain 37 XP!
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You pass by some brinestalk.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You pass by a watervine and some brinestalk.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You harvest a vinewafer from the northwest.
+0:05:53  GAME     The force bubble around opensky snaps off.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     Opensky to the east disappears.
+0:05:53  GAME     The force bubble around opensky snaps off.
+0:05:53  GAME     Opensky to the northeast disappears.
+0:05:53  GAME     The force bubble around opensky snaps off.
+0:05:53  GAME     You harvest a vinewafer from the west.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You harvest a vinewafer from the southwest.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You pass by a watervine.
+0:05:53  GAME     You harvest a vinewafer from the southeast.
+0:06:01  GAME     You pass by a watervine.
+0:06:01  GAME     You pass by a watervine.
+0:06:01  GAME     You pass by a watervine.
+0:06:01  GAME     You pass by a watervine.
+0:06:01  GAME     You pass by a watervine.
+0:06:05  GAME     Salt marsh, workshop of Nuyushur, legendary glover, surface, Harvest Dawn
+0:06:05  GAME     You discover the workshop of Nuyushur, legendary glover!
+0:06:10  GAME     You have gained a level! You are now level 7! You gain 4 hitpoints You gain 94 Skill Points You gain 1 Mutation Point
+0:06:14  GAME     You note the location of the workshop of Nuyushur, legendary glover in the Locations > Merchants section of your journal.
+0:06:55  GAME     The wind begins blowing at a gentle breeze from the south.
+0:06:55  GAME     The giant dragonfly begins flying.
+0:06:55  GAME     The giant dragonfly begins flying.
+0:06:55  GAME     The giant dragonfly begins flying.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine and a watervine.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine and some trash.
+0:06:55  GAME     You pass by a watervine and a watervine.
+0:06:55  GAME     You pass by some brinestalk.
+0:06:55  GAME     You harvest a vinewafer.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine and a chest.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by some brinestalk.
+0:06:55  GAME     You wade through a pool of salty water.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You pass by a watervine.
+0:06:55  GAME     You harvest a vinewafer.
+0:06:55  GAME     You pass by a watervine.
+0:06:59  GAME     You pass by a watervine.
+0:06:59  GAME     You pass by a watervine.
+0:06:59  GAME     You pass by a watervine.
+0:07:03  GAME     You pass by a pair of leather gloves.
+0:07:12  GAME     You pass by some brinestalk.
+0:07:12  GAME     You pass by a watervine.
+0:07:12  GAME     You pass by a watervine.
+0:07:12  GAME     You pass by a watervine.
+0:07:12  GAME     You pass by a watervine.
+0:07:12  GAME     You pass by a watervine and a watervine.
+0:07:20  GAME     You pass by a pool of salty water and some brinestalk.
+0:07:20  GAME     You pass by a pool of salty water and some brinestalk.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You pass by a watervine and a woven basket.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You wade through a pool of salty water.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You wade through a pool of salty water.
+0:07:20  GAME     You wade through a pool of salty water.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     You pass by a watervine and some brinestalk.
+0:07:20  GAME     You pass by a watervine.
+0:07:20  GAME     The giant dragonfly begins flying.
+0:07:20  GAME     You pass by a watervine.
+0:07:24  GAME     You pass by a watervine.
+0:07:24  GAME     You pass by a watervine.
+0:07:24  GAME     You pass by a watervine.
+0:07:24  GAME     You pass by a watervine.
+0:07:24  GAME     You pass by a watervine.
+0:07:28  GAME     You pass by a watervine.
+0:07:28  GAME     You pass by a watervine and some brinestalk.
+0:07:28  GAME     You wade through a pool of salty water.
+0:07:28  GAME     Salt marsh, surface, Harvest Dawn
+0:07:28  GAME     The wind begins blowing at a fresh breeze from the southwest.
+0:07:49  GAME     You reload your short bow with a wooden arrow.
+0:07:53  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 3 damage!
+0:07:53  GAME     The snapjaw scavenger dies!
+0:07:53  GAME     You gain 5 XP!
+0:07:53  GAME     You reload your short bow with a wooden arrow.
+0:08:02  GAME     You pass by a watervine.
+0:08:02  GAME     You pass by a watervine and a dogthorn tree.
+0:08:10  GAME     Your wooden arrow fails to penetrate the snapjaw scavenger's armor!
+0:08:10  GAME     You reload your short bow with a wooden arrow.
+0:08:18  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 4 damage!
+0:08:18  GAME     The snapjaw scavenger dies!
+0:08:18  GAME     You gain 5 XP!
+0:08:18  GAME     You reload your short bow with a wooden arrow.
+0:08:23  GAME     You pass by a watervine.
+0:08:23  GAME     The snapjaw scavenger dies!
+0:08:31  GAME     You reload your short bow with a wooden arrow.
+0:08:35  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 4 damage!
+0:08:35  GAME     The snapjaw scavenger dies!
+0:08:35  GAME     You gain 5 XP!
+0:08:35  GAME     You reload your short bow with a wooden arrow.
+0:08:39  GAME     You reload your short bow with a wooden arrow.
+0:08:48  GAME     You reload your short bow with a wooden arrow.
+0:08:48  GAME     You reload your short bow with a wooden arrow.
+0:08:56  GAME     You reload your short bow with a wooden arrow.
+0:08:56  GAME     You hit the snapjaw scavenger (x1) with a wooden arrow for 2 damage!
+0:08:56  GAME     You reload your short bow with a wooden arrow.
+0:09:17  GAME     You pass by a watervine.
+0:09:17  GAME     You pass by a watervine.
+0:09:17  GAME     The snapjaw scavenger dies!
+0:09:29  GAME     You pass by a watervine.
+0:09:29  GAME     You pass by a watervine.
+0:09:29  GAME     You pass by a watervine.
+0:09:29  GAME     The wet glowfish dies!
+0:09:29  GAME     You pass by a watervine.
+0:09:29  GAME     The snapjaw scavenger dies!
+0:09:29  GAME     You pass by a watervine.
+0:09:29  GAME     You pass by a watervine.
+0:09:46  GAME     You pass by a watervine and a watervine.
+0:09:46  GAME     You pass by a watervine.
+0:09:46  GAME     You recognize the area and stop being lost!
+0:09:50  GAME     Salt marsh, surface, Harvest Dawn
+0:09:50  GAME     The wind changes direction from the northwest to the north.
+0:09:54  GAME     You pass by some salt marsh.
+0:09:54  GAME     Qud, surface, Harvest Dawn
+0:09:58  GAME     You pass by some salt marsh.
+0:10:03  GAME     You take a sip of fresh water from your waterskin.
+0:10:03  GAME     You pass by some desert canyons.
+0:10:11  GAME     You pass by some desert canyons.
+0:10:11  GAME     You pass by some desert canyons.
+0:10:19  GAME     You take a sip of fresh water from your waterskin.
+0:10:19  GAME     You pass by some desert canyons.
+0:10:19  GAME     You pass by some desert canyons.
+0:10:19  GAME     You pass by some desert canyons.
+0:10:28  GAME     You pass by some desert canyons.
+0:10:28  GAME     You take a sip of fresh water from your waterskin.
+0:10:28  GAME     You pass by some hills.
+0:10:28  GAME     You pass by some desert canyons.
+0:10:32  GAME     You pass by some desert canyons.
+0:10:36  GAME     You take a sip of fresh water from your waterskin.
+0:10:36  GAME     You pass by some jungle.
+0:10:36  GAME     You pass by some jungle.
+0:10:36  GAME     You pass by some flower fields.
+0:10:40  GAME     You take a sip of fresh water from your waterskin.
+0:10:40  GAME     You pass by some jungle.
+0:10:44  GAME     You pass by some jungle.
+0:10:44  GAME     You pass by some jungle.
+0:10:53  GAME     You take a sip of fresh water from your waterskin.
+0:10:53  GAME     You pass by Grit Gate.
+0:10:53  GAME     You pass by a ziv bough.
+0:10:53  GAME     Grit Gate, surface, Jeweled Dusk
+0:10:53  GAME     The wind begins blowing at a fresh breeze from the southwest.
+0:11:01  GAME     You have finished the step, Travel to Grit Gate, of the quest A Canticle for Barathrum!
+0:11:34  GAME     You peer into the future.
+0:11:43  GAME     You blur through spacetime.
+0:11:43  GAME     You multiply.
+0:11:51  GAME     The guillipede switches to aggressive stance.
+0:11:59  GAME     You hit the giant centipede (x1) with a wooden arrow for 1 damage!
+0:11:59  GAME     You reload your short bow with a wooden arrow.
+0:11:59  GAME     A force bubble pops into being around opensky .
+0:11:59  GAME     Opensky draws a bead on the giant centipede to the northwest. The giant centipede is marked.
+0:12:03  GAME     You hit the giant centipede (x1) with a wooden arrow for 4 damage!
+0:12:03  GAME     You reload your short bow with a wooden arrow.
+0:12:03  GAME     The giant centipede dies!
+0:12:08  GAME     A force bubble pops into being around you.
+0:12:08  GAME     Opensky draws a bead on the giant centipede to the northwest. The giant centipede is marked.
+0:12:08  GAME     A force bubble pops into being around opensky «
+0:12:37  GAME     The giant centipede flinches out of the way of a wooden arrow!
+0:12:37  GAME     You reload your short bow with a wooden arrow.
+0:12:41  GAME     You hit the giant centipede (x1) with a wooden arrow for 1 damage!
+0:12:41  GAME     You reload your short bow with a wooden arrow.
+0:12:41  GAME     The giant centipede dies!
+0:12:45  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+0:12:45  GAME     You reload your short bow with a wooden arrow.
+0:12:49  GAME     You hit the swarmshade tree (x1) with a wooden arrow for 3 damage!
+0:12:49  GAME     You reload your short bow with a wooden arrow.
+0:12:58  GAME     You hit the giant centipede (x1) with a wooden arrow for 4 damage!
+0:12:58  GAME     You reload your short bow with a wooden arrow.
+0:12:58  GAME     The gquillipede flinches out of the way of a wooden arrow!
+0:12:58  GAME     The giant centipede flinches out of the way of a wooden arrow!
+0:13:02  GAME     Your wooden arrow fails to penetrate the ziv bough's armor!
+0:13:02  GAME     You reload your short bow with a wooden arrow.
+0:13:06  GAME     Your wooden arrow fails to penetrate the giant centipede's armor!
+0:13:06  GAME     You reload your short bow with a wooden arrow.
+0:13:06  GAME     Opensky draws a bead on the giant centipede to the northwest. The giant centipede is marked.
+0:13:14  GAME     You hit something to the west!
+0:13:14  GAME     You reload your short bow with a wooden arrow.
+0:13:18  GAME     You hit the ziv bough (x1) with a wooden arrow for 2 damage!
+0:13:18  GAME     You reload your short bow with a wooden arrow.
+0:13:27  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+0:13:27  GAME     You reload your short bow with a wooden arrow.
+0:13:27  GAME     The giant centipede dies!
+0:13:35  GAME     The quillipede flinches out of the way of a wooden arrow!
+0:13:35  GAME     The quillipede switches to defensive stance.
+0:13:43  GAME     You pass by a door.
+0:13:43  GAME     The force bubble around opensky snaps off.
+0:13:43  GAME     Opensky begins sprinting!
+0:13:43  GAME     The force bubble snaps off.
+0:14:04  GAME     You pass by a swarmshade tree.
+0:14:04  GAME     You see a spark tick to the north and stop moving.
+0:14:17  GAME     You begin sprinting!
+0:14:33  GAME     You stop sprinting.
+0:14:42  GAME     You pass by a set of stairs down.
+0:14:42  GAME     You pass by a set of stairs up.
+0:14:42  GAME     Lower tunnels, Grit Gate, 1 stratum deep, Jeweled Dusk
+0:15:07  GAME     You hit the giant centipede (x1) with a wooden arrow for 3 damage!
+0:15:07  GAME     You reload your short bow with a wooden arrow.
+0:15:11  GAME     Your shot goes wild!
+0:15:11  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+0:15:11  GAME     You reload your short bow with a wooden arrow.
+0:15:11  GAME     The segmented mirthworm doesn't penetrate your armor with its bite! [12]
+0:15:11  GAME     The giant centipede hits (x1) for 1 damage with its bite. [17]
+0:15:15  GAME     The giant centipede flinches out of the way of a wooden arrow!
+0:15:15  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+0:15:15  GAME     You reload your short bow with a wooden arrow.
+0:15:15  GAME     The giant centipede hits (x1) for 3 damage with its bite. [12]
+0:15:15  GAME     The bloody segmented mirthworm critically hits (x1) for 1 damage with its bite. [18]
+0:15:15  GAME     Your leather cap was cracked.
+0:15:15  GAME     The bloody giant centipede hits (x1) for 1 damage with its bite. [19]
+0:15:28  GAME     Your shot goes wild!
+0:15:28  GAME     Your wooden arrow fails to penetrate the sandstone's armor!
+0:15:28  GAME     You reload your short bow with a wooden arrow.
+0:15:28  GAME     An electrical arc leaps toward the giant centipede to the east!
+0:15:28  GAME     The giant centipede dies!
+0:15:28  GAME     The bloody segmented mirthworm hits (x1) for 2 damage with its bite. [13]
+0:15:28  GAME     The bloody giant centipede hits (x1) for 2 damage with its bite. [11]
+0:15:28  GAME     The electrofuge hits (x1) for 3 damage with its bite. [19]
+0:15:40  GAME     An electrical arc leaps toward the electrofuge to the northwest!
+0:15:40  GAME     The electrofuge seems to have absorbed some of the electrical charge.
+0:15:40  GAME     The bloody giant centipede hits (x1) for 3 damage with its bite. [12]
+0:15:40  GAME     The bloody giant centipede hits (x1) for 2 damage with its bite. [18]
+0:15:40  GAME     The electrofuge misses you with its bite! [3 vs 9]
+0:15:40  GAME     The bloody segmented mirthworm misses you with its bite! [9 vs 9]
+0:16:05  GAME     An electrical arc leaps toward the electrofuge to the northwest!
+0:16:05  GAME     The electrofuge seems to have absorbed some of the electrical charge.
+0:16:05  GAME     The electrical arc leaps toward the puddle of salty blood to the southwest!
+0:16:05  GAME     The electrofuge dies!
+0:16:13  GAME     An electrical arc leaps toward the segmented mirthworm to the northeast!
+0:16:13  GAME     The segmented mirthworm dies!
+0:16:18  GAME     An electrical arc leaps toward the bloody segmented mirthworm to the north!
+0:16:30  GAME     An electrical arc leaps toward the bloody segmented mirthworm to the northeast!
+0:16:30  GAME     The bloody segmented mirthworm dies!
+0:16:38  GAME     An electrical arc leaps toward the giant centipede to the east!
+0:16:38  GAME     The giant centipede dies!
+0:16:55  GAME     You pass by a set of stairs down.
+0:17:03  GAME     An electrical arc leaps toward the spark tick to the southeast!
+0:17:03  GAME     The spark tick dies!
+0:17:12  GAME     You hit something to the east!
+0:17:12  GAME     You reload your short bow with a wooden arrow.
+0:17:20  GAME     An electrical arc leaps toward the bloody giant centipede to the southwest!
+0:17:20  GAME     The electrical arc leaps toward the fulcrete to the southwest!
+0:17:20  GAME     The bloody giant centipede dies!
+0:17:28  GAME     You stop resting because you see something shooting at you.
+0:17:28  GAME     A slug hits you (x2) from the west for 10 damage!
+0:17:28  GAME     Your health has dropped below 40%!
+0:17:58  GAME     You pass by a set of stairs down.
+0:18:02  GAME     You pass by a set of stairs up.
+0:18:02  GAME     Lower tunnels, Grit Gate, 2 strata deep, Jeweled Dusk
+0:18:10  GAME     You pass by a set of stairs down.
+0:18:10  GAME     Lower tunnels, Grit Gate, 1 stratum deep, Jeweled Dusk
+0:19:00  GAME     You take a sip of fresh water from your waterskin.
+0:19:17  GAME     You pass by a set of stairs down.
+0:19:25  GAME     You peer into the future.
+0:19:25  GAME     You pass by a set of stairs up.
+0:19:25  GAME     Lower tunnels, Grit Gate, 2 strata deep, The Shallows
+0:19:33  GAME     A force bubble pops <into being around you.
+0:19:38  GAME     You blur through spacetime.
+0:19:38  GAME     You multiply.
+0:19:46  GAME     You begin sprinting!
+0:19:46  GAME     Opensky begins sprinting!
+0:19:46  GAME     An electrical arc leaps toward the fulcrete to the southeast!
+0:19:46  GAME     Opensky draws a bead on the spark tick to the southwest. The spark tick is marked.
+0:19:46  GAME     Opensky stops sprinting.
+0:19:46  GAME     The electrofuge discharges an electrical arc!
+0:19:46  GAME     An electrical arc leaps from the electrofuge toward opensky to the west!
+0:19:46  GAME     The electrical arc leaps toward the spark tick to the southeast!
+0:19:50  GAME     An electrical arc leaps toward opensky to the northwest!
+0:19:50  GAME     The electrical arc leaps toward the spark tick to the northeast!
+0:19:54  GAME     An electrical arc leaps toward opensky to the northwest!
+0:19:54  GAME     Opensky's shot goes wild!
+0:19:54  GAME     An electrical arc leaps toward opensky to the northwest!
+0:19:54  GAME     An electrical arc leaps toward opensky to the northwest!
+0:19:54  GAME     You stop sprinting.
+0:19:58  GAME     An electrical arc leaps toward opensky to the northwest!
+0:19:58  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:19:58  GAME     Opensky's shot goes wild!
+0:19:58  GAME     An electrical arc leaps toward opensky to the northwest!
+0:19:58  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:20:15  GAME     Opensky's shot goes wild!
+0:20:15  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:20:15  GAME     An electrical arc leaps toward bloody opensky to the east!
+0:20:15  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:20:15  GAME     The electrical arc leaps toward the puddle of blood to the north!
+0:20:15  GAME     The electrical arc leaps toward the bloody fulcrete to the northeast!
+0:20:15  GAME     An electrical arc leaps toward opensky to the northwest!
+0:20:15  GAME     An electrical arc leaps toward bloody opensky to the east!
+0:20:15  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:20:15  GAME     Bloody opensky swims before your eyes!
+0:20:19  GAME     An electrical arc leaps toward bloody opensky to the east!
+0:20:19  GAME     Opensky's shot goes wild!
+0:20:19  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:20:19  GAME     An electrical arc leaps toward opensky to the northwest!
+0:20:19  GAME     Opensky swims before your eyes!
+0:20:19  GAME     Bloody opensky begins sprinting!
+0:20:19  GAME     Bloody opensky draws a bead on the giant centipede to the southwest. The giant centipede is marked.
+0:20:19  GAME     Bloody opensky stops sprinting.
+0:20:19  GAME     An electrical arc leaps toward bloody opensky to the east!
+0:20:19  GAME     Opensky's shot goes wild!
+0:20:19  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:20:19  GAME     The electrical arc leaps toward the puddle of blood to the north!
+0:20:19  GAME     An electrical arc leaps toward opensky to the northwest!
+0:20:19  GAME     An electrical arc leaps toward bloody opensky to the south!
+0:20:19  GAME     An electrical arc leaps toward bloody opensky to the east!
+0:20:23  GAME     Bloody opensky's shot goes wild!
+0:20:23  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:20:23  GAME     An electrical arc leaps toward bloody opensky to the south!
+0:20:23  GAME     An electrical arc leaps toward opensky to the northwest!
+0:20:23  GAME     An electrical arc leaps toward bloody opensky to the east!
+0:20:23  GAME     The electrical arc leaps toward the puddle of blood to the north!
+0:20:23  GAME     Bloody opensky's shot goes wild!
+0:20:23  GAME     An electrical arc leaps toward bloody opensky to the west!
+0:20:23  GAME     Bloody opensky dies!
+0:20:23  GAME     The force bubble around bloody opensky snaps off.
+0:20:23  GAME     The electrical arc leaps toward the puddle of blood to the north!
+0:20:23  GAME     An electrical arc leaps toward opensky to the northwest!
+0:20:23  GAME     The electrofuge discharges an electrical arc!
+0:20:23  GAME     An electrical arc leaps from the electrofuge toward opensky to the west!
+0:20:32  GAME     [log view changed]
+0:20:32  GAME     The electrical arc leaps toward the giant centipede to the west!
+0:20:32  GAME     An electrical arc leaps toward opensky to the northwest!
+0:20:32  GAME     The electrical arc leaps toward the electrofuge to the east!
+0:20:32  GAME     The electrofuge seems to have absorbed some of the electrical charge.
+0:20:32  GAME     An electrical arc leaps toward opensky to the northeast!
+0:20:32  GAME     Bloody opensky begins bleeding!
+0:20:32  GAME     The hide-sheathed hermit launches into a flurry of attacks!
+0:20:32  GAME     An electrical arc leaps toward bloody opensky to the northwest!
+0:20:32  GAME     The electrical arc leaps toward the puddle of salty blood to the north!
+0:20:32  GAME     The electrical arc leaps toward the bloody electrofuge to the southeast!
+0:20:32  GAME     The bloody electrofuge seems to have absorbed some of the electrical charge.
+0:20:32  GAME     An electrical arc leaps toward bloody opensky to the northeast!
+0:20:32  GAME     The electrical arc leaps toward the puddle of salty blood to the north!
+0:20:32  GAME     An electrical arc leaps toward bloody opensky to the northwest!
+0:20:32  GAME     The electrical arc leaps toward the puddle of salty blood to the north!
+0:20:32  GAME     An electrical arc leaps toward bloody opensky to the southeast!
+0:20:32  GAME     An electrical arc leaps toward bloody opensky to the northeast!
+0:20:32  GAME     Bloody opensky dies!
+0:20:32  GAME     The force bubble around bloody opensky snaps off.
+0:20:32  GAME     An electrical arc leaps toward the waydroid to the northwest!
+0:20:32  GAME     The force bubble snaps off.
+0:20:36  GAME     A young ivory strikes!
+0:20:36  GAME     You take 7 damage from the young ivory's impalement.
+0:20:36  GAME     You begin bleeding!
+0:20:36  GAME     You take 2 damage from bleeding.
+0:20:36  GAME     You pass by a puddle of blood.
+0:20:36  GAME     You take 2 damage from bleeding.
+0:20:44  GAME     You stop bleeding.
+0:20:44  GAME     The giant centipede hits (x1) for 3 damage with its bite. [10]
+0:20:44  GAME     The giant centipede misses you with its bite! [4 vs 9]
+0:20:44  GAME     The giant centipede hits (x1) for 3 damage with its bite. [19]
+0:20:44  GAME     You miss with your staff! [8 vs 10]
+0:20:44  GAME     The giant centipede misses you with its bite! [8 vs 9]
+0:20:44  GAME     The giant centipede misses you with its bite! [6 vs 9]
+0:20:44  GAME     The giant centipede dies!
+0:20:48  GAME     The giant centipede doesn't penetrate your armor with its bite! [12]
+0:21:05  OPENSKY  I've reached Grit Gate. On arrival the game
+0:21:05  OPENSKY  showed "You have finished the step, Travel to
+0:21:05  OPENSKY  Grit Gate, of the quest A Canticle for
+0:21:05  OPENSKY  Barathrum!" and gave 500 XP. I haven't
+0:21:05  OPENSKY  delivered the disk yet: the Barathrumites are
+0:21:05  OPENSKY  somewhere further down, and I haven't met
+0:21:05  OPENSKY  any of them
+0:21:05  OPENSKY  Where I am now: one level below the surface
+0:21:05  OPENSKY  on the stairs down. I'm at 34/34 HP, level 7, a
+0:21:05  OPENSKY  bit hungry, and still carrying the disk
+0:21:05  OPENSKY  How I got here
+0:21:09  ----     [screen idle for about 11 min]
+0:32:03  OPENSKY  Lostin the marsh: I lost my way one
+0:32:03  OPENSKY  square out of J?gr)a. Wandering led me to
+0:32:03  OPENSKY  a legendary glowy's workshop, which
+0:32:03  OPENSKY  gave 1,350 XP and a level
+0:32:08  OPENSKY  hadn't seen me. a
+0:32:08  OPENSKY  Closest call: I went down the first stairs
+0:32:08  OPENSKY  with my bubble and fugue still recharging
+0:32:08  OPENSKY  and got down to 12 HP. Argyve's
+0:32:08  OPENSKY  scrambler keeps the gate's waydroids
+0:32:08  OPENSKY  neutral, so I stopped trading bites and led
+0:32:08  OPENSKY  the pack past one. It killed them all
+0:32:08  OPENSKY  What's in the way: I looked at the next level
+0:32:08  OPENSKY  in a vision, then came back
+0:32:08  OPENSKY  At least five eleitric ticks and
+0:32:08  OPENSKY  electrofuges wait around the stairs, with
+0:32:08  OPENSKY  centipedes close by. v
+0:32:12  OPENSKY  11 @ VISIUIL, UISH LallS waun
+0:32:12  OPENSKY  The east side is a dead end with a hidden
+0:32:12  OPENSKY  young ivory that stabs
+0:32:12  OPENSKY  There seems to be a gap in the south
+0:32:12  OPENSKY  wall, which I haven't explored
+0:32:12  OPENSKY  Foresight needs abitt 425 turns to recharge
+0:32:12  OPENSKY  My plan is to rest here first, then lure the ticks
+0:32:12  OPENSKY  up to a waydroid a few at a time and try the
+0:32:12  OPENSKY  south gap. Shall I go on and deliver the disk?
+0:32:20  OPENSKY  I think you shouldfear vl &) 6
+0:34:21  GAME     [log view changed]
+0:34:21  GAME     You pass by a set of stairs up.
+0:34:21  GAME     You pass by a burnt capacitor.
+0:34:21  GAME     You take the burnt capacitor.
+0:34:25  GAME     You pass by a puddle of oil.
+0:34:25  GAME     You slip on the oil!
+0:34:25  GAME     OUCH! You collide with some fulcrete.
+0:34:29  GAME     You see an eyeless crab to the northwest and stop exploring.
+0:34:46  GAME     Your wooden arrow fails to penetrate the waydroid's armor!
+0:34:46  GAME     You reload your short bow with a wooden arrow.
+0:34:54  GAME     The eyeless crab slips on the oil!
+0:35:03  GAME     You blur through spacetime.
+0:35:03  GAME     You multiply.
+0:35:03  GAME     Opensky draws a bead on the eyeless crab to the west. The eyeless crab is marked.
+0:35:23  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:35:23  GAME     You reload your short bow with a wooden arrow.
+0:35:28  GAME     Opensky draws a bead on the eyeless crab to the west. The eyeless crab is marked.
+0:35:28  GAME     A force bubble pops into being around opensky .
+0:35:36  GAME     A force bubble pops into being around opensky .
+0:35:48  GAME     Opensky begins sprinting!
+0:35:48  GAME     Opensky begins sprinting!
+0:35:48  GAME     Opensky draws a bead on the eyeless crab to the northwest. The eyeless crab is marked.
+0:35:48  GAME     Opensky stops sprinting.
+0:35:48  GAME     Opensky hits you (x1) with a wooden arrow for 2 damage!
+0:35:57  GAME     A force bubble pops into being around you.
+0:35:57  GAME     An electrical arc leaps toward the albino ape to the southeast!
+0:35:57  GAME     The electrical arc leaps toward the eyeless crab to the east!
+0:35:57  GAME     The electrical arc leaps toward the forcefield to the southeast!
+0:35:57  GAME     The electrical arc leaps toward the forcefield to the east!
+0:35:57  GAME     The electrical arc leaps toward the forcefield to the east!
+0:35:57  GAME     The electrical arc leaps toward the giant centipede to the southeast!
+0:35:57  GAME     The giant centipede dies!
+0:35:57  GAME     Opensky begins sprinting!
+0:36:05  GAME     You hit the giant centipede (x1) with a wooden arrow for 2 damage!
+0:36:05  GAME     You reload your short bow with a wooden arrow.
+0:36:05  GAME     An electrical arc leaps toward the electrofuge to the southeast!
+0:36:05  GAME     The electrofuge seems to have absorbed some of the electrical charge.
+0:36:09  GAME     You hit the giant centipede (x2) with a wooden arrow for 5 damage!
+0:36:09  GAME     You reload your short bow with a wooden arrow.
+0:36:09  GAME     The eyeless crab is dazed.
+0:36:09  GAME     The eyeless crab reels from the force of the albino ape's bludgeoning.
+0:36:09  GAME     The albino ape dies!
+0:36:18  GAME     You hit the giant centipede (x3) with a wooden arrow for 4 damage!
+0:36:18  GAME     The giant centipede dies!
+0:36:18  GAME     You reload your short bow with a wooden arrow.
+0:36:22  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:36:22  GAME     You reload your short bow with a wooden arrow.
+0:36:22  GAME     Opensky stops sprinting.
+0:36:22  GAME     Opensky draws a bead on the eyeless crab to the northwest. The eyeless crab is marked.
+0:36:30  GAME     You draw a bead on the eyeless crab. The eyeless crab is marked.
+0:36:30  GAME     You hit the eyeless crab (x1) with a wooden arrow for 4 damage!
+0:36:30  GAME     You reload your short bow with a wooden arrow.
+0:36:34  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:36:34  GAME     You reload your short bow with a wooden arrow.
+0:36:34  GAME     Opensky stops sprinting.
+0:36:34  GAME     An electrical arc leaps toward the electrofuge to the east!
+0:36:34  GAME     The electrofuge seems to have absorbed some of the electrical charge.
+0:36:34  GAME     The electrofuge begins bleeding!
+0:36:43  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:36:43  GAME     You reload your short bow with a wooden arrow.
+0:36:43  GAME     The electrofuge discharges an electrical arc!
+0:36:43  GAME     An electrical arc leaps from the electrofuge toward the waydroid to the west!
+0:36:47  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:36:47  GAME     You reload your short bow with a wooden arrow.
+0:36:47  GAME     The electrofuge dies!
+0:36:55  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:36:55  GAME     You reload your short bow with a wooden arrow.
+0:36:59  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:36:59  GAME     You reload your short bow with a wooden arrow.
+0:36:59  GAME     Opensky to the west disappears.
+0:36:59  GAME     The force bubble around opensky snaps off.
+0:36:59  GAME     Opensky to the northwest disappears.
+0:36:59  GAME     The force bubble around opensky snaps off.
+0:36:59  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:36:59  GAME     You reload your short bow with a wooden arrow.
+0:36:59  GAME     An electrical arc leaps toward the eyeless crab to the south!
+0:36:59  GAME     The eyeless crab dies!
+0:37:08  GAME     The force bubble snaps off.
+0:37:12  GAME     You see a giant centipede to the southeast and stop exploring.
+0:37:24  GAME     You hit the sandstone (x1) with a wooden arrow for 3 damage!
+0:37:24  GAME     You reload your short bow with a wooden arrow.
+0:37:33  GAME     You have lost sight of the giant centipede.
+0:37:49  GAME     An electrical arc leaps toward the giant centipede to the east!
+0:37:49  GAME     The giant centipede dies!
+0:37:53  GAME     You make camp.
+0:38:06  GAME     You gather some fixings: a chameleon horn, a burnt capacitor, some bulgur, and some slug spit. You toss them in a pot and stir.
+0:38:06  GAME     You eat the meal.
+0:38:35  GAME     You take a sip of fresh water from your waterskin.
+0:38:43  GAME     [log view changed]
+0:38:43  GAME     The electrofuge dies!
+0:38:43  GAME     Your wooden arrow fails to penetrate the L] 1 rt bow with a wooden ails to penetrate the rt bow with a wooden disappears. round opensky snaps off. hwest disappears. otherithaninove lor. round opensky snaps off. fails to penetrate the rt bow with a wooden i eaps toward the eyeless ies! aps off. tipede to the southeast ne (x1) with a wooden [Keypad -] Move Up rt bow with a wooden of the giant centipede. eaps toward the giant )
+0:38:43  GAME     The giant centipede dies!
+0:38:43  GAME     You make camp.
+0:38:43  GAME     You gather some fixings: a chameleon horn, a burnt capacitor, some bulgur, and some slug spit. You toss them in a pot and stir.
+0:38:43  GAME     You eat the meal.
+0:38:43  GAME     You take a sip of fresh water from your waterskin.
+0:39:08  GAME     [log view changed]
+0:39:08  GAME     The force bubble around opensky snaps off.
+0:39:08  GAME     Your wooden arrow fails to penetrate the eyeless crab's armor!
+0:39:08  GAME     You reload your short bow with a wooden arrow.
+0:39:08  GAME     An electrical arc leaps toward the eyeless crab to the south!
+0:39:08  GAME     The eyeless crab dies!
+0:39:08  GAME     The force bubble snaps off.
+0:39:08  GAME     You see a giant centipede to the southeast and stop exploring.
+0:39:08  GAME     You hit the sandstone (x1) with a wooden arrow for 3 damage!
+0:39:08  GAME     You reload your short bow with a wooden arrow.
+0:39:08  GAME     You have lost sight of the giant centipede.
+0:39:08  GAME     An electrical arc leaps toward the giant centipede to the east!
+0:39:08  GAME     The giant centipede dies!
+0:39:08  GAME     You make camp.
+0:39:08  GAME     You gather some fixings: a chameleon horn, a burnt capacitor, some bulgur, and some slug spit. You toss them in a pot and stir.
+0:39:08  GAME     You eat the meal.
+0:39:08  GAME     You take a sip of fresh water from your waterskin.
+0:39:08  GAME     You pass by a campfire.
+0:39:08  GAME     You see a giant centipede to the northwest and stop exploring.
+0:39:08  GAME     A force bubble pops into being around you.
+0:39:08  GAME     An electrical arc leaps toward the giant centipede to the east!
+0:39:08  GAME     You hit the giant centipede (x1) with a wooden arrow for 4 damage!
+0:39:08  GAME     The giant centipede dies!
+0:39:08  GAME     You reload your short bow with a wooden arrow.
+0:39:13  GAME     You critically hit the spark tick (x1) with a wooden arrow for 4 damage!
+0:39:13  GAME     The spark tick dies!
+0:39:13  GAME     You reload your short bow with a wooden arrow.
+0:39:13  GAME     An electrical arc leaps toward the giant centipede to the south!
+0:39:13  GAME     The giant centipede begins bleeding!
+0:39:13  GAME     The oily bloody waydroid begins leaking!
+0:39:13  GAME     The giant centipede stops bleeding.
+0:39:17  GAME     You hit the giant centipede (x2) with a wooden arrow for 7 damage!
+0:39:17  GAME     The giant centipede dies!
+0:39:17  GAME     You have gained a level! You are now level 8! You gain 3 hitpoints You gain 94 Skill Points You gain 1 Mutation Point
+0:39:21  GAME     You reload your short bow with a wooden arrow.
+0:39:21  GAME     The bloody oily waydroid stops leaking.
+0:40:15  GAME     The force bubble snaps off.
+0:40:15  GAME     You see a slumberling to the southwest and stop exploring.
+0:40:36  GAME     You see a slumberling to the west and stop moving.
+0:40:53  GAME     You pass by a set of stairs up.
+0:41:05  GAME     You pass by a set of stairs down.
+0:41:05  GAME     This place feels vaguely familiar.
+0:41:05  GAME     Grit Gate, surface, Waning Salt Sun
+0:41:05  GAME     An electrical arc leaps toward you!
+0:41:05  GAME     You take 2 damage from the spark tick's electrical discharge!
+0:41:05  GAME     The spark tick doesn't penetrate your armor with its electric arc! [19]
+0:41:13  GAME     A force bubble pops into being around you.
+0:41:22  GAME     You hit the spark tick (x1) with a wooden arrow for 2 damage!
+0:41:22  GAME     You reload your short bow with a wooden arrow.
+0:41:26  GAME     The spark tick flinches out of the way of a wooden arrow!
+0:41:26  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+0:41:26  GAME     You reload your short bow with a wooden arrow.
+0:41:30  GAME     The spark tick flinches out of the way of a wooden arrow!
+0:41:30  GAME     You critically hit the bloody quillipede (x1) with a wooden arrow for 2 damage!
+0:41:30  GAME     You reload your short bow with a wooden arrow.
+0:41:38  GAME     You draw a bead on the spark tick. The spark tick is marked.
+0:41:38  GAME     You hit the spark tick (x1) with a wooden arrow for 3 damage!
+0:41:38  GAME     The spark tick dies!
+0:41:38  GAME     You reload your short bow with a wooden arrow.
+0:41:47  GAME     You pass by Grit Gate.
+0:41:47  GAME     Qud, surface, Waning Salt Sun
+0:42:16  GAME     The force bubble snaps off.
+0:42:16  GAME     You pass by some jungle.
+0:42:16  GAME     You take a sip of fresh water from your waterskin.
+0:42:16  GAME     You pass by some jungle.
+0:42:16  GAME     You pass by some jungle.
+0:42:24  GAME     Nickel Wheel Damrod, surface, Waning Beetle Moon
+0:42:24  GAME     The wind begins blowing at near gale intensity from the west.
+0:42:24  GAME     You pass by a ziv bough.
+0:42:24  GAME     You discover Nickel Wheel Damrod!
+0:42:28  GAME     You note the location of Nickel Wheel Damrod in the Locations > Ruins section of your journal.
+0:42:37  GAME     You pass by a ziv bough.
+0:42:37  GAME     You pass by a ziv bough and a ziv bough.
+0:42:37  GAME     You pass by a swarmshade tree.
+0:42:37  GAME     You pass by a swarmshade tree.
+0:42:37  GAME     You pass by a ziv bough.
+0:42:37  GAME     You pass by a swarmshade tree.
+0:42:37  GAME     You pass by a swarmshade tree.
+0:42:37  GAME     You pass by a ziv bough.
+0:42:37  GAME     You pass by a ziv bough.
+0:42:37  GAME     You pass by a swarmshade tree.
+0:42:37  GAME     You pass by a swarmshade tree.
+0:42:37  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a swarmshade tree and a ziv bough.
+0:42:41  GAME     You pass by a swarmshade tree.
+0:42:41  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a door.
+0:42:41  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a star palm.
+0:42:41  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a swarmshade tree.
+0:42:41  GAME     You pass by a swarmshade tree.
+0:42:41  GAME     You pass by a ziv bough.
+0:42:41  GAME     You pass by a swarmshade tree.
+0:42:41  GAME     You see a slimy giant amoeba to the southeast and stop exploring.
+0:42:53  GAME     Your wooden arrow fails to penetrate the tarnished chrome's armor!
+0:42:53  GAME     You reload your short bow with a wooden arrow.
+0:42:53  GAME     You have lost sight of the slimy giant amoeba.
+0:43:02  GAME     You see a slimy giant amoeba to the east and stop exploring.
+0:43:23  GAME     You hit the Naphtaali forager (x1) with a wooden arrow for 1 damage!
+0:43:23  GAME     You reload your short bow with a wooden arrow.
+0:43:31  GAME     You hit the Naphtaali forager (x1) with a wooden arrow for 4 damage!
+0:43:31  GAME     You reload your short bow with a wooden arrow.
+0:43:35  GAME     A force bubble pops into being around you.
+0:43:39  GAME     You hit the Naphtaali forager (x2) with a wooden arrow for 4 damage!
+0:43:39  GAME     You reload your short bow with a wooden arrow.
+0:44:04  GAME     You have lost sight of the Naphtaali forager.
+0:44:17  GAME     You stop waiting because something is shooting at you or the tarnished chrome.
+0:44:25  GAME     You pass by some jungle.
+0:44:25  GAME     Qud, surface, The Shallows
+0:44:38  GAME     The force bubble snaps off.
+0:44:38  GAME     You take a sip of fresh water from your waterskin.
+0:44:38  GAME     You pass by some jungle.
+0:44:38  GAME     You pass by some jungle.
+0:44:38  GAME     You pass by some jungle.
+0:44:42  GAME     You take a sip of fresh water from your waterskin.
+0:44:42  GAME     You pass by some jungle.
+0:44:46  GAME     You pass by some desert canyons.
+0:44:46  GAME     You take a sip of fresh water from your waterskin.
+0:44:46  GAME     You pass by some desert canyons.
+0:44:50  GAME     You pass by some hills.
+0:44:50  GAME     You pass by some hills.
+0:44:58  GAME     Hills, surface, Waxing Salt Sun
+0:44:58  GAME     You're lost! Regain your bearings by exploring your surroundings.
+0:45:07  GAME     You see a boar to the northeast and stop exploring.
+0:45:19  GAME     You draw a bead on the boar. The boar s marked.
+0:45:23  GAME     Your wooden arrow fails to penetrate the dogthorn tree's armor!
+0:45:23  GAME     You reload your short bow with a wooden arrow.
+0:45:32  GAME     A force bubble pops into being around you.
+0:45:36  GAME     You hit the boar (x1) with a wooden arrow for 1 damage!
+0:45:36  GAME     You reload your short bow with a wooden arrow.
+0:45:40  GAME     You hit the boar (x1) with a wooden arrow for 3 damage!
+0:45:40  GAME     You reload your short bow with a wooden arrow.
+0:45:48  GAME     You hit the boar (x1) with a wooden arrow for 3 damage!
+0:45:48  GAME     You reload your short bow with a wooden arrow.
+0:45:57  GAME     Your wooden arrow fails to penetrate the boar's armor!
+0:45:57  GAME     You reload your short bow with a wooden arrow.
+0:46:01  GAME     You hit the boar (x1) with a wooden arrow for 3 damage!
+0:46:01  GAME     You reload your short bow with a wooden arrow.
+0:46:05  GAME     Your wooden arrow fails to penetrate the marl's armor!
+0:46:05  GAME     You reload your short bow with a wooden arrow.
+0:46:13  GAME     You hit the boar (x1) with a wooden arrow for 1 damage!
+0:46:13  GAME     You reload your short bow with a wooden arrow.
+0:46:18  GAME     You hit the boar (x1) with a wooden arrow for 4 damage!
+0:46:18  GAME     The boar dies!
+0:46:18  GAME     You gain 12 XP!
+0:46:18  GAME     You reload your short bow with a wooden arrow.
+0:46:26  GAME     The force bubble snaps off.
+0:46:38  GAME     You pass by a dogthorn tree.
+0:46:38  GAME     You stop exploring because you are under attack by a boar.
+0:46:38  GAME     The boar misses you with his bite! [7 vs 11]
+0:46:43  GAME     You blur through spacetime.
+0:46:43  GAME     You multiply.
+0:46:43  GAME     The boar hits (x1) for 3 damage with his bite. [14]
+0:46:47  GAME     You hit (x1) for 2 damage with your staff! [12]
+0:46:47  GAME     The boar doesn't penetrate your armor with his bite! [19]
+0:46:47  GAME     You don't penetrate the boar's armor with your staff. [16]
+0:46:47  GAME     You miss with your torch! [3 vs 6]
+0:46:47  GAME     The boar doesn't penetrate your armor with his bite! [14]
+0:46:51  GAME     You miss with your staff! [6 vs 6]
+0:46:51  GAME     The boar hits (x1) for 2 damage with his bite. [13]
+0:46:51  GAME     The boar dies!
+0:46:51  GAME     You gain 12 XP!
+0:46:55  GAME     You pass by a dogthorn tree.
+0:46:55  GAME     You see a boar to the west and stop exploring.
+0:47:03  GAME     The boar misses you with his bite! [9 vs 11]
+0:47:03  GAME     Opensky draws a bead on the boar to the southwest. The boar is marked.
+0:47:03  GAME     Opensky begins sprinting!
+0:47:03  GAME     Opensky draws a bead on the boar to the southwest. The boar is marked.
+0:47:03  GAME     Opensky stops sprinting.
+0:47:03  GAME     Opensky critically hits you (x1) with a wooden arrow for 2 damage!
+0:47:03  GAME     Opensky hits you (x1) with a wooden arrow for 2 damage!
+0:47:12  GAME     You don't penetrate the boar's armor with your staff. [11]
+0:47:12  GAME     The boar hits (x1) for 1 damage with his bite. [15]
+0:47:28  GAME     The boar misses you with his bite! [6 vs 11]
+0:47:28  GAME     You don't penetrate the boar's armor with your staff. [12]
+0:47:28  GAME     Opensky flinches out of the way of a carbide arrow!
+0:47:28  GAME     The boar misses you with his bite! [7 vs 11]
+0:47:33  GAME     You don't penetrate the boar's armor with your staff. [13]
+0:47:33  GAME     The boar misses you with his bite! [6 vs 11]
+0:47:37  GAME     You hit (x1) for 2 damage with your staff! [14]
+0:47:37  GAME     You don't penetrate the boar's armor with your torch. [17]
+0:47:37  GAME     The boar misses you with his bite! [8 vs 11]
+0:47:37  GAME     You don't penetrate the boar's armor with your staff. [7]
+0:47:37  GAME     The boar misses you with his bite! [2 vs 11]
+0:47:41  GAME     You don't penetrate the boar's armor with your staff. [9]
+0:47:41  GAME     The boar misses you with his bite! [9 vs 11]
+0:47:41  GAME     You miss with your staff! [6 vs 6]
+0:47:41  GAME     The boar hits (x1) for 2 damage with his bite. [17]
+0:47:45  GAME     You miss with your staff! [4 vs 6]
+0:47:45  GAME     The boar misses you with his bite! [11 vs 11]
+0:47:49  GAME     You don't penetrate the boar's armor with your staff. [16]
+0:47:49  GAME     You don't penetrate the boar's armor with your torch. [12]
+0:47:49  GAME     The boar misses you with his bite! [7 vs 11]
+0:47:49  GAME     You don't penetrate the boar's armor with your staff. [8]
+0:47:49  GAME     The boar hits (x1) for 3 damage with his bite. [19]
+0:47:49  GAME     You don't penetrate the boar's armor with your staff. [9]
+0:47:49  GAME     You hit (x1) for 1 damage with your torch! (8l
+0:47:49  GAME     The boar misses you with his bite! [10 vs 11]
+0:47:58  GAME     The boar dies!
+0:47:58  GAME     You gain 12 XP!
+0:48:06  GAME     You make camp.
+0:48:14  GAME     Rummaging over your surroundings, you find these ingredients: some briny dust, a pinch of anise, and an abandoned crust of bread. You toss them in a pot and stir.
+0:48:14  GAME     You eat the meal. It's tastier than usual. 1 Toughness for the rest of the day
+0:48:27  GAME     Opensky to the southwest disappears.
+0:48:27  GAME     The force bubble around opensky snaps off.
+0:48:27  GAME     Opensky to the south disappears.
+0:48:27  GAME     The force bubble around opensky snaps off.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You take a sip of fresh water from your waterskin.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You pass by a dogthorn tree.
+0:48:39  GAME     You see a two-headed boar to the west and stop exploring.
+0:48:52  GAME     You draw a bead on the two-headed boar. The two-headed boar is marked.
+0:48:56  GAME     The two-headed boar begins bleeding!
+0:48:56  GAME     You wound the two-headed boar.
+0:48:56  GAME     You hit the bloody two-headed boar (x1) with a wooden arrow for 1 damage!
+0:48:56  GAME     You reload your short bow with a wooden arrow.
+0:48:56  GAME     The bloody two-headed boar takes 1 damage from bleeding.
+0:49:04  GAME     Your wooden arrow fails to penetrate the marl's armor!
+0:49:04  GAME     You reload your short bow with a wooden arrow.
+0:49:04  GAME     The bloody two-headed boar takes 1 damage from bleeding.
+0:49:08  GAME     A force bubble pops into being around you.
+0:49:08  GAME     The bloody two-headed boar takes 1 damage from bleeding.
+0:49:13  GAME     You hit the bloody two-headed boar (x1) with a wooden arrow for 4 damage!
+0:49:13  GAME     You reload your short bow with a wooden arrow.
+0:49:13  GAME     The salty bloody two-headed boar stops bleeding.
+0:49:21  GAME     You hit the salty bloody two-headed boar (x1) with a wooden arrow for 2 damage!
+0:49:21  GAME     You reload your short bow with a wooden arrow.
+0:49:25  GAME     You hit the salty bloody two-headed boar (x1) with a wooden arrow for 2 damage!
+0:49:25  GAME     You reload your short bow with a wooden arrow.
+0:49:29  GAME     You hit the salty bloody two-headed boar (x1) with a wooden arrow for 2 damage!
+0:49:29  GAME     You reload your short bow with a wooden arrow.
+0:49:38  GAME     You hit the salty bloody two-headed boar (x2) with a wooden arrow for 4 damage!
+0:49:50  GAME     You reload your short bow with a carbide arrow.
+0:49:54  GAME     You blur through spacetime.
+0:49:54  GAME     You multiply.
+0:50:44  GAME     The force bubble snaps off.
+0:50:44  GAME     You have lost sight of the salty bloody two- headed boar.
+0:50:48  GAME     Opensky draws a bead on the salty bloody two- headed boar to the west. The salty bloody two- headed boar is marked.
+0:51:09  GAME     You pass by a dogthorn tree.
+0:51:09  GAME     You pass by a bloody dogthorn tree and a puddle of blood.
+0:51:09  GAME     You pass by a dogthorn tree.
+0:51:09  GAME     You see an irritable tortoise to the northeast and stop exploring.
+0:51:18  GAME     You see an irritable tortoise to the northeast and stop moving.
+0:52:03  GAME     You see an irritable tortoise to the northeast and stop moving.
+0:52:08  GAME     The way is blocked by some marl.
+0:52:08  GAME     The way is blocked by some marl.
+0:52:08  GAME     The way is blocked by some marl.
+0:52:12  GAME     You see an irritable tortoise to the east and stop moving.
+0:52:20  GAME     The boar misses you with his bite! [1 vs 11]
+0:52:20  GAME     You miss with your staff! [4 vs 6]
+0:52:20  GAME     The boar hits (x1) for 1 damage with his bite. [17]
+0:52:20  GAME     You pass by a dogthorn tree.
+0:52:20  GAME     The 1irritable tortoise misses you with his bite! [10 vs 11]
+0:52:33  GAME     A force bubble pops into being around you.
+0:52:33  GAME     The boar misses you with his bite! [9 vs 11]
+0:52:58  GAME     The boar misses you with his bite! [10 vs 11]
+0:53:02  GAME     The boar hits (x1) for 2 damage with his bite. [15]
+0:53:02  GAME     The boar hits (x1) for 3 damage with his bite. [18]
+0:53:10  GAME     The boar misses you with his bite! [7 vs 11]
+0:53:23  GAME     You have lost sight of the boar.
+0:54:33  GAME     You blur through spacetime.
+0:54:33  GAME     You multiply.
+0:54:33  GAME     Opensky draws a bead on the drritable tortoise to the southwest. The drritable tortoise is marked.
+0:55:15  GAME     The drritable tortoise tightens his carapace.
+0:55:15  GAME     The force bubble snaps off.
+0:55:23  GAME     You don't penetrate the boar's armor with your staff. [14]
+0:55:23  GAME     The boar misses you with his bite! [11 vs 11]
+0:55:23  GAME     The 1irritable tortoise's carapace loosens.
+0:55:28  GAME     You hit (x1) for 2 damage with your staff! [21]
+0:55:28  GAME     The boar misses you with his bite! [3 vs 11]
+0:55:28  GAME     The irritable tortoise tightens his carapace.
+0:55:28  GAME     You don't penetrate the boar's armor with your staff. [14]
+0:55:28  GAME     The boar misses you with his bite! [3 vs 11]
+0:55:32  GAME     You don't penetrate the boar's armor with your staff. [7]
+0:55:32  GAME     The boar misses you with his bite! [2 vs 11]
+0:55:32  GAME     The irritable tortoise hits (x1) for 1 damage with his bite. [23]
+0:55:32  GAME     The irritable tortoise's carapace loosens.
+0:55:32  GAME     You don't penetrate the boar's armor with your staff. [17]
+0:55:32  GAME     The boar misses you with his bite! [9 vs 11]
+0:55:40  GAME     Your shot goes wild!
+0:55:40  GAME     You hit the marl (x1) with a carbide arrow for 4 damage!
+0:55:40  GAME     You reload your short bow with a carbide arrow.
+0:55:40  GAME     The boar misses you with his bite! [5 vs 11]
+0:55:40  GAME     The 1drritable tortoise misses you with his bite! [11 vs 11]
+0:55:53  GAME     You begin sprinting!
+0:55:57  GAME     You see a boar to the southeast and stop moving.
+0:56:13  GAME     The irritable tortoise tightens his carapace.
+0:56:22  GAME     The irritable tortoise's carapace loosens.
+0:56:22  GAME     You stop sprinting.
+0:56:34  GAME     The boar doesn't penetrate your armor with his bite! [16]
+0:56:34  GAME     The boar doesn't penetrate your armor with his bite! [14]
+0:56:43  GAME     The way is blocked by some marl.
+0:56:43  GAME     The way is blocked by some marl.
+0:56:51  GAME     The boar critically hits (x2) for 4 damage with his bite. [20]
+0:56:59  GAME     You regain your beardings.
+0:57:03  GAME     Hills, surface, Hindsun
+0:57:03  GAME     You have lost sight of the boar.
+0:57:03  GAME     The wind begins blowing at a very gentle breeze from the southwest.
+0:57:28  GAME     You draw a bead on the boar. The boar s marked.
+0:57:28  GAME     The boar misses you with his bite! [9 vs 11]
+0:57:28  GAME     The boar begins bleeding!
+0:57:28  GAME     You wound the boar.
+0:57:28  GAME     You hit the bloody boar (x1) with a carbide arrow for 3 damage!
+0:57:28  GAME     You reload your short bow with a carbide arrow.
+0:57:28  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:28  GAME     The bloody boar hits (x1) for 3 damage with his bite. [13]
+0:57:37  GAME     Your carbide arrow fails to penetrate the bloody boar's armor!
+0:57:37  GAME     You have no more ammo for your short bow.
+0:57:37  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:37  GAME     The bloody boar hits (x1) for 2 damage with his bite. [12]
+0:57:41  GAME     You pass by a puddle of salty blood.
+0:57:41  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:41  GAME     The bloody boar hits (x1) for 2 damage with his bite. [19]
+0:57:45  GAME     You don't penetrate the bloody boar's armor with your staff. [19]
+0:57:45  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:45  GAME     The bloody boar misses you with his bite! [2 vs 11]
+0:57:45  GAME     You hit (x1) for 2 damage with your staff! [15]
+0:57:45  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:45  GAME     The bloody boar hits (x1) for 1 damage with his bite. [14]
+0:57:45  GAME     You don't penetrate the bloody boar's armor with your staff. [7]
+0:57:45  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:45  GAME     The bloody boar hits (x1) for 3 damage with his bite. [17]
+0:57:49  GAME     You don't penetrate the bloody boar's armor with your staff. [11]
+0:57:49  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:49  GAME     The bloody boar misses you with his bite! [7 vs 11]
+0:57:49  GAME     You don't penetrate the bloody boar's armor with your staff. [16]
+0:57:49  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:49  GAME     The bloody boar dies!
+0:57:49  GAME     You gain 12 XP!
+0:57:58  GAME     [log view changed]
+0:57:58  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:58  GAME     The bloody boar hits (x1) for 3 damage with his bite. [13]
+0:57:58  GAME     Your carbide arrow fails to penetrate the bloody boar's armor!
+0:57:58  GAME     You have no more ammo for your short bow.
+0:57:58  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:58  GAME     The bloody boar hits (x1) for 2 damage with his bite. [12]
+0:57:58  GAME     You pass by a puddle of salty blood.
+0:57:58  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:58  GAME     The bloody boar hits (x1) for 2 damage with his bite. [19]
+0:57:58  GAME     You don't penetrate the bloody boar's armor with your staff. [19]
+0:57:58  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:58  GAME     The bloody boar misses you with his bite! [2 vs 11] st You hit (x1) for 2 damage with your staff! [15]
+0:57:58  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:58  GAME     The bloody boar hits (x1) for 1 damage with his bite. [14]
+0:57:58  GAME     You don't penetrate the bloody boar's armor with your staff. [7]
+0:57:58  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:58  GAME     The bloody boar hits (x1) for 3 damage with his bite. [17]
+0:57:58  GAME     You don't penetrate the bloody boar's armor with your staff. [11]
+0:57:58  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:58  GAME     The bloody boar misses you with his bite! [7 vs 11]
+0:57:58  GAME     You don't penetrate the bloody boar's armor with your staff. [16]
+0:57:58  GAME     The bloody boar takes 1 damage from bleeding.
+0:57:58  GAME     The bloody boar dies!
+0:57:58  GAME     You gain 12 XP!
+0:57:58  GAME     You pass by a puddle of brackish blood.
+0:58:06  GAME     You see an irritable tortoise to the east and stop waiting.
+0:58:06  GAME     You pass by a dogthorn tree.
+0:58:06  GAME     You see an irritable tortoise to the east and stop moving.
+0:58:43  GAME     [log view changed]
+0:58:43  GAME     You pass by a puddle of salty blood.
+0:58:43  GAME     The bloody boar takes 1 damage from bleeding.
+0:58:43  GAME     The bloody boar hits (x1) for 2 damage with his bite. [19]
+0:58:43  GAME     You don't penetrate the bloody boar's armor with your staff. [19]
+0:58:43  GAME     The bloody boar takes 1 damage from bleeding.
+0:58:43  GAME     The bloody boar misses you with his bite! [2 vs 11]
+0:58:43  GAME     You hit (x1) for 2 damage with your staff! [15]
+0:58:43  GAME     The bloody boar takes 1 damage from bleeding.
+0:58:43  GAME     The bloody boar hits (x1) for 1 damage with his bite. [14]
+0:58:43  GAME     You don't penetrate the bloody boar's armor with your staff. [7]
+0:58:43  GAME     The bloody boar takes 1 damage from bleeding.
+0:58:43  GAME     The bloody boar hits (x1) for 3 damage with his bite. [17]
+0:58:43  GAME     You don't penetrate the bloody boar's armor with your staff. [11]
+0:58:43  GAME     The bloody boar takes 1 damage from bleeding.
+0:58:43  GAME     The bloody boar misses you with his bite! [7 vs 11]
+0:58:43  GAME     You don't penetrate the bloody boar's armor with your staff. [16]
+0:58:43  GAME     The bloody boar takes 1 damage from bleeding.
+0:58:43  GAME     The bloody boar dies!
+0:58:43  GAME     You gain 12 XP!
+0:58:43  GAME     You pass by a puddle of brackish blood.
+0:58:43  GAME     You see an irritable tortoise to the east and stop waiting.
+0:58:43  GAME     You pass by a dogthorn tree.
+0:58:43  GAME     You see an irritable tortoise to the east and stop moving.
+0:58:43  GAME     The hide-sheathed hermit launches into a flurry of attacks!
+0:58:43  GAME     The goat dies!
+0:58:43  GAME     The way is blocked by some marl.
+0:58:43  GAME     The way is blocked by some marl.
+0:58:52  GAME     You pass by a goat corpse.
+0:58:52  GAME     The goat dies!
+0:59:00  GAME     You see an irritable tortoise to the southeast and stop moving.
+0:59:13  GAME     The bloated leech bonds with the cannibal.
+0:59:13  GAME     The bloated leech begins to drain Llife essence from the cannibal!
+0:59:13  GAME     The leech bonds with you.
+0:59:13  GAME     The leech begins to drain life essence from you!
+0:59:13  GAME     The honey skunk starts releasing corrosive gas.
+0:59:13  GAME     You resist the leech's life drain!
+0:59:13  GAME     The bloated leech bonds with the honey skunk.
+0:59:13  GAME     The bloated leech begins to drain life essence from the honey skunk!
+0:59:13  GAME     The cannibal dies!
+0:59:13  GAME     You resist the leech's life drain!
+0:59:13  GAME     The bloated leech heals for 1 hit point.
+0:59:13  GAME     You resist the leech's life drain!
+0:59:17  GAME     The drritable tortoise begins bleeding!
+0:59:17  GAME     The bloated leech heals for 1 hit point.
+0:59:17  GAME     You resist the leech's life drain!
+0:59:17  GAME     You resist the leech's life drain!
+0:59:17  GAME     You resist the leech's life drain!
+0:59:17  GAME     You miss with your staff! [6 vs 6]
+0:59:17  GAME     The bloody irritable tortoise tightens his carapace.
+0:59:17  GAME     You resist the leech's life drain!
+0:59:17  GAME     The boar hits (x1) for 3 damage with his bite. [17]
+0:59:33  GAME     A force bubble pops into being around you.
+0:59:33  GAME     You resist the leech's life drain!
+0:59:33  GAME     The bloody dirritable tortoise's carapace loosens.
+0:59:33  GAME     The bloody irritable tortoise stops bleeding.
+0:59:33  GAME     You resist the leech's life drain!
+0:59:33  GAME     You resist the leech's life drain!
+0:59:33  GAME     You resist the leech's life drain!
+0:59:38  GAME     Hills, surface, Jeweled Dusk
+0:59:38  GAME     You have lost sight of the boar.
+0:59:38  GAME     You resist the leech's life drain!
+0:59:38  GAME     The wind begins blowing at a strong breeze from the north.
+0:59:38  GAME     You resist the leech's life drain!
+0:59:42  GAME     You pass by some hills.
+0:59:42  GAME     Qud, surface, Jeweled Dusk
+0:59:50  GAME     You resist the leech's life drain!
+0:59:50  GAME     You resist the leech's life drain!
+0:59:50  GAME     You resist the leech's life drain!
+0:59:50  GAME     You resist the leech's life drain!
+0:59:50  GAME     The force bubble snaps off.
+0:59:50  GAME     You take a sip of fresh water from your waterskin.
+0:59:50  GAME     You pass by some desert canyons.
+0:59:50  GAME     You pass by some desert canyons.
+0:59:50  GAME     You pass by some desert canyons.
+0:59:54  GAME     You pass by some desert canyons.
+0:59:58  GAME     You take a sip of fresh water from your waterskin.
+0:59:58  GAME     You pass by some salt marsh.
+0:59:58  GAME     You pass by some salt marsh.
+1:00:03  GAME     Salt marsh and fungus patch, surface, High Salt Sun
+1:00:03  GAME     You're lost! Regain your bearings by exploring your surroundings.
+1:00:23  GAME     Bismuth Wheel Damrod, surface, High Salt Sun
+1:00:23  GAME     You discover Bismuth Wheel Damrod!
+1:00:28  GAME     You note the location of Bismuth Wheel Damrod in the Locations > Ruins section of your journal.
+1:00:32  GAME     The wind begins blowing at a very gentle breeze from the north.
+1:01:18  GAME     You see a snapjaw scavenger to the northeast and stop waiting.
+1:01:26  GAME     You blur through spacetime.
+1:01:26  GAME     You multiply.
+1:01:26  GAME     Opensky begins sprinting!
+1:01:26  GAME     The snapjaw scavenger misses you with her bite! [2 vs 11]
+1:01:26  GAME     The snapjaw scavenger hits (x1) for 2 damage with her iron battle axe. [15]
+1:01:26  GAME     A force bubble pops into being around opensky «
+1:01:34  GAME     The snapjaw scavenger misses you with her bite! [6 vs 11]
+1:01:34  GAME     The snapjaw scavenger misses you with her iron battle axe! [1 vs 11]
+1:01:38  GAME     The snapjaw scavenger misses you with her bite! [5 vs 11]
+1:01:47  GAME     The snapjaw scavenger misses you with her bite! [7 vs 11]
+1:01:47  GAME     You miss with your staff! [5 vs 5]
+1:01:47  GAME     The snapjaw scavenger misses you with her bite! [0 vs 11]
+1:01:51  GAME     You hit (x1) for 1 damage with your staff! [17]
+1:01:51  GAME     The snapjaw scavenger misses you with her bite! [6 vs 11]
+1:01:51  GAME     The snapjaw scavenger doesn't penetrate your armor with her fist! [18]
+1:01:55  GAME     You hit (x1) for 1 damage with your staff! [11]
+1:01:55  GAME     The snapjaw scavenger dies!
+1:01:55  GAME     You gain 5 XP!
+1:01:55  GAME     You flinch away as a wooden arrow whistles past from the northeast!
+1:01:55  GAME     Opensky flinches out of the way of a wooden arrow from the northeast!
+1:01:55  GAME     You pass by a crimson hood, an iron battle axe, a copper nugget, and a snapjaw corpse.
+1:01:55  GAME     A force bubble pops into being around opensky «
+1:01:59  GAME     The snapjaw hunter hits (x1) for 4 damage with her bite. [15]
+1:02:12  GAME     You don't penetrate the snapjaw hunter's armor with your staff. [13]
+1:02:12  GAME     You hit (x1) for 1 damage with your torch! 7]
+1:02:12  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [12]
+1:02:12  GAME     The snapjaw hunter misses you with her bite! [9 vs 11]
+1:02:12  GAME     You flinch away as a wooden arrow whistles past from the north!
+1:02:20  GAME     You flinch away as a wooden arrow whistles past from the north!
+1:02:28  GAME     You hit (x1) for 1 damage with your staff! [12]
+1:02:28  GAME     You hit (x1) for 2 damage with your torch! [10]
+1:02:28  GAME     OUCH! You collide with a marble wall.
+1:02:28  GAME     The snapjaw hunter's wooden arrow fails to penetrate your armor!
+1:02:28  GAME     The way is blocked by a forcefield.
+1:02:33  GAME     OUCH! You collide with a marble wall.
+1:02:41  GAME     [log view changed]
+1:02:41  GAME     The snapjaw scavenger doesn't penetrate your armor with her fist! [18]
+1:02:41  GAME     You hit (x1) for 1 damage with your staff! [11]
+1:02:41  GAME     The snapjaw scavenger dies!
+1:02:41  GAME     You gain 5 XP!
+1:02:41  GAME     You flinch away as a wooden arrow whistles past from the northeast!
+1:02:41  GAME     Opensky flinches out of the way of a wooden arrow from the northeast!
+1:02:41  GAME     You pass by a crimson hood, an iron battle axe, a copper nugget, and a snapjaw corpse.
+1:02:41  GAME     A force bubble pops into being around opensky .
+1:02:41  GAME     The snapjaw hunter hits (x1) for 4 damage with her bite. [15]
+1:02:41  GAME     You don't penetrate the snapjaw hunter's armor with your staff. [13] st You hit (x1) for 1 damage with your torch! [7]
+1:02:41  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [12]
+1:02:41  GAME     The snapjaw hunter misses you with her bite! [9 vs 11]
+1:02:41  GAME     You flinch away as a wooden arrow whistles past from the north!
+1:02:41  GAME     You flinch away as a wooden arrow whistles past from the north!
+1:02:41  GAME     You hit (x1) for 1 damage with your staff! [12]
+1:02:41  GAME     You hit (x1) for 2 damage with your torch! [10]
+1:02:41  GAME     OUCH! You collide with a marble wall.
+1:02:41  GAME     The snapjaw hunter's wooden arrow fails to penetrate your armor!
+1:02:41  GAME     The way 1is blocked by a forcefield.
+1:02:41  GAME     OUCH! You collide with a marble wall.
+1:02:41  GAME     The way 1is blocked by a forcefield.
+1:02:41  GAME     The way is blocked by a forcefield.
+1:03:02  GAME     The snapjaw scavenger hits (x1) for 4 damage with her bite. [16]
+1:03:02  GAME     You hit (x1) for 1 damage with your staff! (7]
+1:03:02  GAME     The force bubble around opensky snaps off.
+1:03:02  GAME     You hit (x1) for 1 damage with your staff! [6]
+1:03:02  GAME     The snapjaw scavenger misses you with her bite! [2 vs 11]
+1:03:02  GAME     You don't penetrate the snapjaw scavenger's armor with your staff. [20]
+1:03:02  GAME     The snapjaw scavenger misses you with her bite! [11 vs 11]
+1:03:02  GAME     Opensky to the east disappears.
+1:03:02  GAME     The force bubble around opensky snaps off.
+1:03:06  GAME     You hit (x1) for 1 damage with your staff! [18]
+1:03:06  GAME     The snapjaw scavenger dies!
+1:03:06  GAME     You gain 5 XP!
+1:03:10  GAME     You pass by some leather armor and a lacquered bronze long sword.
+1:03:18  GAME     You take the leather armor.
+1:03:18  GAME     You take the lacquered bronze long sword.
+1:03:18  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [17]
+1:03:23  GAME     You hit (x1) for 2 damage with your staff! [17]
+1:03:23  GAME     The snapjaw scavenger misses you with his bite! [0 vs 11]
+1:03:23  GAME     You hit (x1) for 1 damage with your staff! [10]
+1:03:23  GAME     The snapjaw scavenger dies!
+1:03:23  GAME     You gain 5 XP!
+1:03:23  GAME     You pass by a snapjaw corpse.
+1:03:31  GAME     The snapjaw scavenger misses you with his bite! [2 vs 11]
+1:03:31  GAME     You hit (x1) for 1 damage with your staff! [15]
+1:03:31  GAME     The snapjaw scavenger misses you with his bite! [9 vs 11]
+1:03:35  GAME     You hit (x1) for 1 damage with your staff! [21]
+1:03:35  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [12]
+1:03:35  GAME     You hit (x1) for 2 damage with your staff! [20]
+1:03:35  GAME     The snapjaw scavenger dies!
+1:03:35  GAME     You gain 5 XP!
+1:03:43  GAME     [log view changed]
+1:03:43  GAME     You take the leather armor.
+1:03:43  GAME     You take the lacqueied bronze long sword.
+1:03:43  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [17]
+1:03:43  GAME     You hit (x1) for 2 damage with your staff! [17]
+1:03:43  GAME     The snapjaw scavenger misses you with his bite! [0 vs 11]
+1:03:43  GAME     You hit (x1) for 1 damage with your staff! [10]
+1:03:43  GAME     The snapjaw scavenger dies!
+1:03:43  GAME     You gain 5 XP!
+1:03:43  GAME     You pass by a snapjaw corpse.
+1:03:43  GAME     The snapjaw scavenger misses you with his bite! [2 vs 11]
+1:03:43  GAME     You hit (x1) for 1 damage with your staff! [15]
+1:03:43  GAME     The snapjaw scavenger misses you with his bite! [9 vs 11] st You hit (x1) for 1 damage with your staff! [21]
+1:03:43  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [12]
+1:03:43  GAME     You hit (x1) for 2 damage with your staff! [20]
+1:03:43  GAME     The snapjaw scavenger dies!
+1:03:43  GAME     You gain 5 XP!
+1:03:43  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [13]
+1:03:43  GAME     You hit (x1) for 1 damage with your staff! [17]
+1:03:43  GAME     You miss with your torch! [3 vs 6]
+1:03:43  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [17]
+1:03:43  GAME     You hit (x1) for 2 damage with your staff! [13]
+1:03:43  GAME     You hit (x1) for 1 damage with your torch! [10]
+1:03:43  GAME     The snapjaw hunter dies!
+1:03:43  GAME     You gain 12 XP!
+1:03:52  GAME     [log view changed]
+1:03:52  GAME     The snapjaw scavenger misses you with his bite! [0 vs 11]
+1:03:52  GAME     You hit (x1) for 1 damage with your staff! [10]
+1:03:52  GAME     The snapjaw scavenger dies!
+1:03:52  GAME     You gain 5 XP!
+1:03:52  GAME     You pass by a snapjaw corpse.
+1:03:52  GAME     The snapjaw scavenger misses you with his bite! [2 vs 11]
+1:03:52  GAME     You hit (x1) for 1 damage with your staff! [15]
+1:03:52  GAME     The snapjaw scavenger misses you with his bite! [9 vs 11]
+1:03:52  GAME     You hit (x1) for 1 damage with your staff! [21]
+1:03:52  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [12]
+1:03:52  GAME     You hit (x1) for 2 damage with your staff! [20]
+1:03:52  GAME     The snapjaw scavenger dies!
+1:03:52  GAME     You gain 5 XP!
+1:03:52  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [13]
+1:03:52  GAME     You hit (x1) for 1 damage with your staff! [17]
+1:03:52  GAME     You miss with your torch! [3 vs 6]
+1:03:52  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [17]
+1:03:52  GAME     You hit (x1) for 2 damage with your staff! [13]
+1:03:52  GAME     You hit (x1) for 1 damage with your torch! [10]
+1:03:52  GAME     The snapjaw hunter dies!
+1:03:52  GAME     You gain 12 XP!
+1:03:52  GAME     You pass by a slender leather cap, a slender iron long sword, a wrench, a short bow, a sturdy bronze dagger, and a snapjaw corpse.
+1:04:13  GAME     You hit (x1) for 2 damage with your staff! [17]
+1:04:13  GAME     The snapjaw scavenger misses you with his bite! [1 vs 11]
+1:04:17  GAME     You miss with your staff! [3 vs 5]
+1:04:17  GAME     The snapjaw scavenger misses you with his bite! [6 vs 11]
+1:04:21  GAME     You hit (x1) for 1 damage with your staff! [16]
+1:04:21  GAME     The snapjaw scavenger dies!
+1:04:21  GAME     You gain 5 XP!
+1:04:25  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [13]
+1:04:25  GAME     You hit (x1) for 1 damage with your staff! [17]
+1:04:25  GAME     You miss with your torch! [3 vs 6]
+1:04:25  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [17]
+1:04:25  GAME     You hit (x1) for 2 damage with your staff! [13] s: You hit (x1) for 1 damage with your torch! [10]
+1:04:25  GAME     The snapjaw hunter dies!
+1:04:25  GAME     You gain 12 XP!
+1:04:25  GAME     You pass by a slender leather cap, a slender iron long sword, a wrench, a short bow, a sturdy bronze dagger, and a snapjaw corpse.
+1:04:25  GAME     You hit (x1) for 2 damage with your staff! [17]
+1:04:25  GAME     The snapjaw scavenger misses you with his bite! [1 vs 11]
+1:04:25  GAME     You miss with your staff! [3 vs 5]
+1:04:25  GAME     The snapjaw scavenger misses you with his bite! [6 vs 11]
+1:04:25  GAME     You hit (x1) for 1 damage with your staff! [16]
+1:04:25  GAME     The snapjaw scavenger dies!
+1:04:25  GAME     You gain 5 XP!
+1:04:25  GAME     You pass by a snapjaw corpse and a snapjaw corpse.
+1:04:25  GAME     You flinch away as a wooden arrow whistles past from the south!
+1:04:38  GAME     The snapjaw scavenger hits (x1) for 4 damage with his bite. [17]
+1:04:38  GAME     You hit (x2) for 4 damage with your staff! [19]
+1:04:38  GAME     The snapjaw scavenger dies!
+1:04:38  GAME     You gain 5 XP!
+1:04:38  GAME     You flinch away as a wooden arrow whistles past from the south!
+1:04:38  GAME     You pass by a set of black robes, a bronze long sword, a bandage, and a snapjaw corpse.
+1:04:38  GAME     You take the bandage.
+1:04:38  GAME     You hit (x1) for 2 damage with your staff! [16]
+1:04:38  GAME     The snapjaw scavenger dies!
+1:04:38  GAME     You pass by some sturdy bark armor, a bronze long sword, and a snapjaw corpse.
+1:04:46  GAME     You begin sprinting!
+1:04:50  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [20]
+1:04:54  GAME     You miss with your staff! [1 vs 6]
+1:04:54  GAME     You miss with your torch! [1 vs 6]
+1:04:54  GAME     The snapjaw hunter misses you with her bite! [4 vs 11]
+1:04:54  GAME     The snapjaw hunter misses you with her fist! [7 vs 11]
+1:04:54  GAME     You stop sprinting.
+1:04:58  GAME     You miss with your staff! [4 vs 6]
+1:04:58  GAME     The snapjaw hunter hits (x1) for 3 damage with her bite. [18]
+1:05:03  GAME     You miss with your staff! [3 vs 6]
+1:05:03  GAME     The snapjaw hunter misses you with her bite! [2 vs 11]
+1:05:03  GAME     The snapjaw hunter hits (x1) for 2 damage with her bronze dagger. [12]
+1:05:03  GAME     You hit (x1) for 2 damage with your staff! [14]
+1:05:03  GAME     The snapjaw hunter misses you with her bite! [7 vs 11]
+1:05:07  GAME     You hit (x1) for 2 damage with your staff! [12]
+1:05:07  GAME     You hit (x1) for 1 damage with your staff! [11]
+1:05:07  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [12]
+1:05:11  GAME     You hit (x1) for 2 damage with your staff! [12]
+1:05:11  GAME     The snapjaw hunter dies!
+1:05:11  GAME     You gain 12 XP!
+1:05:11  GAME     You pass by a bronze dagger and a short bow.
+1:05:19  GAME     You take the bronze dagger.
+1:05:19  GAME     You take the short bow.
+1:05:19  GAME     You pass by some sturdy bark armor, a bronze long sword, and a snapjaw corpse.
+1:05:44  GAME     You take the bronze long sword.
+1:05:53  GAME     You take the sturdy bark armor.
+1:05:57  GAME     You pass by a set of black robes, a bronze long sword, and a snapjaw corpse.
+1:06:09  GAME     [log view changed]
+1:06:09  GAME     You stop sprinting.
+1:06:09  GAME     You miss with your staff! [4 vs 6]
+1:06:09  GAME     The snapjaw hunter hits (x1) for 3 damage with her bite. [18]
+1:06:09  GAME     You miss with your staff! [3 vs 6]
+1:06:09  GAME     The snapjaw hunter misses you with her bite! [2 vs 11]
+1:06:09  GAME     The snapjaw hunter hits (x1) for 2 damage with her bronze dagger. [12]
+1:06:09  GAME     You hit (x1) for 2 damage with your staff! [14]
+1:06:09  GAME     The snapjaw hunter misses you with her bite! [7 vs 11] 22 You hit (x1) for 2 damage with your staff! [12]
+1:06:09  GAME     You hit (x1) for 1 damage with your staff! [11]
+1:06:09  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [12]
+1:06:09  GAME     You hit (x1) for 2 damage with your staff! [12]
+1:06:09  GAME     The snapjaw hunter dies!
+1:06:09  GAME     You gain 12 XP!
+1:06:09  GAME     You pass by a bronze dagger and a short bow.
+1:06:09  GAME     You take the bronze dagger.
+1:06:09  GAME     You take the short bow.
+1:06:09  GAME     You pass by some sturdy bark armor, a bronze long sword, and a snapjaw corpse.
+1:06:09  GAME     You take the bronze long sword.
+1:06:09  GAME     You take the sturdy bark armor.
+1:06:09  GAME     You pass by a set of black robes, a bronze long sword, and a snapjaw corpse.
+1:06:09  GAME     You take the bronze long sword.
+1:06:09  GAME     You take the black robes.
+1:06:09  GAME     You pass by a snapjaw corpse and a snapjaw corpse.
+1:06:09  GAME     You pass by a slender leather cap, a slender iron long sword, a wrench, a short bow, a sturdy bronze dagger, and a snapjaw corpse.
+1:06:18  GAME     You take the short bow.
+1:06:22  GAME     You take the wrench.
+1:06:26  GAME     You take the sturdy bronze dagger.
+1:06:26  GAME     You take the slender iron long sword.
+1:06:34  GAME     [log view changed]
+1:06:34  GAME     You miss with your staff! [3 vs 6]
+1:06:34  GAME     The snapjaw hunter misses you with her bite! [2 vs 11]
+1:06:34  GAME     The snapjaw hunter hits (x1) for 2 damage with her bronze dagger. [12]
+1:06:34  GAME     You hit (x1) for 2 damage with your staff! [14]
+1:06:34  GAME     The snapjaw hunter misses you with her bite! [7 vs 11]
+1:06:34  GAME     You hit (x1) for 2 damage with your staff! [12] st You hit (x1) for 1 damage with your staff! [11]
+1:06:34  GAME     The snapjaw hunter doesn't penetrate your armor with her bite! [12] s You hit (x1) for 2 damage with your staff! [12]
+1:06:34  GAME     The snapjaw hunter dies!
+1:06:34  GAME     You gain 12 XP!
+1:06:34  GAME     You pass by a bronze dagger and a short bow.
+1:06:34  GAME     You take the bronze dagger.
+1:06:34  GAME     You take the short bow.
+1:06:34  GAME     You pass by some sturdy bark armor, a bronze long sword, and a snapjaw corpse.
+1:06:34  GAME     You take the bronze long sword.
+1:06:34  GAME     You take the sturdy bark armor.
+1:06:34  GAME     You pass by a set of black robes, a bronze long sword, and a snapjaw corpse.
+1:06:34  GAME     You take the bronze long sword.
+1:06:34  GAME     You take the black robes.
+1:06:34  GAME     You pass by a snapjaw corpse and a snapjaw corpse.
+1:06:34  GAME     You pass by a slender leather cap, a slender iron long sword, a wrench, a short bow, a sturdy bronze dagger, and a snapjaw corpse.
+1:06:34  GAME     You take the short bow.
+1:06:34  GAME     You take the wrench.
+1:06:34  GAME     You take the sturdy bronze dagger.
+1:06:34  GAME     You take the slender iron long sword.
+1:06:34  GAME     You take the slender leather cap.
+1:06:59  GAME     The snapjaw scavenger misses you with his bite! [3 vs 11]
+1:06:59  GAME     The snapjaw scavenger misses you with his bite! [9 vs 11]
+1:06:59  GAME     You pass by a crimson hood, an iron battle axe, a copper nugget, and a snapjaw corpse.
+1:06:59  GAME     You take the copper nugget.
+1:06:59  GAME     You take the iron battle axe.
+1:06:59  GAME     You take the crimson hood.
+1:06:59  GAME     The snapjaw scavenger misses you with his bite! [11 vs 11]
+1:06:59  GAME     The snapjaw scavenger misses you with his bite! [9 vs 11]
+1:06:59  GAME     You hit (x1) for 1 damage with your staff! [14]
+1:06:59  GAME     The snapjaw scavenger misses you with his bite! [6 vs 11]
+1:06:59  GAME     The snapjaw scavenger doesn't penetrate your armor with his masterwork iron long sword! [17]
+1:06:59  GAME     The snapjaw scavenger misses you with his fist! [6 vs 11]
+1:07:03  GAME     You hit (x1) for 1 damage with your staff! [15]
+1:07:03  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [12]
+1:07:03  GAME     The snapjaw scavenger misses you with his masterwork iron long sword! [4 vs 11]
+1:07:03  GAME     You hit (x1) for 1 damage with your staff! [7]
+1:07:03  GAME     The snapjaw scavenger dies!
+1:07:03  GAME     You gain 5 XP!
+1:07:08  GAME     You pass by a quilted shawl and a masterwork iron long sword.
+1:07:33  GAME     You drop the sturdy bark armor.
+1:07:41  GAME     You take the masterwork iron long sword.
+1:07:45  GAME     You take the quilted shawl.
+1:07:58  GAME     You see a snapjaw scavenger to the east and stop waiting.
+1:08:35  GAME     The snapjaw scavenger misses you with his bite! [1 vs 11]
+1:08:39  GAME     You critically hit (x1) for 1 damage with your staff! [22]
+1:08:39  GAME     The snapjaw scavenger is dazed.
+1:08:39  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [14]
+1:08:39  GAME     You hit (x1) for 1 damage with your staff! (4]
+1:08:39  GAME     The snapjaw scavenger critically hits (x1) for 3 damage with his bite. [16]
+1:08:39  GAME     Your boar-skin gloves were cracked.
+1:08:43  GAME     You hit (x1) for 1 damage with your staff! (5]
+1:08:43  GAME     The snapjaw scavenger dies!
+1:08:43  GAME     You gain 5 XP!
+1:08:48  GAME     You pass by a puddle of blood.
+1:09:33  GAME     You pass by some blood-stained sturdy bark armor.
+1:09:33  GAME     You pass by a snapjaw corpse.
+1:09:54  GAME     The snapjaw scavenger misses you with her bite! [0 vs 11]
+1:09:54  GAME     You hit (x1) for 1 damage with your staff! [10]
+1:09:54  GAME     The snapjaw scavenger misses you with her bite! [9 vs 11]
+1:09:58  GAME     You hit (x1) for 1 damage with your staff! [12]
+1:09:58  GAME     The snapjaw scavenger hits (x1) for 4 damage with her bite. [13]
+1:09:58  GAME     The snapjaw scavenger misses you with her steel utility knife! [3 vs 11]
+1:09:58  GAME     You miss with your staff! [4 vs 5]
+1:09:58  GAME     The snapjaw scavenger misses you with her bite! [8 vs 11]
+1:09:58  GAME     The snapjaw scavenger misses you with her fist! [4 vs 11]
+1:10:03  GAME     You hit (x1) for 1 damage with your staff! (9]
+1:10:03  GAME     The snapjaw scavenger dies!
+1:10:03  GAME     You gain 5 XP!
+1:10:07  GAME     You pass by a steel utility knife and a snapjaw corpse.
+1:10:15  GAME     [log view changed]
+1:10:15  GAME     The snapjaw scavenger is dazed.
+1:10:15  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [14]
+1:10:15  GAME     You hit (x1) for 1 damage with your staff! (4]
+1:10:15  GAME     The snapjaw scavenger critically hits (x1) for 3 damage with his bite. [16]
+1:10:15  GAME     Your boar-skin gloves were cracked.
+1:10:15  GAME     You hit (x1) for 1 damage with your staff! [5]
+1:10:15  GAME     The snapjaw scavenger dies!
+1:10:15  GAME     You gain 5 XP!
+1:10:15  GAME     You pass by a puddle of blood.
+1:10:15  GAME     You pass by some blood-stained sturdy bark armor.
+1:10:15  GAME     You pass by a snapjaw corpse.
+1:10:15  GAME     The snapjaw scavenger misses you with her bite! [0 vs 11] s: You hit (x1) for 1 damage with your staff! [10]
+1:10:15  GAME     The snapjaw scavenger misses you with her bite! [9 vs 11]
+1:10:15  GAME     You hit (x1) for 1 damage with your staff! [12]
+1:10:15  GAME     The snapjaw scavenger hits (x1) for 4 damage with her bite. [13]
+1:10:15  GAME     The snapjaw scavenger misses you with her steel utility knife! [3 vs 11]
+1:10:15  GAME     You miss with your staff! [4 vs 5]
+1:10:15  GAME     The snapjaw scavenger misses you with her bite! [8 vs 11]
+1:10:15  GAME     The snapjaw scavenger misses you with her fist! [4 vs 11]
+1:10:15  GAME     You hit (x1) for 1 damage with your staff! [e]
+1:10:15  GAME     The snapjaw scavenger dies!
+1:10:15  GAME     You gain 5 XP!
+1:10:15  GAME     You pass by a steel utility knife and a snapjaw corpse.
+1:10:15  GAME     You take the steel utility knife.
+1:10:53  GAME     You begin sprinting!
+1:10:53  GAME     You see a boar to the south and stop moving.
+1:10:53  GAME     You take a sip of fresh water from your waterskin.
+1:10:53  GAME     You stop sprinting.
+1:10:53  GAME     Salt marsh, surface, Hindsun
+1:10:53  GAME     The wind begins blowing at a strong breeze from the northwest.
+1:11:01  GAME     [log view changed]
+1:11:01  GAME     The snapjaw scavenger dies!
+1:11:01  GAME     You gain 5 XP!
+1:11:01  GAME     You pass by a puddle of blood.
+1:11:01  GAME     You pass by some blood-stained sturdy bark armor.
+1:11:01  GAME     You pass by a snapjaw corpse.
+1:11:01  GAME     The snapjaw scavenger misses you with her bite! [0 vs 11]
+1:11:01  GAME     You hit (x1) for 1 damage with your staff! [10]
+1:11:01  GAME     The snapjaw scavenger misses you with her bite! [9 vs 11]
+1:11:01  GAME     You hit (x1) for 1 damage with your staff! [12]
+1:11:01  GAME     The snapjaw scavenger hits (x1) for 4 damage with her bite. [13]
+1:11:01  GAME     The snapjaw scavenger misses you with her steel utility knife! [3 vs 11]
+1:11:01  GAME     You miss with your staff! [4 vs 5]
+1:11:01  GAME     The snapjaw scavenger misses you with her bite! [8 vs 11]
+1:11:01  GAME     The snapjaw scavenger misses you with her fist! [4 vs 11]
+1:11:01  GAME     You hit (x1) for 1 damage with your staff! 9]
+1:11:01  GAME     The snapjaw scavenger dies!
+1:11:01  GAME     You gain 5 XP!
+1:11:01  GAME     You pass by a steel utility knife and a snapjaw corpse.
+1:11:01  GAME     You take the steel utility knife.
+1:11:01  GAME     You begin sprinting!
+1:11:01  GAME     You see a boar to the south and stop moving.
+1:11:01  GAME     You take a sip of fresh water from your waterskin.
+1:11:01  GAME     You stop sprinting.
+1:11:01  GAME     Salt marsh, surface, Hindsun
+1:11:01  GAME     The wind begins blowing at a strong breeze from the northwest.
+1:11:01  GAME     The wet snapjaw scavenger dies!
+1:11:18  GAME     Salt marsh, surface, Hindsun
+1:11:18  GAME     The wind begins blowing at a very gentle breeze from the north.
+1:11:38  GAME     You harvest a vinewafer.
+1:11:38  GAME     You pass by a watervine.
+1:11:38  GAME     You pass by a watervine.
+1:11:38  GAME     You see a wet croc to the west and stop moving.
+1:11:55  GAME     You pass by a watervine.
+1:12:03  GAME     You blur through spacetime.
+1:12:03  GAME     You multiply.
+1:12:03  GAME     The boar misses you with his bite! [2 vs 11]
+1:12:08  GAME     The boar misses you with his bite! [7 vs 11]
+1:12:12  GAME     You hit (x1) for 2 damage with your staff! [17]
+1:12:12  GAME     You hit (x1) for 2 damage with your torch! [21]
+1:12:12  GAME     The boar critically hits (x1) for 1 damage with his bite. [20]
+1:12:20  GAME     You hit (x1) for 1 damage with your staff! (8]
+1:12:20  GAME     The boar misses you with his bite! [5 vs 11]
+1:12:20  GAME     You don't penetrate the boar's armor with your staff. [16]
+1:12:20  GAME     The boar 1is dazed.
+1:12:20  GAME     The boar hits (x1) for 3 damage with his bite. [15]
+1:12:20  GAME     You don't penetrate the boar's armor with your staff. [17]
+1:12:20  GAME     You don't penetrate the boar's armor with your torch. [8]
+1:12:20  GAME     The boar hits (x1) for 3 damage with his bite. [16]
+1:12:20  GAME     You don't penetrate the boar's armor with your staff. [10]
+1:12:20  GAME     The boar misses you with his bite! [7 vs 11]
+1:12:20  GAME     You don't penetrate the boar's armor with your staff. [18]
+1:12:20  GAME     The boar misses you with his bite! [8 vs 11]
+1:12:24  GAME     You don't penetrate the boar's armor with your staff. [7]
+1:12:24  GAME     The boar hits (x1) for 2 damage with his bite. [14]
+1:12:24  GAME     You don't penetrate the boar's armor with your staff. [14]
+1:12:24  GAME     The boar is dazed.
+1:12:24  GAME     The boar misses you with his bite! [5 vs 11]
+1:12:28  GAME     You miss with your staff! [3 vs 4]
+1:12:28  GAME     You don't penetrate the boar's armor with your torch. [10]
+1:12:28  GAME     The boar hits (x1) for 3 damage with his bite. [12]
+1:12:28  GAME     You critically hit (x1) for 1 damage with your staff! [22]
+1:12:28  GAME     The boar is stunned!
+1:12:33  GAME     You don't penetrate the bloody boar's armor with your staff. [20]
+1:12:33  GAME     The bloody boar remains stunned!
+1:12:33  GAME     You don't penetrate the bloody boar's armor with your staff. [5]
+1:12:33  GAME     You don't penetrate the bloody boar's armor with your torch. [17]
+1:12:33  GAME     The bloody boar remains stunned!
+1:12:33  GAME     The bloody boar dies!
+1:12:33  GAME     You gain 12 XP!
+1:12:33  GAME     You pass by a puddle of bloody salty water.
+1:12:41  GAME     You pass by a deep pool of salty water.
+1:12:41  GAME     You swim through a deep pool of salty water.
+1:12:41  GAME     You swim through a deep pool of salty water.
+1:12:45  GAME     You ask about your location and are no longer lost.
+1:13:12  GAME     The chromeling has nothing to trade.
+1:13:29  GAME     You pass by some salt marsh.
+1:13:29  GAME     Qud, surface, Jeweled Dusk
+1:13:29  GAME     You pass by Joppa.
+1:13:33  GAME     This place feels vaguely familiar.
+1:13:33  GAME     Joppa, Waxing Beetle Moon
+1:13:33  GAME     The wind intensifies to a strong breeze, blowing from the southwest.
+1:13:45  GAME     Tam, dromad merchant has restocked his inventory!
+1:13:45  GAME     Argyve has restocked his inventory!
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a watervine.
+1:13:45  GAME     You pass by a floor cushion.
+1:16:06  GAME     Tam takes the black robes.
+1:16:06  GAME     Tam takes the crimson hood.
+1:16:06  GAME     Tam takes the leather apron.
+1:16:06  GAME     Tam takes the leather armor.
+1:16:06  GAME     Tam takes the slender leather cap.
+1:16:06  GAME     Tam takes the feathered leather moccasins.
+1:16:06  GAME     Tam takes the leather moccasins.
+1:16:06  GAME     Tam takes the quilted shawl.
+1:16:06  GAME     Tam takes the bronze dagger.
+1:16:06  GAME     Tam takes the bronze long sword x2.
+1:16:06  GAME     Tam takes the iron battle axe.
+1:16:06  GAME     Tam takes the steel utility knife.
+1:16:06  GAME     Tam takes the wrench.
+1:16:06  GAME     Tam takes the lacquered bronze long sword.
+1:16:06  GAME     Tam takes the slender iron long sword.
+1:16:06  GAME     Tam takes the sturdy bronze dagger.
+1:16:06  GAME     You take the boomrose arrow.
+1:16:06  GAME     You take the carbide arrow x6.
+1:16:06  GAME     You take the steel arrow x30.
+1:16:06  GAME     You take the wooden arrow x71.
+1:16:06  GAME     You take the copper nugget x2.
+1:16:06  GAME     You take the silver nugget.
+1:16:06  GAME     Trade complete!
+1:16:18  GAME     You reload your short bow with a steel arrow.
+1:16:43  GAME     Rummaging over your surroundings, you find these ingredients: a dram of embraced fulcrete flake, a sheathed diaphanous wing, and some flattened fish meat. You toss them in a pot and stir.
+1:16:43  GAME     You eat the meal.
+1:16:52  GAME     You pass by a door.
+1:17:00  GAME     You pass by a watervine.
+1:17:00  GAME     You pass by a watervine.
+1:17:00  GAME     You pass by a watervine.
+1:17:00  GAME     You pass by a watervine.
+1:17:00  GAME     You pass by a watervine.
+1:17:00  GAME     You pass by a watervine.
+1:17:00  GAME     You pass by a watervine.
+1:17:00  GAME     You pass by a door.
+1:17:21  GAME     You pass by a sign.
+1:17:21  GAME     The way is blocked by a rusted metal wall.
+1:17:21  GAME     You stop moving because the rusted metal wall is in the way.
+1:18:01  GAME     You pass by a door.
+1:18:01  GAME     You pass by a door.
+1:18:01  GAME     You pass by a woven basket.
+1:18:36  GAME     Nima Ruda takes the masterwork iron long sword.
+1:18:36  GAME     Nima Ruda takes the short bow x2.
+1:18:36  GAME     Nima Ruda takes the burnt capacitor.
+1:18:36  GAME     You take the vinewood sap mask.
+1:18:36  GAME     Trade complete!
+1:19:01  OPENSKY  I'm geared up and safe in Joppa: full health
+1:19:01  OPENSKY  (37/37), fed, no longer lost, and every power
+1:19:01  OPENSKY  is ready
+1:19:01  OPENSKY  What changed
+1:19:01  OPENSKY  I« Arrows: I had none. Now I have 30 steel
+1:19:01  OPENSKY  (one loaded), 71 wooden, 6 carbide and 1
+1:19:01  OPENSKY  boomrose. I fight best from a distance, so
+1:19:01  OPENSKY  this mattered most. The carbide ones are
+1:19:01  OPENSKY  for something tough
+1:19:01  OPENSKY  Mask: I'm wearing a vinewood sap mask
+1:19:01  OPENSKY  made "to absorb noxious vapor". It adds
+1:19:01  OPENSKY  no armor. but it should help againstaas ¥ 1
+1:19:06  ----     [screen idle for about 3 min]
+1:22:01  OPENSKY  (one 10aaeq), /1 wooaen, b carpide ana
+1:22:01  OPENSKY  underground. I
+1:22:01  OPENSKY  lbs. The snapjaws' swords, axe and spare
+1:22:01  OPENSKY  armor all went to traders. I kept my staff
+1:22:01  OPENSKY  because I'd rather stun a thing than carve
+1:22:01  OPENSKY  it up
+1:22:05  OPENSKY  nup. A
+1:22:05  OPENSKY  Money: I have 30 drams of water, plus a
+1:22:05  OPENSKY  silver nugget and 7 copper ones worth
+1:22:05  OPENSKY  What's still missing: both arm slots are
+1:22:05  OPENSKY  empty, and my armor is no better than before
+1:22:05  OPENSKY  Tam's two bucklers would fill one, Iut they'd
+1:22:05  OPENSKY  make me easier to hit, and I rely on dodging
+1:22:05  OPENSKY  Argyve had nothing better than what I'm
+1:22:05  OPENSKY  wearing
+1:22:05  OPENSKY  Along the way: in the marsh I met Potho, a
+1:22:05  OPENSKY  Barathrumite tutor "thatched together out of
+1:22:09  OPENSKY  JAsk a folloIE/-up... > X
+1:22:09  OPENSKY  scrap metal", with a little class of
+1:22:09  OPENSKY  chromelings. I'd been lost for ages, and
+1:22:09  OPENSKY  simply asking them where I was fixed it. We
+1:22:09  OPENSKY  said goodbye with "Live and... remain ever
+1:22:09  OPENSKY  rustless", which I'm keeping
+1:22:09  OPENSKY  The stamped disk is still in my pack. Next
+1:22:09  OPENSKY  would be heading back to Grit Gate to deliver
+1:22:09  OPENSKY  it to the Barathrumites. Shall I go? v
+1:22:13  OPENSKY  find some lpef =) &
+1:22:21  OPENSKY  Tam has
+1:22:22  GAME     You equip the vinewood sap mask.
+1:22:31  GAME     You pass by a door.
+1:22:31  GAME     You pass by a floor cushion.
+1:23:13  GAME     Tam takes the copper nugget x3.
+1:23:13  GAME     You take the lead slug x25.
+1:23:13  GAME     You take the musket.
+1:23:13  GAME     Trade complete!
+1:23:32  GAME     You unequip your short bow.
+1:23:32  GAME     You equip the musket.
+1:23:32  GAME     Your short bow was unequipped.
+1:23:36  GAME     You reload your musket with a lead slug.
+1:23:44  OPENSKY  bought a musket from Tam, and it's
+1:23:44  OPENSKY  equipped and loaded
+1:23:44  OPENSKY  Penetration I Damage
+1:23:44  OPENSKY  Short bow, steel arrows I 4 I 1d3+1
+1:23:44  OPENSKY  Musket, lead slugs I 8 I 1d8 I 3
+1:23:44  OPENSKY  Why it suits me: I got stuck on that boar
+1:23:44  OPENSKY  because my staff kept bouncing off its
+1:23:44  OPENSKY  hide. This should get through armor like
+1:23:44  OPENSKY  that. It's in the "Bows & Rifles" class, so
+1:23:44  OPENSKY  wihat I laarnad wiith tha hau atill annliae ¥
+1:23:49  OPENSKY  arrows, for longer shots or when the slugs
+1:23:49  OPENSKY  run out. I can only have one of the two
+1:23:49  OPENSKY  equipped at a time
+1:23:49  OPENSKY  Up close, I'm keeping the staff. The blades
+1:23:49  OPENSKY  Tam has left do 1d4 at best with the same
+1:23:49  OPENSKY  poor penetration, and the staff can daze and
+1:23:49  OPENSKY  stun. I didn't see a real melee upgrade in
+1:23:49  OPENSKY  Joppa. The Barathrumites are tinkers, so Grit
+1:23:49  OPENSKY  Gate may have something better
+1:23:49  OPENSKY  haven't fired the musket yet, so its first real
+1:23:49  OPENSKY  test will be on the road. Shall I head for Grit
+1:23:49  OPENSKY  Gate and deliver the disk? v
+1:24:05  GAME     You pass by Joppa.
+1:24:05  GAME     Qud, surface, Waning Beetle Moon
+1:24:09  GAME     You take a sip of fresh water from your waterskin.
+1:24:09  GAME     You pass by some salt marsh.
+1:24:09  GAME     You pass by some desert canyons.
+1:24:09  GAME     You pass by some desert canyons.
+1:24:09  GAME     You take a sip of fresh water from your waterskin.
+1:24:09  GAME     You pass by some desert canyons.
+1:24:09  GAME     You pass by some desert canyons.
+1:24:09  GAME     You pass by a rusted archway.
+1:24:18  GAME     Rusted archway, surface, Hindsun
+1:24:18  GAME     The wind begins blowing at a fresh breeze from the northwest.
+1:24:30  GAME     You hit the door (x2) with a lead slug for 4 damage!
+1:24:34  GAME     You reload your musket with a lead slug.
+1:24:43  GAME     The boar hits (x1) for 3 damage with his bite. [12]
+1:24:43  GAME     You don't penetrate the boar's armor with your staff. [9]
+1:24:43  GAME     The boar misses you with his bite! [8 vs 11]
+1:24:51  GAME     You hit the boar (x1) with a lead slug for 3 damage !
+1:24:51  GAME     The boar misses you with his bite! [9 vs 11]
+1:24:55  GAME     You reload your musket with a lead slug.
+1:24:59  GAME     You blur through spacetime.
+1:24:59  GAME     You multiply.
+1:24:59  GAME     The boar misses you with his bite! [10 vs 11]
+1:24:59  GAME     A force bubble pops into being around opensky «
+1:25:04  GAME     You hit the boar (x1) with a lead slug for 6 damage!
+1:25:04  GAME     Opensky hits you (x1) with a lead slug for 8 damage!
+1:25:04  GAME     The boar doesn't penetrate your armor with his bite! [12]
+1:25:12  GAME     A force bubble pops into being around you.
+1:25:12  GAME     A force bubble pops into being around opensky «
+1:25:16  GAME     You reload your musket with a lead slug.
+1:25:16  GAME     The boar dies!
+1:25:16  GAME     You gain 12 XP!
+1:25:41  GAME     The two-headed boar impales himself on the prickler's quills and takes 1 damage!
+1:25:41  GAME     The two-headed boar impales himself on the prickler's quills and takes 1 damage!
+1:25:49  GAME     You lay your hand upon the security door and draw forth +its passcode. You enter the code and the security door unlocks.
+1:25:49  GAME     You pass by a security door.
+1:26:06  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:26:10  GAME     You reload your musket with a lead slug.
+1:26:14  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:26:19  GAME     You reload your musket with a lead slug.
+1:26:44  GAME     You pass by a rusted archway.
+1:26:44  GAME     Qud, surface, Jeweled Dusk
+1:26:44  GAME     You have lost sight of the giant centipede.
+1:26:52  GAME     The force bubble snaps off.
+1:26:52  GAME     You pass by some desert canyons.
+1:27:00  GAME     You take a sip of fresh water from your waterskin.
+1:27:00  GAME     You pass by some flower fields.
+1:27:00  GAME     You pass by some flower fields.
+1:27:00  GAME     You pass by some flower fields.
+1:27:00  GAME     Flower fields, surface, The Shallows
+1:27:00  GAME     You're lost! Regain your bearings by exploring your surroundings.
+1:27:13  GAME     You spot a dromad caravan.
+1:27:17  GAME     You note the location of a dromad caravan 1in the Locations > Merchants section of your journal.
+1:27:25  GAME     You see a fire snout to the north and stop moving.
+1:27:25  GAME     The bat begins flying.
+1:27:34  GAME     You see a fire snout to the northeast and stop moving.
+1:27:42  GAME     You ask about your location and are no longer lost.
+1:27:55  GAME     You see a fire snout to the northeast and stop moving.
+1:28:08  GAME     The way is blocked by a shrine to Giyudates, the Platinum Token.
+1:28:08  GAME     The way is blocked by a shrine to Giyudates, the Platinum Token.
+1:28:12  GAME     You see a fire snout to the north and stop moving.
+1:28:56  GAME     You take the lead slug x24.
+1:28:56  GAME     Trade complete!
+1:29:00  GAME     You pass by some flower fields.
+1:29:00  GAME     Qud, surface, Harvest Dawn
+1:29:09  GAME     You take a sip of fresh water from your waterskin.
+1:29:09  GAME     You pass by Grit Gate.
+1:29:13  GAME     You pass by a ziv bough.
+1:29:13  GAME     Grit Gate, surface, Waxing Salt Sun
+1:29:13  GAME     The wind calms to a gentle breeze, blowing from the west.
+1:29:25  GAME     A force bubble pops into being around you.
+1:30:11  GAME     You reload your musket with a lead slug.
+1:30:19  GAME     You pass by a door.
+1:30:57  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:31:05  GAME     You pass by a puddle of bloed.
+1:31:05  GAME     You pass by a puddle of blood.
+1:31:05  GAME     You have lost sight of the giant centipede.
+1:31:14  GAME     You reload your musket with a lead slug.
+1:31:18  GAME     The force bubble snaps off.
+1:31:18  GAME     You pass by a set of stairs down.
+1:31:22  GAME     You pass by a set of stairs up.
+1:31:22  GAME     Lower tunnels, Grit Gate, 1 stratum deep, Waxing Salt Sun
+1:31:39  GAME     You pass by a set of stairs down.
+1:31:47  GAME     You pass by a set of stairs up.
+1:31:47  GAME     Lower tunnels, Grit Gate, 2 strata deep, Waxing Salt Sun
+1:32:04  GAME     You pass by a set of stairs down.
+1:32:04  GAME     Lower tunnels, Grit Gate, 1 stratum deep, Waxing Salt Sun
+1:32:16  GAME     You stop waiting because you are under attack by an electrofuge.
+1:32:16  GAME     The electrofuge misses you with its bite! [3 vs 11]
+1:32:37  GAME     You hit the electrofuge (x3) with a lead slug for 12 damage!
+1:32:37  GAME     An electrical arc leaps toward the giant centipede to the east!
+1:32:37  GAME     An electrical arc leaps toward the giant centipede to the west!
+1:32:37  GAME     The electrofuge discharges an electrical arc!
+1:32:37  GAME     An electrical arc leaps from the electrofuge toward you!
+1:32:37  GAME     You take 7 damage from the electrofuge's electrical discharge!
+1:32:37  GAME     An electrical arc leaps toward the giant centipede to the east!
+1:32:37  GAME     The giant centipede dies!
+1:32:37  GAME     The electrical arc leaps from the giant centipede toward something to the east!
+1:32:37  GAME     You reload your musket with a lead slug.
+1:32:37  GAME     The electrofuge misses you with its bite! [4 vs 11]
+1:32:45  GAME     You hit the electrofuge (x3) with a lead slug for 9 damage!
+1:32:45  GAME     The electrofuge dies!
+1:32:45  GAME     You reload your musket with a lead slug.
+1:32:54  GAME     An electrical arc leaps toward the spark tick to the east!
+1:33:14  GAME     You pass by a set of stairs down.
+1:33:19  GAME     The bloody spark tick is dazed.
+1:33:23  GAME     The bloody spark tick is dazed.
+1:33:23  GAME     A force bubble pops into being around you.
+1:33:27  GAME     You don't penetrate the bloody spark tick's armor with your staff. [15]
+1:33:35  GAME     You have lost sight of the bloody spark tick.
+1:33:44  GAME     The force bubble snaps off.
+1:34:09  GAME     You pass by a set of stairs down.
+1:34:09  GAME     You hit (x1) for 2 damage with your staff! (18]
+1:34:34  GAME     You don't penetrate the bloody spark tick's armor with your staff. [17]
+1:34:34  GAME     You don't penetrate the bloody spark tick's armor with your lit torch. [17]
+1:34:50  GAME     You pass by a set of stairs down.
+1:34:50  GAME     You miss with your staff! [5 vs 8]
+1:34:59  GAME     You pass by a set of stairs down.
+1:35:03  GAME     You miss with your staff! [6 vs 8]
+1:35:03  GAME     You miss with your lit torch! [7 vs 8]
+1:35:07  GAME     You pass by a set of stairs down.
+1:35:11  GAME     You don't penetrate the bloody spark tick's armor with your staff. [18]
+1:35:15  GAME     You pass by a set of stairs down.
+1:35:15  GAME     You hit (x1) for 2 damage with your staff! [14]
+1:35:15  GAME     The bloody spark tick dies!
+1:35:24  GAME     You pass by a set of stairs down.
+1:35:28  GAME     You pass by a set of bloody stairs up and a bloody giant centipede corpse.
+1:35:28  GAME     Lower tunnels, Grit Gate, 2 strata deep, Waning Salt Sun
+1:35:28  GAME     An electrical arc leaps toward you!
+1:35:28  GAME     You take 2 damage from the bloody spark tick's electrical discharge!
+1:35:28  GAME     The electrical arc leaps toward the puddle of blood to the southeast!
+1:35:28  GAME     The electrical arc leaps toward the spark tick to the east!
+1:35:28  GAME     The electrical arc leaps toward the fulcrete to the south!
+1:35:28  GAME     The bloody spark tick doesn't penetrate your armor with its electric arc! [18]
+1:35:28  GAME     An electrical arc leaps toward you!
+1:35:28  GAME     You take 1 damage from the bloody spark tick's electrical discharge!
+1:35:28  GAME     The bloody spark tick doesn't penetrate your armor with its electric arc! [13]
+1:35:32  GAME     A force bubble pops into being around you.
+1:35:40  GAME     You critically hit the spark tick (x3) with a lead slug for 11 damage!
+1:35:40  GAME     The spark tick dies!
+1:35:40  GAME     You reload your musket with a lead slug.
+1:35:49  GAME     You hit something to the northeast!
+1:35:49  GAME     You reload your musket with a lead slug.
+1:35:53  GAME     You hit the spark tick (x4) with a lead slug for 11 damage!
+1:35:53  GAME     The spark tick dies!
+1:35:57  GAME     You reload your musket with a lead slug.
+1:36:22  GAME     You hit the spark tick (x2) with a lead slug for 8 damage!
+1:36:22  GAME     The spark tick dies!
+1:36:26  GAME     You reload your musket with a lead slug.
+1:36:30  GAME     You see a jilted lover to the northwest and stop exploring.
+1:36:39  GAME     The Templar squire's weird artifact hits the forcefield!
+1:36:39  GAME     The Templar squire hits the forcefield with a weird artifact (x0) for @ damage!
+1:36:39  GAME     The weird artifact explodes!
+1:36:39  GAME     You see a giant centipede to the northeast and stop exploring.
+1:37:08  GAME     The Templar squire's weird artifact hits the forcefield!
+1:37:08  GAME     The Templar squire hits the forcefield with a weird artifact (x0) for @ damage!
+1:37:08  GAME     The weird artifact explodes!
+1:37:08  GAME     The force bubble snaps off.
+1:37:20  GAME     You pass by a giant centipede corpse.
+1:37:20  GAME     You pass by a set of stairs up, a giant centipede corpse, and a puddle of brackish blood.
+1:37:24  GAME     You pass by a set of stairs down.
+1:37:24  GAME     Lower tunnels, Grit Gate, 1 stratum deep, Waning Salt Sun
+1:37:33  GAME     You stop waiting because you are under attack by a spark tick.
+1:37:33  GAME     The spark tick misses you with its electric arc! [7 vs 11]
+1:37:58  GAME     You pass by a set of stairs down.
+1:38:02  GAME     You pass by a set of blood-stained stairs up, a blood-stained giant centipede corpse, and a puddle of brackish blood.
+1:38:02  GAME     Lower tunnels, Grit Gate, 2 strata deep, Hindsun
+1:38:06  GAME     A force bubble pops into being around you.
+1:38:27  GAME     You hit the Templar squire (x1) with a lead slug for 7 damage!
+1:38:31  GAME     You reload your musket with a lead slug.
+1:38:35  GAME     You hit the Templar squire (x1) with a lead slug for 6 damage!
+1:38:35  GAME     The Templar squire dies!
+1:38:39  GAME     You reload your musket with a lead slug.
+1:38:48  GAME     You pass by a ring mail, a steel battle axe, a set of furs, a steel plate mail, a carbide long sword, a steel shield, a pair of steel boots, and a human corpse.
+1:39:04  GAME     You unequip your staff.
+1:39:04  GAME     You equip the carbide long sword.
+1:39:04  GAME     Your staff was unequipped.
+1:39:21  GAME     You take the steel battle axe.
+1:39:21  GAME     You take the ring mail.
+1:39:29  GAME     The force bubble snaps off.
+1:39:29  GAME     A young ivory is revealed to the west!
+1:39:38  GAME     You see a spark tick to the northwest and stop exploring.
+1:39:38  GAME     You see a spark tick to the northwest and stop exploring.
+1:39:46  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:39:46  GAME     You reload your musket with a lead slug.
+1:40:07  GAME     You don't penetrate the spark tick's armor with your carbide long sword. [19]
+1:40:07  GAME     An electrical arc leaps toward you!
+1:40:07  GAME     You take 1 damage from the spark tick's electrical discharge!
+1:40:07  GAME     The electrical arc leaps toward the waydroid to the northwest!
+1:40:07  GAME     The spark tick doesn't penetrate your armor with its electric arc! [21]
+1:40:07  GAME     An electrical arc leaps toward you!
+1:40:07  GAME     You take 2 damage from the spark tick's electrical discharge!
+1:40:07  GAME     The electrical arc leaps toward the waydroid to the northwest!
+1:40:07  GAME     The spark tick hits (x1) for 1 damage with its electric arc. [21]
+1:40:11  GAME     You don't penetrate the spark tick's armor with your carbide long sword. [14]
+1:40:11  GAME     An electrical arc leaps toward you!
+1:40:11  GAME     You take 2 damage from the spark tick's electrical discharge!
+1:40:11  GAME     The spark tick doesn't penetrate your armor with its electric arc! [13]
+1:40:19  GAME     You hit the spark tick (x2) with a lead slug for 12 damage!
+1:40:19  GAME     The spark tick dies!
+1:40:24  GAME     You reload your musket with a lead slug.
+1:40:28  GAME     You see a segmented mirthworm to the west and stop exploring.
+1:40:36  GAME     You hit something to the southwest!
+1:40:36  GAME     You reload your musket with a lead slug.
+1:40:44  GAME     You hit the segmented mirthworm (x2) with a lead slug for 4 damage!
+1:40:49  GAME     You reload your musket with a lead slug.
+1:40:49  GAME     The segmented mirthworm hits (x1) for 1 damage with its bite. [12]
+1:40:49  GAME     An electrical arc leaps toward the segmented mirthworm to the south!
+1:40:49  GAME     The segmented mirthworm dies!
+1:40:49  GAME     You take a sip of fresh water from your waterskin.
+1:41:01  GAME     You see a giant amoeba to the northwest and stop exploring.
+1:41:09  GAME     An electrical arc leaps toward the albino ape to the south!
+1:41:09  GAME     The waydroid is dazed.
+1:41:09  GAME     The waydroid reels from the force of the albino ape's bludgeoning.
+1:41:14  GAME     You miss with your carbide long sword! [10 vs 10]
+1:41:14  GAME     The giant amoeba misses you with its slimy pseudopod! [5 vs 11]
+1:41:14  GAME     The giant amoeba misses you with its slimy pseudopod! [-3 vs 11]
+1:41:14  GAME     The giant centipede misses you with its bite! [6 vs 11]
+1:41:14  GAME     An electrical arc leaps toward the albino ape to the south!
+1:41:14  GAME     You miss with your carbide long sword! [9 vs 10]
+1:41:14  GAME     The giant centipede misses you with its bite! [9 vs 11]
+1:41:14  GAME     The waydroid dies!
+1:41:14  GAME     The bloody giant amoeba critically hits (x1) for 1 damage with its slimy pseudopod. [15]
+1:41:14  GAME     You are dazed.
+1:41:14  GAME     The giant centipede doesn't penetrate your armor with its bite! [11]
+1:41:14  GAME     You hit (x1) for 5 damage with your carbide long sword! [12]
+1:41:14  GAME     You hit (x1) for 1 damage with your lit torch! [19]
+1:41:14  GAME     The bloody giant amoeba is dazed.
+1:41:14  GAME     The bloody giant amoeba reels from the force of the albino ape's bludgeoning.
+1:41:14  GAME     The bloody giant amoeba misses you with its slimy pseudopod! [8 vs 9]
+1:41:14  GAME     The segmented mirthworm hits (x1) for 2 damage with its bite. [14]
+1:41:14  GAME     The giant centipede hits (x1) for 1 damage with its bite. [17]
+1:41:26  GAME     A force bubble pops into being around you.
+1:41:26  GAME     The segmented mirthworm misses you with its bite! [3 vs 9]
+1:41:30  GAME     You hit the giant centipede (x2) with a lead slug for 9 damage!
+1:41:30  GAME     The giant centipede dies!
+1:41:30  GAME     The bloody giant amoeba is stunned!
+1:41:30  GAME     The segmented mirthworm misses you with its bite! [8 vs 11]
+1:41:30  GAME     You reload your musket with a lead slug.
+1:41:30  GAME     The bloody giant amoeba remains stunned!
+1:41:30  GAME     The segmented mirthworm misses you with its bite! [-1 vs 11]
+1:41:39  GAME     You hit the segmented mirthworm (x2) with a lead slug for 5 damage!
+1:41:39  GAME     The bloody giant amoeba remains stunned!
+1:41:39  GAME     The bloody giant amoeba dies!
+1:41:39  GAME     The segmented mirthworm doesn't penetrate your armor with its bite! [15]
+1:41:39  GAME     You reload your musket with a lead slug.
+1:41:39  GAME     An electrical arc leaps toward the slimy albino ape to the east!
+1:41:39  GAME     An electrical arc leaps toward the slimy albino ape to the east!
+1:41:39  GAME     The electrical arc leaps toward the odd trinket to the northwest!
+1:41:39  GAME     The waydroid is dazed.
+1:41:39  GAME     The waydroid reels from the force of the slimy albino ape's bludgeoning.
+1:41:39  GAME     The segmented mirthworm misses you with its bite! [3 vs 11]
+1:41:47  GAME     You hit the segmented mirthworm (x3) with a lead slug for 20 damage!
+1:41:47  GAME     The segmented mirthworm dies!
+1:41:47  GAME     You gain 70 XP!
+1:41:47  GAME     An electrical arc leaps toward the slimy albino ape to the east!
+1:41:47  GAME     You reload your musket with a lead slug.
+1:41:47  GAME     An electrical arc leaps toward the slimy albino ape to the east!
+1:41:47  GAME     The electrical arc leaps toward the odd trinket to the northwest!
+1:41:47  GAME     The waydroid is stunned!
+1:41:59  GAME     The waydroid remains stunned!
+1:41:59  GAME     The ©ily waydroid remains stunned!
+1:42:08  GAME     You hit the segmented mirthworm (x2) with a lead slug for 8 damage!
+1:42:08  GAME     The segmented mirthworm dies!
+1:42:08  GAME     You gain 70 XP!
+1:42:08  GAME     An electrical arc leaps toward the oily slimy albino ape to the east!
+1:42:08  GAME     The oily slimy albino ape dies!
+1:42:08  GAME     You reload your musket with a lead slug.
+1:42:08  GAME     You are overwhelmed with terror!
+1:42:08  GAME     You are fleeing from a dreadroot!
+1:42:20  GAME     An electrical arc leaps toward the segmented mirthworm to the north!
+1:42:20  GAME     An electrical arc leaps toward the segmented mirthworm to the north!
+1:42:20  GAME     The segmented mirthworm dies!
+1:42:20  GAME     You are fleeing from a dreadroot!
+1:42:29  GAME     You pass by a puddle of salty oil.
+1:42:33  GAME     You pass by an odd trinket and a cracked lens.
+1:42:33  GAME     You take the odd trinket.
+1:42:33  GAME     You take the cracked lens.
+1:42:41  GAME     You see a segmented mirthworm to the southwest and stop exploring.
+1:42:49  GAME     You hit the segmented mirthworm (x2) with a lead slug for 11 damage!
+1:42:49  GAME     The segmented mirthworm dies!
+1:42:49  GAME     You gain 70 XP!
+1:42:49  GAME     You reload your musket with a lead slug.
+1:42:54  GAME     The force bubble snaps off.
+1:42:58  GAME     You see a segmented mirthworm to the south and stop exploring.
+1:43:02  GAME     You hit the segmented mirthworm (x2) with a lead slug for 10 damage!
+1:43:02  GAME     The segmented mirthworm dies!
+1:43:02  GAME     You gain 70 XP!
+1:43:06  GAME     You reload your musket with a lead slug.
+1:43:10  GAME     You see a segmented mirthworm to the south and stop exploring.
+1:43:19  GAME     You critically hit the segmented mirthworm (x3) with a lead slug for 16 damage!
+1:43:19  GAME     The segmented mirthworm dies!
+1:43:19  GAME     You gain 70 XP!
+1:43:19  GAME     You reload your musket with a lead slug.
+1:43:23  GAME     You hit the segmented mirthworm (x2) with a lead slug for 10 damage!
+1:43:23  GAME     The segmented mirthworm dies!
+1:43:23  GAME     You gain 70 XP!
+1:43:27  GAME     You reload your musket with a lead slug.
+1:43:35  GAME     An electrical arc leaps toward the segmented mirthworm to the northwest!
+1:43:35  GAME     An electrical arc leaps toward the segmented mirthworm to the northwest!
+1:43:35  GAME     The segmented mirthworm dies!
+1:43:39  GAME     You see an eyeless crab to the west and stop exploring.
+1:43:48  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:43:52  GAME     You reload your musket with a lead slug.
+1:43:52  GAME     You are overwhelmed with terror!
+1:43:52  GAME     You are fleeing from a dreadroot!
+1:43:56  GAME     You hit the eyeless crab (x1) with a lead slug for 5 damage!
+1:43:56  GAME     The eyeless crab launches into a flurry of attacks!
+1:43:56  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [13]
+1:43:56  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [13]
+1:43:56  GAME     You are fleeing from a dreadroot!
+1:44:04  GAME     You reload your musket with a lead slug.
+1:44:04  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [14]
+1:44:09  GAME     You hit the eyeless crab (x1) with a lead slug for 4 damage!
+1:44:09  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [14]
+1:44:13  GAME     You reload your musket with a lead slug.
+1:44:13  GAME     The eyeless crab misses you with its crab claw! [4 vs 11]
+1:44:21  GAME     You hit the eyeless crab (x1) with a lead slug for 1 damage!
+1:44:21  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [12]
+1:44:21  GAME     You reload your musket with a lead slug.
+1:44:21  GAME     The eyeless crab misses you with 1its crab claw! [3 vs 11]
+1:44:25  GAME     You hit the eyeless crab (x1) with a lead slug for 7 damage!
+1:44:25  GAME     The eyeless crab misses you with its crab claw! [10 vs 11]
+1:44:29  GAME     You reload your musket with a lead slug.
+1:44:29  GAME     The eyeless crab hits (x2) for 2 damage with its crab claw. [16]
+1:44:34  GAME     You critically hit the eyeless crab (x2) with a lead slug for 14 damage!
+1:44:34  GAME     The eyeless crab dies!
+1:44:38  GAME     You reload your musket with a lead slug.
+1:44:59  GAME     You see a giant centipede to the southwest and stop exploring.
+1:45:07  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:45:07  GAME     You reload your musket with a lead slug.
+1:45:07  GAME     The giant centipede dies!
+1:45:15  GAME     You pass by a door.
+1:45:15  GAME     You see a slugsnout to the west and stop exploring.
+1:45:24  GAME     A force bubble pops into being around you.
+1:45:32  GAME     You hit the slugsnout (x1) with a lead slug for 5 damage!
+1:45:32  GAME     You reload your musket with a lead slug.
+1:45:32  GAME     An electrical arc leaps toward the slugsnout to the south!
+1:45:57  GAME     An electrical arc leaps toward the slugsnout to the south!
+1:45:57  GAME     The electrical arc leaps toward the forcefield to the east!
+1:45:57  GAME     The electrical arc leaps toward the forcefield to the north!
+1:46:05  GAME     An electrical arc leaps toward the slugsnout to the south!
+1:46:14  GAME     An electrical arc leaps toward the slugsnout to the east!
+1:46:14  GAME     The electrical arc leaps toward the waydroid to the north!
+1:46:14  GAME     The slugsnout dies!
+1:46:18  GAME     You lay your hand upon the security door and draw forth +its passcode. You enter the code and the security door unlocks.
+1:46:30  GAME     You take the copper nugget from the chest to the southwest.
+1:46:39  GAME     You unequip your lit torch.
+1:46:39  GAME     You equip the glowsphere.
+1:46:39  GAME     Your torch was unequipped.
+1:46:43  GAME     You see a giant centipede to the west and stop exploring.
+1:46:51  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:46:51  GAME     The force bubble snaps off.
+1:46:55  GAME     You reload your musket with a lead slug.
+1:47:04  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:47:04  GAME     You reload your musket with a lead slug.
+1:47:12  GAME     You hit the giant centipede (x2) with a lead slug for 7 damage!
+1:47:12  GAME     You reload your musket with a lead slug.
+1:47:20  GAME     You hit the giant centipede (x2) with a lead slug for 9 damage!
+1:47:20  GAME     The giant centipede dies!
+1:47:20  GAME     You reload your musket with a lead slug.
+1:47:24  GAME     You hit the giant centipede (x3) with a lead slug for 15 damage!
+1:47:24  GAME     The giant centipede dies!
+1:47:29  GAME     You reload your musket with a lead slug.
+1:47:33  GAME     You see an infiltrator to the northeast and stop exploring.
+1:48:02  GAME     You see a giant centipede to the north and stop waiting.
+1:48:19  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:48:23  GAME     You reload your musket with a lead slug.
+1:48:27  GAME     You hit the giant centipede (x2) with a lead slug for 9 damage!
+1:48:27  GAME     The giant centipede dies!
+1:48:31  GAME     You reload your musket with a lead slug.
+1:48:44  GAME     You see a giant amoeba to the northeast and stop waiting.
+1:49:54  GAME     Your lead slug fails to penetrate the fulcrete's armor!
+1:49:59  GAME     You reload your musket with a lead slug.
+1:49:59  GAME     The giant amoeba misses you with its sLlimy pseudopod! [4 vs 11]
+1:50:03  GAME     The giant amoeba misses you with its slimy pseudopod! [1 vs 11]
+1:50:07  GAME     You don't penetrate the giant amoeba's armor with your carbide long sword. [8]
+1:50:07  GAME     An electrical arc leaps toward the giant amoeba to the southwest!
+1:50:07  GAME     The electrical arc leaps toward the waydroid to the southeast!
+1:50:07  GAME     The giant amoeba dies!
+1:50:07  GAME     You wade through a pool of slime.
+1:50:15  GAME     You pass by a giant centipede corpse.
+1:50:19  GAME     You see an infiltrator to the northeast and stop waiting.
+1:50:28  GAME     You wade through a pool of slime.
+1:50:28  GAME     You wade through a pool of slime.
+1:50:32  GAME     You wade through a pool of slime.
+1:50:49  GAME     You hit the salty slimy infiltrator (x3) with a lead slug for 10 damage!
+1:50:53  GAME     You reload your musket with a lead slug.
+1:50:57  GAME     You hit the slimy infiltrator (x3) with a lead slug for 7 damage!
+1:50:57  GAME     The slimy infiltrator misses you with their manipulator! [0 vs 11]
+1:50:57  GAME     The slimy infiltrator misses you with their manipulator! [1 vs 11]
+1:50:57  GAME     You reload your musket with a lead slug.
+1:50:57  GAME     The slimy infiltrator hits (x1) for 3 damage with their manipulator. [13]
+1:51:05  GAME     You hit the slimy infiltrator (x4) with a lead slug for 18 damage!
+1:51:05  GAME     The slimy infiltrator dies!
+1:51:05  GAME     You reload your musket with a lead slug.
+1:51:14  GAME     You pass by a door and a puddle of salty slime.
+1:51:14  GAME     You see a jilted lover to the west and stop exploring.
+1:51:22  GAME     The novice of the Sightless Way to the southwest burrows a channel through the psychic aether and begins to sunder your mind!
+1:51:26  GAME     The novice of the Sightless Way sunders your mind(x1) for 3 damage!
+1:51:34  GAME     The giant centipede flinches out of the way of a lead slug!
+1:51:34  GAME     You hit the novice of the Sightless Way (x4) with a lead slug for 21 damage!
+1:51:34  GAME     The novice of the Sightless Way dies!
+1:51:34  GAME     You have gained a level! You are now level 9! You gain 4 hitpoints You gain 94 Skill Points You gain 1 Mutation Point You gain 1 Attribute Point
+1:51:43  GAME     You reload your musket with a lead slug.
+1:51:43  GAME     The giant centipede hits (x1) for 3 damage with its bite. [20]
+1:52:04  GAME     A force bubble pops into being around you.
+1:52:04  GAME     The giant centipede misses you with its bite! [6 vs 11]
+1:52:08  GAME     You hit the giant centipede (x4) with a lead slug for 15 damage!
+1:52:08  GAME     The giant centipede dies!
+1:52:08  GAME     You reload your musket with a lead slug.
+1:52:16  GAME     You hit the eyeless crab (x1) with a lead slug for 3 damage!
+1:52:16  GAME     You have no more ammo for your musket.
+1:52:37  GAME     You unequip your musket.
+1:52:37  GAME     You equip the short bow.
+1:52:37  GAME     Your musket was unequipped.
+1:52:41  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:52:41  GAME     You reload your short bow with a steel arrow.
+1:52:49  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:52:49  GAME     You reload your short bow with a steel arrow.
+1:53:31  GAME     You reload your short bow with a carbide arrow.
+1:53:35  GAME     Your carbide arrow fails to penetrate the eyeless crab's armor!
+1:53:35  GAME     You reload your short bow with a carbide arrow.
+1:53:44  GAME     Your carbide arrow fails to penetrate the sandstone's armor!
+1:53:44  GAME     You reload your short bow with a carbide arrow.
+1:53:48  GAME     You hit the eyeless crab (x1) with a carbide arrow for 5 damage!
+1:53:48  GAME     You reload your short bow with a carbide arrow.
+1:53:56  GAME     You hit the eyeless crab (x1) with a carbide arrow for 3 damage!
+1:53:56  GAME     You reload your short bow with a carbide arrow.
+1:54:00  GAME     Your carbide arrow fails to penetrate the eyeless crab's armor!
+1:54:00  GAME     You reload your short bow with a carbide arrow.
+1:54:09  GAME     Your carbide arrow fails to penetrate the eyeless crab's armor!
+1:54:21  GAME     You reload your short bow with a steel arrow.
+1:54:29  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:54:29  GAME     You reload your short bow with a steel arrow.
+1:54:34  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:54:34  GAME     You reload your short bow with a steel arrow.
+1:54:38  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:54:38  GAME     You reload your short bow with a steel arrow.
+1:54:46  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:54:46  GAME     You reload your short bow with a steel arrow.
+1:54:46  GAME     You hit the sandstone (x1) with a steel arrow for 3 damage!
+1:54:46  GAME     You reload your short bow with a steel arrow.
+1:54:54  GAME     You hit the eyeless crab (x1) with a steel arrow for 4 damage!
+1:54:54  GAME     You reload your short bow with a steel arrow.
+1:54:59  GAME     Your steel arrow fails to penetrate the sandstone's armor!
+1:54:59  GAME     You reload your short bow with a steel arrow.
+1:55:03  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:55:03  GAME     You reload your short bow with a steel arrow.
+1:55:07  GAME     Your steel arrow fails to penetrate the sandstone's armor!
+1:55:07  GAME     You reload your short bow with a steel arrow.
+1:55:07  GAME     The force bubble snaps off.
+1:55:15  GAME     Your steel arrow fails to penetrate the sandstone's armor!
+1:55:15  GAME     You reload your short bow with a steel arrow.
+1:55:15  GAME     The eyeless crab launches into a flurry of attacks!
+1:55:15  GAME     The eyeless crab doesn't penetrate your armor with its crab claw! [13]
+1:55:15  GAME     The eyeless crab misses you with its crab claw! [11 vs 11]
+1:55:15  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:55:15  GAME     You reload your short bow with a steel arrow.
+1:55:15  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [15]
+1:55:15  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [13]
+1:55:24  GAME     Your steel arrow fails to penetrate the sandstone's armor!
+1:55:24  GAME     You reload your short bow with a steel arrow.
+1:55:24  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [14]
+1:55:28  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:55:28  GAME     You reload your short bow with a steel arrow.
+1:55:28  GAME     The eyeless crab misses you with its crab claw! [10 vs 11]
+1:55:44  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:55:44  GAME     You reload your short bow with a steel arrow.
+1:55:44  GAME     The eyeless crab misses you with its crab claw! [3 vs 11]
+1:55:49  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:55:49  GAME     You reload your short bow with a steel arrow.
+1:55:49  GAME     The eyeless crab misses you with its crab claw! [2 vs 11]
+1:55:53  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:55:53  GAME     You reload your short bow with a steel arrow.
+1:55:53  GAME     The eyeless crab misses you with its crab claw! [1 vs 11]
+1:56:01  GAME     Your steel arrow fails to penetrate the sandstone's armor!
+1:56:01  GAME     You reload your short bow with a steel arrow.
+1:56:01  GAME     The eyeless crab misses you with its crab claw! [2 vs 11]
+1:56:14  GAME     You blur through spacetime.
+1:56:14  GAME     You multiply.
+1:56:14  GAME     The eyeless crab hits (x2) for 3 damage with its crab claw. [15]
+1:56:14  GAME     The eyeless crab misses you with its crab claw! [10 vs 11]
+1:56:14  GAME     An electrical arc leaps toward the jilted lover to the west!
+1:56:14  GAME     The jilted lover dies!
+1:56:22  GAME     Opensky hits you (x1) with a steel arrow for 4 damage!
+1:56:22  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [15]
+1:56:22  GAME     You flinch away as a steel arrow whistles past from the southeast!
+1:56:26  GAME     You hit the eyeless crab (x1) with a steel arrow for 4 damage!
+1:56:26  GAME     You reload your short bow with a steel arrow.
+1:56:26  GAME     The eyeless crab misses you with its crab claw! [4 vs 11]
+1:56:34  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:56:34  GAME     You reload your short bow with a steel arrow.
+1:56:34  GAME     The eyeless crab dies!
+1:57:29  GAME     You have increased your Willpower to 20!
+1:57:33  GAME     You pass by a small boulder.
+1:57:33  GAME     You take the small boulder.
+1:57:49  GAME     You drop the small boulder.
+1:57:58  GAME     Opensky to the south disappears.
+1:57:58  GAME     The force bubble around opensky snaps off.
+1:57:58  GAME     Opensky to the northwest disappears.
+1:57:58  GAME     The force bubble around opensky snaps off.
+1:58:02  GAME     You pass by a small boulder.
+1:58:02  GAME     You pass by a human corpse.
+1:58:02  GAME     You are overwhelmed with terror!
+1:58:02  GAME     You are fleeing from a dreadroot!
+1:58:02  GAME     You pass by a dreadroot.
+1:58:02  GAME     You are fleeing from a dreadroot!
+1:58:02  GAME     You pass by a dreadroot.
+1:58:06  GAME     A salty slimy oily young ivory is revealed to the east!
+1:58:06  GAME     You are overwhelmed with terror!
+1:58:06  GAME     You are fleeing from a dreadroot!
+1:58:06  GAME     You pass by a dreadroot.
+1:58:06  GAME     You are fleeing from a dreadroot!
+1:58:06  GAME     You pass by a dreadroot.
+1:58:06  GAME     You see a jilted lover to the northwest and stop exploring.
+1:58:10  GAME     You see a jilted lover to the northwest and stop exploring.
+1:58:44  GAME     You take the small gold-flecked tube from the chest to the east.
+1:58:44  GAME     You take the canteen from the chest to the east.
+1:58:52  GAME     You see a segmented mirthworm to the east and stop waiting.
+1:58:56  GAME     You see a segmented mirthworm to the east and stop moving.
+1:59:04  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:59:04  GAME     You reload your short bow with a steel arrow.
+1:59:25  GAME     You hit the door (x1) with a steel arrow for 4 damage!
+1:59:25  GAME     You reload your short bow with a steel arrow.
+1:59:46  GAME     The segmented mirthworm misses you with its bite! [-1 vs 11]
+1:59:46  GAME     An electrical arc leaps toward the segmented mirthworm to the west!
+1:59:46  GAME     The segmented mirthworm dies!
+1:59:54  GAME     You see a segmented mirthworm to the east and stop waiting.
+1:59:59  GAME     You see a segmented mirthworm to the east and stop moving.
+2:00:11  GAME     You pass by a set of stairs down.
+2:00:11  GAME     You pass by a set of stairs up.
+2:00:11  GAME     Entrance level, Grit Gate, 3 strata deep, Waning Beetle Moon
+2:00:24  GAME     Your steel arrow fails to penetrate the segmented mirthworm's armor!
+2:00:24  GAME     You reload your short bow with a steel arrow.
+2:00:28  GAME     You hit the segmented mirthworm (x1) with a steel arrow for 3 damage!
+2:00:28  GAME     You reload your short bow with a steel arrow.
+2:00:28  GAME     The segmented mirthworm hits (x1) for 2 damage with its bite. [12]
+2:00:32  GAME     You hit the segmented mirthworm (x1) with a steel arrow for 2 damage!
+2:00:32  GAME     You reload your short bow with a steel arrow.
+2:00:32  GAME     The segmented mirthworm misses you with its bite! [7 vs 11]
+2:00:40  GAME     A force bubble pops into being around you.
+2:00:40  GAME     You hit the segmented mirthworm (x1) with a steel arrow for 4 damage!
+2:00:40  GAME     The segmented mirthworm dies!
+2:00:40  GAME     You gain 70 XP!
+2:00:40  GAME     You reload your short bow with a steel arrow.
+2:00:49  GAME     You hit the giant centipede (x1) with a steel arrow for 4 damage!
+2:00:49  GAME     You reload your short bow with a steel arrow.
+2:00:53  GAME     You hit the giant centipede (x1) with a steel arrow for 3 damage!
+2:00:53  GAME     You reload your short bow with a steel arrow.
+2:00:57  GAME     You hit the giant centipede (x1) with a steel arrow for 3 damage!
+2:00:57  GAME     The giant centipede dies!
+2:01:05  GAME     You reload your short bow with a wooden
+2:01:14  GAME     An electrical arc leaps toward the fulcrete to the west!
+2:01:14  GAME     The force bubble snaps off.
+2:01:14  GAME     You see an eyeless crab to the southwest and stop waiting.
+2:01:30  GAME     You begin sprinting!
+2:01:39  GAME     An electrical arc leaps toward the eyeless
+2:01:43  GAME     You lay your hand upon the security door and draw forth +its passcode. You enter the code and the security door unlocks.
+2:01:43  GAME     You pass by a security door.
+2:02:04  GAME     Your shot goes wild!
+2:02:04  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+2:02:04  GAME     You reload your short bow with a wooden arrow.
+2:02:04  GAME     The giant centipede misses you with its bite! [7 vs 11]
+2:02:12  GAME     You stop sprinting.
+2:02:20  GAME     Your shot goes wild!
+2:02:20  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+2:02:20  GAME     You reload your short bow with a wooden arrow.
+2:02:20  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [12]
+2:02:20  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [15]
+2:02:20  GAME     The giant centipede doesn't penetrate your armor with its bite! [19]
+2:02:20  GAME     You hit the giant centipede (x1) with a wooden arrow for 3 damage!
+2:02:20  GAME     You reload your short bow with a wooden arrow.
+2:02:20  GAME     An electrical arc leaps toward the waydroid to the north!
+2:02:20  GAME     The giant centipede misses you with its bite! [9 vs 11]
+2:02:20  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [17]
+2:02:20  GAME     The giant centipede hits (x1) for 3 damage with its bite. [14]
+2:02:29  GAME     You hit the giant centipede (x1) with a wooden arrow for 3 damage!
+2:02:29  GAME     You reload your short bow with a wooden arrow.
+2:02:29  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [12]
+2:02:29  GAME     The giant centipede hits (x1) for 2 damage with its bite. [12]
+2:02:33  GAME     You hit the giant centipede (x2) with a wooden arrow for 7 damage!
+2:02:33  GAME     The giant centipede dies!
+2:02:33  GAME     You reload your short bow with a wooden arrow.
+2:02:33  GAME     The eyeless crab misses you with its crab claw! [11 vs 11]
+2:02:41  GAME     An electrical arc leaps toward the eyeless crab to the southeast!
+2:03:06  GAME     You hit the spark tick (x1) with a wooden arrow for 4 damage!
+2:03:06  GAME     The spark tick dies!
+2:03:06  GAME     You reload your short bow with a wooden arrow.
+2:03:06  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [17]
+2:03:06  GAME     The eyeless crab misses you with its crab claw! [3 vs 11]
+2:03:10  GAME     You blur through spacetime.
+2:03:10  GAME     You multiply.
+2:03:10  GAME     An electrical arc leaps toward the eyeless crab to the south!
+2:03:10  GAME     The electrical arc leaps toward the fulcrete to the east!
+2:03:10  GAME     The bloody eyeless crab begins bleeding!
+2:03:10  GAME     The bloody eyeless crab misses you with 1its crab claw! [5 vs 11]
+2:03:10  GAME     The bloody eyeless crab misses you with its crab claw! [6 vs 11]
+2:03:23  GAME     You hit (x1) for 3 damage with your carbide long sword! [10]
+2:03:23  GAME     The bloody eyeless crab dies!
+2:03:31  GAME     Opensky draws a bead on the spark tick to the west. The spark tick is marked,
+2:03:31  GAME     You see a spark tick to the west and stop resting.
+2:03:44  GAME     Opensky draws a bead on the spark tick to the southwest. The spark tick is marked.
+2:03:44  GAME     Opensky flinches out of the way of a wooden arrow!
+2:03:48  GAME     The spark tick dies!
+2:03:56  GAME     Opensky to the northwest disappears.
+2:03:56  GAME     The force bubble around opensky snaps off.
+2:03:56  GAME     Opensky to the north disappears.
+2:03:56  GAME     The force bubble around opensky snaps off.
+2:03:56  GAME     You see a slugsnout to the southwest and stop resting.
+2:04:04  GAME     [log view changed]
+2:04:04  GAME     You reload your short bow with a wooden arrow.
+2:04:04  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [17]
+2:04:04  GAME     The eyeless crab misses you with its crab claw! [3 vs 11]
+2:04:04  GAME     You blur through spacetime.
+2:04:04  GAME     You multiply.
+2:04:04  GAME     An electrical arc leaps toward the eyeless crab to the south!
+2:04:04  GAME     The electrical arc leaps toward the fulcrete to the east!
+2:04:04  GAME     The bloody eyeless crab begins bleeding!
+2:04:04  GAME     The bloody eyeless crab misses you with its crab claw! [5 vs 11]
+2:04:04  GAME     The bloody eyeless crab misses you with its crab claw! [6 vs 11] s: You hit (x1) for 3 damage with your carbide long sword! [10]
+2:04:04  GAME     The bloody eyeless crab dies!
+2:04:04  GAME     Opensky draws a bead on the spark tick to the west. The spark tick is marked.
+2:04:04  GAME     You see a spark tick to the west and stop resting.
+2:04:04  GAME     Opensky draws a bead on the spark tick to the southwest. The spark tick is marked.
+2:04:04  GAME     Opensky flinches out of the way of a wooden arrow!
+2:04:04  GAME     The spark tick dies!
+2:04:04  GAME     Opensky to the northwest disappears.
+2:04:04  GAME     The force bubble around opensky snaps off.
+2:04:04  GAME     Opensky to the north disappears.
+2:04:04  GAME     The force bubble around opensky snaps off.
+2:04:04  GAME     You see a slugsnout to the southwest and stop resting.
+2:04:04  GAME     You see a slugsnout to the southwest and stop exploring.
+2:04:42  GAME     You flinch away as a slug whizzes past from the southwest!
+2:04:42  GAME     You pass by a security door.
+2:04:42  GAME     You see a slugsnout to the east and stop waiting.
+2:04:42  GAME     A force bubble pops into being around you.
+2:04:42  GAME     You hit the slugsnout (x2) with a wooden arrow for 4 damage!
+2:04:42  GAME     You reload your short bow with a wooden arrow.
+2:04:42  GAME     An electrical arc leaps toward the slugsnout to the northwest!
+2:04:42  GAME     The electrical arc leaps toward the forcefield to the northwest!
+2:04:50  GAME     You hit the slugsnout (x1) with a wooden arrow for 3 damage!
+2:04:50  GAME     You reload your short bow with a wooden arrow.
+2:04:50  GAME     An electrical arc leaps toward the slugsnout to the northwest!
+2:04:50  GAME     The electrical arc leaps toward the forcefield to the northwest!
+2:04:59  GAME     You hit the slugsnout (x1) with a wooden arrow for 2 damage!
+2:04:59  GAME     You reload your short bow with a wooden arrow.
+2:05:03  GAME     You hit the slugsnout (x1) with a wooden arrow for 1 damage!
+2:05:03  GAME     You reload your short bow with a wooden arrow.
+2:05:03  GAME     An electrical arc leaps toward the slugsnout to the northwest!
+2:05:03  GAME     The slugsnout dies!
+2:05:11  GAME     You pass by a boar corpse.
+2:05:15  GAME     You take a sip of fresh water from your waterskin.
+2:05:15  GAME     You pass by a door.
+2:05:15  GAME     You see a spark tick to the southeast and stop exploring.
+2:05:24  GAME     You hit the spark tick (x1) with a wooden arrow for 2 damage!
+2:05:24  GAME     You reload your short bow with a wooden arrow.
+2:05:32  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+2:05:32  GAME     You reload your short bow with a wooden arrow.
+2:05:36  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+2:05:36  GAME     You reload your short bow with a wooden arrow.
+2:05:53  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+2:05:53  GAME     You reload your short bow with a wooden arrow.
+2:06:01  GAME     You hit the spark tick (x1) with a wooden arrow for 3 damage!
+2:06:01  GAME     The spark tick dies!
+2:06:01  GAME     You reload your short bow with a wooden arrow.
+2:06:05  GAME     You pass by a door.
+2:06:05  GAME     The force bubble snaps off.
+2:06:05  GAME     You pass by a door.
+2:06:09  GAME     You pass by a door.
+2:06:09  GAME     You pass by a door.
+2:06:09  GAME     You see a giant centipede to the northeast and stop exploring.
+2:06:14  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+2:06:14  GAME     You reload your short bow with a wooden arrow.
+2:06:18  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+2:06:18  GAME     You reload your short bow with a wooden arrow.
+2:06:26  GAME     Your wooden arrow fails to penetrate the fulcrete's armor!
+2:06:26  GAME     You reload your short bow with a wooden arrow.
+2:06:26  GAME     You hit the giant centipede (x1) with a wooden arrow for 1 damage!
+2:06:26  GAME     You reload your short bow with a wooden arrow.
+2:06:34  GAME     You hit the giant centipede (x1) with a wooden arrow for 1 damage!
+2:06:34  GAME     You reload your short bow with a wooden arrow.
+2:06:34  GAME     You hit the giant centipede (x1) with a wooden arrow for 3 damage!
+2:06:34  GAME     You reload your short bow with a wooden arrow.
+2:06:43  GAME     You critically hit the giant centipede (x2) with a wooden arrow for 7 damage!
+2:06:43  GAME     The giant centipede dies!
+2:06:43  GAME     You reload your short bow with a wooden arrow.
+2:06:51  GAME     You see a bear to the northeast and stop exploring.
+2:07:29  GAME     You begin sprinting!
+2:07:45  GAME     You stop sprinting.
+2:07:45  GAME     You pass by a door.
+2:07:58  GAME     An electrical arc leaps toward the bloody bear to the south!
+2:08:02  GAME     An electrical arc leaps toward the bloody bear to the east!
+2:08:02  GAME     The electrical arc leaps toward the puddle of salty blood to the southwest!
+2:08:02  GAME     The electrical arc leaps toward the waydroid to the west!
+2:08:02  GAME     An electrical arc leaps toward the bloody bear to the northeast!
+2:08:52  GAME     Grit Gate, The Shallows
+2:08:56  GAME     You have finished the step, Locate the Barathrumite Enclave, of the quest A Canticle for Barathrum!
+2:09:17  GAME     You have finished the step, Speak with the Barathrumites, of the quest A Canticle for Barathrum!
+2:09:17  GAME     You have completed the quest A Canticle for Barathrum!
+2:09:29  GAME     The communications panel takes the stamped data disk.
+2:09:34  GAME     You have received a new quest, More Than a Willing Spirit!
+2:09:42  OPENSKY  The disk is delivered. The game says "You =
+2:09:42  OPENSKY  have completed the quest A Canticle for
+2:09:42  OPENSKY  Barathrum!", and the panel at Grit Gate's
+2:09:42  OPENSKY  inner door took the stamped disk
+2:09:42  OPENSKY  How it went
+2:09:42  OPENSKY  The way there: I went to a rusted
+2:09:42  OPENSKY  archway by mistake first, then found Grit
+2:09:42  OPENSKY  Gate and went three levels down
+2:09:42  OPENSKY  Fights: My musket ran out of slugs
+2:09:42  OPENSKY  partway, so I switched to the bow. One
+2:09:42  OPENSKY  stray shot killed something I never saw
+2:09:42  OPENSKY  which I'm not proud of. v
+2:09:46  OPENSKY  by mistake first, then found Grit Gate and
+2:09:50  ----     [screen idle for about 12 min]
+2:22:08  OPENSKY  What's next e
+2:22:08  OPENSKY  The Barathrumites want proof before they let
+2:22:08  OPENSKY  me in, so I accepted their new quest, More
+2:22:08  OPENSKY  Than a Willing Spirit. I have to find a broken
+2:22:08  OPENSKY  waydroid in Golgotha, a great cavern to the
+2:22:08  OPENSKY  north, then repair it and bring it back. Being
+2:22:08  OPENSKY  asked to mend a machine suits me very well
+2:22:08  OPENSKY  I'm not ready for Golgotha yet. I'm hungry
+2:22:08  OPENSKY  have no slugs and only abo% 50 wooden
+2:22:08  OPENSKY  arrows, and I still need to work out how to do
+2:22:08  OPENSKY  the repair. Shall I eat, restock and then set
+2:22:16  OPENSKY  nost donﬁ[, explore thisared = x
+2:22:20  OPENSKY  area thejE's aplacetogod = x
+2:22:33  GAME     You pass by a graffitied door.
+2:22:45  GAME     You pass by a door.
+2:24:09  OPENSKY  No answer, so Opensky stopped
+2:24:09  OPENSKY  Opensky waits 24 seconds, then cancels
+2:24:09  OPENSKY  safe
+2:25:03  GAME     Mafeo takes the steel battle axe.
+2:25:03  GAME     You take the carbide arrow x15.
+2:25:03  GAME     You take the lead slug x1560.
+2:25:03  GAME     You take the steel arrow x115.
+2:25:03  GAME     Trade complete!
+2:25:07  GAME     There doesn't seem to be anywhere else to explore from here.
+2:25:49  GAME     You pass by a door.
+2:26:14  OPENSKY  You were right about the way to the right:
+2:26:14  OPENSKY  there was lore and useful gear there
+2:26:14  OPENSKY  Autoexplore now says there's nowhere else
+2:26:14  OPENSKY  to explore from here
+2:26:14  OPENSKY  Lore
+2:26:14  OPENSKY  The merchant: Mafeo is an Urshiib
+2:26:14  OPENSKY  "smarter than the average bear". He says
+2:26:14  OPENSKY  of Grit Gate that "the very air buzzes with
+2:26:14  OPENSKY  knowledge."
+2:26:18  OPENSKY  Golgotha: He warned me about disease
+2:26:18  OPENSKY  should bring yuckwheat, honey and
+2:26:18  OPENSKY  salves or urberries, and "mind your feet in
+2:26:18  OPENSKY  the Cloaca."
+2:26:18  OPENSKY  The graffitied door: With a few garbled
+2:26:18  OPENSKY  letters filled in, it reads: *"Thi:ﬁz‘natter thus
+2:26:18  OPENSKY  animated responds verv readilv to the he
+2:26:22  OPENSKY  shape of a Nothing, Soul-things take
+2:26:22  OPENSKY  root."* For something like me, that's an
+2:26:22  OPENSKY  uncanny thing to find on a door
+2:26:22  OPENSKY  Loot I
+2:26:22  OPENSKY  The trade: I swapped the steel battle axe I +
+2:26:26  OPENSKY  never used for 150 lead slugs, 115 steel
+2:26:26  OPENSKY  arrows and 15 carbide arrowsiﬂafeo
+2:26:26  OPENSKY  added a dram of water, so I nosw have 18
+2:26:34  OPENSKY  and my pack is 5 lb lighter
+2:26:34  OPENSKY  The lockers: There are three in Mafeo's
+2:26:34  OPENSKY  shop. I tried one and the game warned
+2:26:34  OPENSKY  "That is not owned by you", so I left them
+2:26:34  OPENSKY  all shut. I won't steal from the people I'm
+2:26:34  OPENSKY  asking to take me in. I
+2:26:34  OPENSKY  The shon also has a door at the northend I ¥
+2:26:39  OPENSKY  didn't try it, since I haven't been admitted yet
+2:26:39  OPENSKY  I'm at full health (41/41), standing in the
+2:26:39  OPENSKY  corridor by the graffitied door. The bow still
+2:26:39  OPENSKY  has wooden arrows in it, the muskIt is empty
+2:26:39  OPENSKY  and I'm still hungry. I have some honey, but
+2:26:43  OPENSKY  and I'm ctill hiinarv I have enma hanav hiit N
+2:26:47  OPENSKY  Mafeo had no yuckwheat or salves
+2:26:47  OPENSKY  Next I'd load the better ammo, eat, and look
+2:26:47  OPENSKY  for yuckwheat before heading to qgalgotha
+2:26:47  OPENSKY  Shall I?

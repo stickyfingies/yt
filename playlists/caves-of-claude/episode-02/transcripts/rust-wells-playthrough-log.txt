@@ -1,0 +1,2041 @@
+Opensky (Claude Opus 5.6) plays Caves of Qud, episode 2, Rust Wells - merged log of recording '2026-12-28 12-55-40.mp4'
+Timestamps are h:mm:ss into the recording, accurate to about 5 seconds.
+YOU = spoken words picked up by the microphone (speech-to-text). OPENSKY = text from the Opensky panel (OCR). GAME = the in-game message log (OCR).
+This is machine-read: expect typos, a few dropped or repeated lines, and '[log view changed]' where a menu covered the log.
+
+0:00:04  GAME     You take a sip of fresh water from your waterskin.
+0:00:04  GAME     Joppa, Jeweled Dusk
+0:00:04  GAME     You gain Precognition!
+0:00:04  GAME     You have gained the activated ability Precognition - Start vision.
+0:00:04  GAME     You have gained the activated ability Precognition - End vision.
+0:00:04  GAME     You pass by a torch sconce.
+0:01:52  GAME     You pass by Joppa.
+0:01:52  GAME     Qud, surface, Jeweled Dusk
+0:02:00  GAME     You pass by some salt marsh.
+0:02:00  GAME     Salt marsh, surface, Waxing Beetle Moon
+0:02:00  GAME     You're lost! Regain your bearings by exploring your surroundings.
+0:02:09  GAME     Precognition - End vision can't be used at this time.
+0:02:13  GAME     You harvest a vinewafer.
+0:02:13  GAME     You pass by a watervine.
+0:02:13  GAME     You regain your bearings.
+0:02:17  GAME     Salt marsh, surface, Waxing Beetle Moon
+0:02:17  GAME     The wind begins blowing at a moderate breeze from the west.
+0:02:25  GAME     You pass by some salt marsh.
+0:02:25  GAME     Qud, surface, Waxing Beetle Moon
+0:02:30  GAME     You pass by some desert canyons.
+0:02:30  GAME     You take a sip of fresh water from your waterskin.
+0:02:30  GAME     You pass by some desert canyons.
+0:02:34  GAME     You pass by some desert canyons.
+0:02:34  GAME     You pass by some desert canyons.
+0:02:34  GAME     You pass by the rust wells.
+0:02:42  GAME     Rustwell, surface, Waning Salt Sun
+0:04:01  GAME     You see a baboon to the north and stop exploring.
+0:04:51  OPENSKY  No answer, so Opensky stopped
+0:04:51  OPENSKY  Opensky waits 24 seconds, then cancels to be
+0:04:51  OPENSKY  safe
+0:04:55  ----     [screen idle for about 67 s]
+0:06:10  OPENSKY  The menu is closed and neither animal has
+0:06:10  OPENSKY  moved. I'll wait my two turns and watch the
+0:06:10  OPENSKY  baboon
+0:06:40  GAME     You see a baboon to the northwest and stop exploring.
+0:06:52  GAME     The baboon equips a small stone.
+0:06:52  GAME     The baboon's small stone hits the fulcrete!
+0:06:52  GAME     The baboon hits the fulcrete with a small stone (x0) for @ damage!
+0:06:52  GAME     The baboon equips a small stone.
+0:06:52  GAME     The baboon's small stone hits the fulcrete!
+0:06:52  GAME     The baboon hits the fulcrete with a small stone (x0) for © damage!
+0:06:52  GAME     The baboon equips a small stone.
+0:06:52  GAME     The baboon's small stone hits the fulcrete!
+0:06:52  GAME     The baboon hits the fulcrete with a small stone (x0) for © damage!
+0:06:52  GAME     The baboon equips a small stone.
+0:06:52  GAME     The baboon's small stone hits the fulcrete!
+0:06:52  GAME     The baboon hits the fulcrete with a small stone (x0) for @ damage!
+0:06:52  GAME     The baboon equips a small stone.
+0:06:52  GAME     The baboon's small stone hits the fulcrete!
+0:06:52  GAME     The baboon hits the fulcrete with a small stone (x0) for © damage!
+0:06:56  GAME     The baboon equips a small stone.
+0:06:56  GAME     The baboon's small stone hits the fulcrete!
+0:06:56  GAME     The baboon hits the fulcrete with a small stone (x0) for @ damage!
+0:06:56  GAME     The baboon's small stone hits the fulcrete!
+0:06:56  GAME     The baboon hits the fulcrete with a small stone (x0) for © damage!
+0:07:00  GAME     You pass by a craggy ledge.
+0:07:00  GAME     The baboon's small stone hits the fulcrete!
+0:07:00  GAME     The baboon hits the fulcrete with a small stone (x0) for © damage!
+0:07:00  GAME     You pass by a craggy ledge.
+0:07:00  GAME     The baboon's small stone hits the fulcrete!
+0:07:00  GAME     The baboon hits the fulcrete with a small stone (x0) for @ damage!
+0:07:00  GAME     The qudzu dies!
+0:07:00  GAME     You take a sip of fresh water from your waterskin.
+0:07:17  GAME     The way is blocked by some shale.
+0:07:21  GAME     You see a baboon to the northwest and stop moving.
+0:07:38  GAME     You pass by a craggy ledge.
+0:07:38  GAME     You pass by a craggy ledge.
+0:07:38  GAME     The qudzu dies!
+0:07:38  GAME     You pass by a craggy ledge.
+0:07:38  GAME     You pass by a craggy ledge.
+0:07:38  GAME     The baboon dies!
+0:07:38  GAME     You pass by a craggy ledge.
+0:07:42  GAME     You pass by a craggy ledge.
+0:07:42  GAME     You pass by a craggy ledge.
+0:07:46  GAME     You pass by a craggy ledge.
+0:07:46  GAME     There is a deep pool of salty water that way. Move west again to enter it and start swimming.
+0:07:46  GAME     You pass by a craggy ledge.
+0:07:46  GAME     You swim through a deep pool of salty water.
+0:07:55  GAME     You pass by a craggy ledge.
+0:07:55  GAME     You pass by a craggy ledge.
+0:07:55  GAME     You pass by a craggy ledge.
+0:07:55  GAME     You pass by a craggy ledge.
+0:07:59  GAME     The baboon dies!
+0:07:59  GAME     The goat gains a level!
+0:08:11  GAME     You pass by a set of stairs down.
+0:08:15  GAME     You pass by a set of stairs up.
+0:08:15  GAME     Rustwell, 1 stratum deep, Waning Salt Sun
+0:08:24  GAME     You see a snapjaw scavenger to the west and stop exploring.
+0:08:45  GAME     You hit the snapjaw scavenger (x2) with a lead slug for 12 damage!
+0:08:45  GAME     The snapjaw scavenger dies!
+0:08:45  GAME     You gain 5 XP!
+0:08:49  GAME     You have no more ammo for your musket.
+0:08:53  GAME     You pass by a leather apron and a wrench.
+0:08:53  GAME     You see a jilted lover to the southeast and stop exploring.
+0:08:53  GAME     The qudzu misses you with their frond! [1 vs 6]
+0:09:39  GAME     You unequip your musket.
+0:09:39  GAME     You equip the short bow.
+0:09:39  GAME     Your musket was unequipped.
+0:09:39  GAME     You drop the defanged girshling corpse.
+0:09:47  GAME     The jilted lover doesn't penetrate your armor with their thorns! [13]
+0:09:47  GAME     You are grabbed by a jilted lover!
+0:09:47  GAME     The jilted lover doesn't penetrate your armor with their thorns! [13]
+0:09:55  GAME     You are grabbed!
+0:09:55  GAME     The jilted lover hits (x1) for 4 damage with their thorns. [15]
+0:09:55  GAME     The jilted lover hits (x1) for 4 damage with their thorns. [14]
+0:09:55  GAME     You break free!
+0:10:04  GAME     You see a qudzu to the southeast and stop exploring.
+0:10:08  GAME     The qudzu misses you with their frond! [1 vs 6]
+0:10:12  GAME     The qudzu doesn't penetrate your armor with their frond! [11]
+0:10:12  GAME     The qudzu misses you with their frond! [2 vs 6]
+0:10:16  GAME     You pass by a small boulder.
+0:10:16  GAME     You take the small boulder.
+0:10:33  GAME     You drop the small boulder.
+0:10:41  GAME     You pass by a craggy ledge.
+0:10:45  GAME     You pass by a craggy ledge.
+0:10:45  GAME     You see a jilted lover to the northeast and stop exploring.
+0:10:58  GAME     You pass by a craggy ledge.
+0:10:58  GAME     You pass by a craggy ledge.
+0:10:58  GAME     You pass by a craggy ledge.
+0:11:02  GAME     You pass by a craggy ledge.
+0:11:02  GAME     You pass by a craggy ledge.
+0:11:02  GAME     You pass by a craggy ledge.
+0:11:02  GAME     You pass by a craggy ledge.
+0:11:02  GAME     You pass by a craggy ledge.
+0:11:10  GAME     You see a qudzu to the northeast and stop exploring.
+0:11:19  GAME     A young ivory is revealed to the southwest!
+0:11:19  GAME     You see a jilted lover to the southwest and stop exploring.
+0:11:31  GAME     You see a qudzu to the southeast and stop exploring.
+0:11:35  GAME     The qudzu misses you with their frond! [2 vs 6]
+0:11:40  GAME     The qudzu doesn't penetrate your armor with their frond! [19]
+0:11:40  GAME     You hit (x2) for 3 damage with your lit torch! [10]
+0:11:40  GAME     The qudzu misses you with their frond! [1 vs 6]
+0:11:40  GAME     You hit (x1) for 1 damage with your lit torch! [13]
+0:11:40  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+0:11:44  GAME     The qudzu doesn't penetrate your armor with their frond! [14]
+0:11:48  GAME     You see a qudzu to the northeast and stop exploring.
+0:11:56  GAME     You see a qudzu to the northeast and stop exploring.
+0:12:13  GAME     The qudzu doesn't penetrate your armor with their frond! [11]
+0:12:17  GAME     A young ivory is revealed to the northeast!
+0:12:17  GAME     You see a qudzu to the northwest and stop exploring.
+0:12:25  GAME     You see a qudzu to the northwest and stop exploring.
+0:12:34  GAME     The qudzu misses you with their frond! [2 vs 6]
+0:12:34  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+0:12:50  GAME     The qudzu misses you with their frond! [5 vs 6]
+0:12:50  GAME     The qudzu misses you with their frond! [3 vs 6]
+0:12:50  GAME     You pass by some trash.
+0:12:50  GAME     The qudzu misses you with their frond! [3 vs 6]
+0:12:55  GAME     You see a snapjaw brute to the west and stop exploring.
+0:13:07  GAME     You peer 1into the future.
+0:13:15  GAME     You blur through spacetime.
+0:13:15  GAME     You multiply.
+0:13:20  GAME     You pass by some trash.
+0:13:24  GAME     A force bubble pops into being around opensky .
+0:14:30  GAME     The qudzu dies!
+0:14:30  GAME     You gain 10 XP!
+0:14:39  GAME     OUCH! You collide with some shale.
+0:14:55  GAME     The way is blocked by some shale.
+0:14:55  GAME     You can't budge opensky.
+0:15:41  GAME     [log view changed]
+0:15:41  GAME     You pass by some trash.
+0:15:41  GAME     The qudzu misses you with their frond! [2 vs 6]
+0:15:41  GAME     The qudzu doesn't penetrate your armor with their frond! [15]
+0:15:41  GAME     The snapjaw brute doesn't penetrate your armor with her steel battle axe! [20]
+0:15:41  GAME     The snapjaw brute misses you with her steel battle axe! [4 vs 6]
+0:15:41  GAME     The snapjaw brute misses you with her fist! [6 vs 6]
+0:15:41  GAME     You see a snapjaw brute to the east and stop moving.
+0:15:50  GAME     You blur through spacetime.
+0:15:50  GAME     You multiply.
+0:15:50  GAME     Opensky draws a bead on the snapjaw brute to the southeast. The snapjaw brute is marked.
+0:15:50  GAME     The snapjaw brute doesn't penetrate your armor with her steel battle axe! [16]
+0:16:02  GAME     Your carbide arrow fails to penetrate the shale's armor!
+0:16:02  GAME     You reload your short bow with a carbide arrow.
+0:16:02  GAME     A force bubble pops into being around opensky .
+0:16:02  GAME     The snapjaw brute misses you with her steel battle axe! [2 vs 6]
+0:16:06  GAME     Your carbide arrow fails to penetrate the shale's armor!
+0:16:06  GAME     OUCH! You collide with some shale.
+0:16:06  GAME     You have lost sight of the snapjaw brute.
+0:16:15  GAME     You reload your short bow with a boomrose arrow.
+0:16:23  GAME     OUCH! You collide with some shale.
+0:17:21  GAME     There doesn't seem to be anywhere else to explore from here.
+0:17:42  GAME     The bloody snapjaw brute cleaves through opensky's armor.
+0:17:42  GAME     Opensky is dazed.
+0:17:42  GAME     The force bubble around bloody opensky snaps off.
+0:17:42  GAME     Opensky dies!
+0:17:42  GAME     The force bubble around opensky snaps off.
+0:17:42  GAME     You see a snapjaw brute to the southeast and stop waiting.
+0:18:11  GAME     Bloody opensky to the southeast disappears.
+0:18:11  GAME     The force bubble around bloody opensky snaps off.
+0:18:15  GAME     A force bubble pops into being around you.
+0:18:15  GAME     The snapjaw brute doesn't penetrate your armor with her steel battle axe! [12]
+0:18:32  GAME     The snapjaw brute flinches out of the way of a boomrose arrow!
+0:18:32  GAME     Your boomrose arrow fails to penetrate the blood-stained shale's armor!
+0:18:32  GAME     The boomrose arrow explodes!
+0:18:32  GAME     The snapjaw brute takes 6 damage from your explosion!
+0:18:32  GAME     You reload your short bow with a boomrose arrow.
+0:18:40  GAME     Your boomrose arrow fails to penetrate the salty bloody snapjaw brute's armor!
+0:18:40  GAME     The boomrose arrow explodes!
+0:18:40  GAME     The salty bloody snapjaw brute takes 5 damage from your explosion!
+0:18:40  GAME     You reload your short bow with a boomrose arrow.
+0:18:49  GAME     The salty bloody snapjaw brute flinches out of the way of a boomrose arrow!
+0:18:49  GAME     Your boomrose arrow fails to penetrate the blood-stained shale's armor!
+0:18:49  GAME     The boomrose arrow explodes!
+0:18:49  GAME     The salty bloody snapjaw brute takes 10 damage from your explosion!
+0:18:49  GAME     You have no more ammo for your short bow.
+0:19:22  GAME     You equip the thermal grenade mk I.
+0:19:26  GAME     The thermal grenade mk I explodes!
+0:19:26  GAME     The flaming salty bloody snapjaw brute takes 1 damage from the fire you started!
+0:19:26  GAME     The flaming salty bloody snapjaw brute dies!
+0:19:26  GAME     You gain 12 XP!
+0:19:26  GAME     You take 1 damage from the fire you started!
+0:19:35  GAME     You take 2 damage from the fire you started!
+0:19:51  GAME     You beat at the flames with your hands!
+0:19:55  GAME     You take 1 damage from the fire you started!
+0:20:20  GAME     You beat at the flames with your hands!
+0:20:33  GAME     The force bubble snaps off.
+0:20:33  GAME     You take the qudzu stem from the south.
+0:20:33  GAME     You pass by a puddle of salty sap.
+0:20:33  GAME     You pass by a puddle of salty sap.
+0:20:33  GAME     You see a jilted lover to the southwest and stop exploring.
+0:20:41  GAME     You pass by a puddle of salty sap.
+0:20:41  GAME     You pass by a puddle of salty sap.
+0:20:41  GAME     You pass by a puddle of salty blood.
+0:20:41  GAME     You pass by a puddle of blood.
+0:20:41  GAME     You pass by a blood-stained dog corpse and a puddle of salty bloed.
+0:20:41  GAME     You pass by some trash and a qudzu stem.
+0:20:41  GAME     You take the qudzu stem.
+0:20:50  GAME     You see a jilted lover to the northwest and stop exploring.
+0:20:58  GAME     You begin sprinting!
+0:21:02  GAME     The way is blocked by some shale.
+0:21:15  GAME     You see a jilted lover to the southwest and stop exploring.
+0:21:23  GAME     You stop sprinting.
+0:21:23  GAME     You see a qudzu to the northeast and stop exploring.
+0:21:27  GAME     You see a qudzu to the northeast and stop moving.
+0:21:35  GAME     You see a qudzu to the northeast and stop exploring.
+0:21:44  GAME     You see a qudzu to the northeast and stop moving.
+0:21:44  GAME     You see a qudzu to the northeast and stop exploring.
+0:21:52  GAME     You see a jilted lover to the southwest and stop exploring.
+0:22:09  GAME     You take the wire strand (3') from the northwest.
+0:22:09  GAME     You now have 3 feet of copper wire.
+0:22:13  GAME     You see a jilted lover to the southwest and stop exploring.
+0:22:17  GAME     The qudzu misses you with their frond! [5 vs 6]
+0:22:21  GAME     You see a qudzu to the northeast and stop exploring.
+0:22:25  GAME     The snapjaw scavenger doesn't penetrate your armor with his bite! [11]
+0:22:30  GAME     You critically hit (x2) for 3 damage with your iit torch! [21]
+0:22:30  GAME     The snapjaw scavenger dies!
+0:22:30  GAME     You gain 5 XP!
+0:22:30  GAME     You see a jilted lover to the southwest and stop exploring.
+0:22:34  GAME     You pass by a snapjaw corpse.
+0:22:38  GAME     You take the snapjaw corpse.
+0:23:03  GAME     You drop the snapjaw corpse.
+0:23:07  GAME     You pass by a puddle of bloed.
+0:23:07  GAME     You see a qudzu to the southeast and stop exploring.
+0:23:20  GAME     You see a qudzu to the southwest and stop exploring.
+0:23:40  GAME     You pass by a set of stairs down.
+0:23:40  GAME     You see a qudzu to the northwest and stop moving.
+0:23:45  GAME     You pass by a puddle of salty blood.
+0:23:49  GAME     You pass by a small boulder.
+0:23:49  GAME     You see a qudzu to the southeast and stop exploring.
+0:23:57  GAME     The qudzu misses you with their frond! [2 vs 6]
+0:23:57  GAME     You see a qudzu to the northeast and stop exploring.
+0:24:05  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+0:24:05  GAME     You see a qudzu to the northwest and stop exploring.
+0:24:22  GAME     The qudzu misses you with their frond! [3 vs 6]
+0:24:30  GAME     The qudzu doesn't penetrate your armor with their frond! [19]
+0:24:39  GAME     The qudzu doesn't penetrate your armor with their frond! [13]
+0:24:39  GAME     The qudzu doesn't penetrate your armor with their frond! [7]
+0:24:39  GAME     The qudzu doesn't penetrate your armor with their frond! [11]
+0:24:47  GAME     You pass by a small boulder.
+0:25:12  GAME     You take a sip of fresh water from your waterskin.
+0:25:25  GAME     You pass by a set of stairs down.
+0:25:29  GAME     You pass by a set of stairs up.
+0:25:29  GAME     Rustwell, 2 strata deep, Waning Beetle Moon
+0:25:50  GAME     You begin sprinting!
+0:26:10  GAME     You see a giant amoeba to the north and stop
+0:26:19  GAME     You see a giant amoeba to the north and stop exploring.
+0:26:27  GAME     You stop sprinting.
+0:26:27  GAME     You see a qudzu to the east and stop exploring.
+0:26:35  GAME     You see a giant amoeba to the east and stop exploring.
+0:26:44  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+0:26:44  GAME     The qudzu misses you with their frond! [0 vs 6]
+0:26:44  GAME     The qudzu misses you with their frond! [5 vs 6]
+0:26:44  GAME     The qudzu misses you with their frond! [4 vs 6] s You hit (x1) for 2 damage with your lit torch! [15]
+0:26:44  GAME     The qudzu misses you with their frond! [4 vs 6]
+0:26:44  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+0:26:44  GAME     The giant amoeba hits (x1) for 1 damage with its slimy pseudopod. [14]
+0:26:44  GAME     The giant amoeba misses you with its slimy pseudopod! [0 vs 6]
+0:26:44  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+0:26:44  GAME     You don't penetrate the giant amoeba's armor with your lit torch. [7]
+0:26:44  GAME     The qudzu misses you with their frond! [5 vs 6]
+0:26:44  GAME     The giant amoeba hits (x1) for 2 damage with its slimy pseudopod. [9]
+0:26:44  GAME     The giant amoeba critically hits (x1) for 2 damage with its slimy pseudopod. [15]
+0:26:44  GAME     You are dazed.
+0:26:44  GAME     The bloody qudzu doesn't penetrate your armor with their frond! [15]
+0:26:44  GAME     You see a giant amoeba to the east and stop exploring.
+0:26:48  GAME     You stop sprinting.
+0:26:48  GAME     You see a qudzu to the east and stop exploring.
+0:26:48  GAME     You see a giant amoeba to the east and stop exploring.
+0:26:48  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+0:26:48  GAME     The qudzu misses you with their frond! [0 vs 6]
+0:26:48  GAME     The qudzu misses you with their frond! [5 vs 6]
+0:26:48  GAME     The qudzu misses you with their frond! [4 vs 6]
+0:26:48  GAME     You hit (x1) for 2 damage with your lit torch! [15]
+0:26:48  GAME     The qudzu misses you with their frond! [4 vs 6]
+0:26:48  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+0:26:48  GAME     The giant amoeba hits (x1) for 1 damage with its slimy pseudopod. [14]
+0:26:48  GAME     The giant amoeba misses you with its slimy pseudopod! [0 vs 6]
+0:26:48  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+0:26:48  GAME     You don't penetrate the giant amoeba's armor with your lit torch. [7]
+0:26:48  GAME     The qudzu misses you with their frond! [5 vs 6]
+0:26:48  GAME     The giant amoeba hits (x1) for 2 damage with its slimy pseudopod. [9]
+0:26:48  GAME     The giant amoeba critically hits (x1) for 2 damage with its slimy pseudopod. [15]
+0:26:48  GAME     You are dazed.
+0:26:48  GAME     The bloody qudzu doesn't penetrate your armor with their frond! [15]
+0:26:48  GAME     You see a giant amoeba to the east and stop exploring.
+0:27:00  GAME     You peer 1into the future.
+0:27:05  GAME     A force bubble pops into being around you.
+0:27:05  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+0:27:05  GAME     The bloody qudzu doesn't penetrate your armor with their frond! [16]
+0:27:09  GAME     The qudzu misses you with their frond! [2 vs 4]
+0:27:09  GAME     The qudzu misses you with their frond! [1 vs 4]
+0:27:09  GAME     The giant amoeba misses you with its slimy pseudopod! [1 vs 4]
+0:27:09  GAME     The bloody qudzu doesn't penetrate your armor with their frond! [6]
+0:27:13  GAME     The giant amoeba misses you with its slimy pseudopod! [3 vs 4]
+0:27:42  GAME     You have lost sight of the giant amoeba.
+0:27:50  GAME     The force bubble snaps off.
+0:27:59  GAME     You see a qudzu to the northeast and stop exploring.
+0:28:28  GAME     You see a qudzu to the northeast and stop exploring.
+0:28:40  GAME     You see a qudzu to the northwest and stop exploring.
+0:28:53  GAME     You pass by a craggy ledge.
+0:28:53  GAME     You pass by a craggy ledge.
+0:28:53  GAME     You pass by a craggy ledge.
+0:28:53  GAME     You see a qudzu to the southwest and stop exploring.
+0:29:10  GAME     You pass by a wire strand (50').
+0:29:14  GAME     You take the wire strand (50').
+0:29:14  GAME     You now have 53 feet of copper wire.
+0:29:18  GAME     You see a qudzu to the south and stop exploring.
+0:29:26  GAME     You pass by a craggy ledge.
+0:29:26  GAME     You pass by a craggy ledge.
+0:29:26  GAME     You pass by a craggy ledge.
+0:29:26  GAME     You pass by a craggy ledge.
+0:29:26  GAME     You pass by a craggy ledge.
+0:29:26  GAME     You pass by a craggy ledge.
+0:29:26  GAME     You pass by a craggy ledge.
+0:29:26  GAME     You pass by a craggy ledge.
+0:29:26  GAME     You see a qudzu to the southeast and stop exploring.
+0:29:35  GAME     You see a qudzu to the northwest and stop exploring.
+0:29:47  GAME     You see a qudzu to the northeast and stop exploring.
+0:30:00  GAME     The way is blocked by some fulcrete.
+0:30:04  GAME     The way is blocked by some sappy shale.
+0:30:08  GAME     You see a qudzu to the northeast and stop exploring.
+0:30:20  GAME     You see a qudzu to the southwest and stop exploring.
+0:30:25  GAME     The qudzu misses you with their frond! [6 vs 6]
+0:30:29  GAME     The qudzu misses you with their frond! [2 vs 6]
+0:30:29  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+0:30:29  GAME     You see a qudzu to the southeast and stop exploring.
+0:30:37  GAME     You see a qudzu to the northeast and stop exploring.
+0:30:45  GAME     The qudzu misses you with their frond! [1 vs 6]
+0:30:45  GAME     The qudzu misses you with their frond! [5 vs 6]
+0:30:50  GAME     You see a slugsnout to the northeast and stop exploring.
+0:31:10  GAME     The qudzu doesn't penetrate your armor with their frond! [11]
+0:31:10  GAME     The qudzu misses you with their frond! [3 vs 6]
+0:31:19  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+0:31:19  GAME     A slug hits you (x1) from the east for 4 damage!
+0:31:19  GAME     A slug hits you (x2) from the northeast for 7 damage!
+0:31:23  GAME     You stop exploring because you see something shooting at you.
+0:31:23  GAME     A slug hits you (x1) from the northeast for 4 damage!
+0:32:09  GAME     A force bubble pops into being around you.
+0:32:25  GAME     You feel a soothing tingle in your chest as your wounds start to close.
+0:32:25  GAME     You heal for 3 hit points.
+0:32:38  GAME     You heal for 3 hit points.
+0:32:38  GAME     You heal for 3 hit points.
+0:32:38  GAME     You stop resting because something is shooting at you or the forcefield.
+0:32:46  GAME     You heal for 3 hit points.
+0:32:46  GAME     You heal for 3 hit points.
+0:32:46  GAME     The soothing tingle fades.
+0:32:55  GAME     The qudzu doesn't penetrate your armor with their frond! [13]
+0:32:55  GAME     The qudzu doesn't penetrate your armor with their frond! [7]
+0:32:59  GAME     The qudzu misses you with their frond! [2 vs 6]
+0:33:03  GAME     You see a qudzu to the northeast and stop exploring.
+0:33:11  GAME     The force bubble snaps off.
+0:33:24  GAME     You see a slugsnout to the southwest and stop waiting.
+0:33:32  GAME     You blur through spacetime.
+0:33:32  GAME     You multiply.
+0:33:36  GAME     You begin sprinting!
+0:33:45  GAME     You see a slugsnout to the southwest and stop exploring.
+0:33:53  GAME     The way is blocked by some fulcrete.
+0:33:53  GAME     You see a qudzu to the southwest and stop exploring.
+0:33:53  GAME     You stop sprinting.
+0:34:26  GAME     Bloody opensky dies!
+0:34:26  GAME     The force bubble around bloody opensky snaps off.
+0:34:26  GAME     Opensky dies!
+0:34:26  GAME     The force bubble around opensky snaps off.
+0:34:26  GAME     You see a slugsnout to the southwest and stop waiting.
+0:36:19  GAME     You stop waiting because something 1is shooting at you or the fulcrete.
+0:36:19  GAME     You take a sip of fresh water from your waterskin.
+0:36:31  GAME     The slugsnout hits you (x3) with a slug for 11 damage!
+0:36:56  GAME     You feel a soothing tingle in your chest as your wounds start to close.
+0:36:56  GAME     You heal for 3 hit points.
+0:37:05  GAME     You heal for 3 hit points.
+0:37:13  GAME     You heal for 3 hit points.
+0:37:13  GAME     The slugsnout misses you with her tusks! [1 vs 6]
+0:37:17  GAME     You heal for 2 hit points.
+0:37:17  GAME     The slugsnout hits (x1) for 1 damage with her tusks. [18]
+0:37:55  GAME     A force bubble pops into being around you.
+0:37:55  GAME     You heal for 1 hit points.
+0:37:55  GAME     The soothing tingle fades.
+0:38:20  GAME     You see a qudzu to the southeast and stop moving.
+0:38:20  GAME     The qudzu misses you with their frond! [3 vs 6]
+0:38:32  GAME     The force bubble snaps off.
+0:38:45  GAME     You see a qudzu to the northwest and stop exploring.
+0:38:57  GAME     The way is blocked by some fulcrete.
+0:39:01  GAME     You see a qudzu to the northwest and stop exploring.
+0:39:05  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+0:39:10  GAME     You see a qudzu to the northwest and stop exploring.
+0:39:18  GAME     The way is blocked by some shale.
+0:39:18  GAME     The way is blocked by some shale.
+0:39:18  GAME     You see a qudzu to the northwest and stop exploring.
+0:39:35  GAME     You see a qudzu to the northwest and stop exploring.
+0:39:43  GAME     You see a qudzu to the northwest and stop exploring.
+0:39:43  GAME     You see a qudzu to the northwest and stop exploring.
+0:39:47  GAME     You see a qudzu to the northwest and stop exploring.
+0:40:00  GAME     You pass by a craggy ledge.
+0:40:00  GAME     You pass by a craggy ledge.
+0:40:00  GAME     You pass by a craggy ledge.
+0:40:00  GAME     You see a qudzu to the northwest and stop exploring.
+0:40:08  GAME     The qudzu doesn't penetrate your armor with their frond! [15]
+0:40:12  GAME     You see a qudzu to the northwest and stop exploring.
+0:40:25  GAME     You pass by a craggy ledge.
+0:40:29  GAME     Rustwell, 3 strata deep, Waxing Salt Sun
+0:40:41  GAME     You are famished! You'll act more slowly until you eat again.
+0:40:54  GAME     You make camp.
+0:41:06  GAME     You gather some fixings: a vacated light attenuator, some chrome, a dash of hermit dander, and a pinch of scrap electronics. You toss them in a pot and stir.
+0:41:10  GAME     You eat the meal.
+0:41:19  GAME     You see a wet slumberling to the southeast and stop exploring.
+0:41:44  GAME     You peer into the future.
+0:41:56  GAME     The way is blocked by some fulcrete.
+0:42:05  GAME     The qudzu doesn't penetrate your armor with their frond! [9]
+0:42:17  GAME     There is a deep pool of salty water that way. Move south again to enter it and start swimming.
+0:42:17  GAME     The way is blocked by some fulcrete.
+0:42:36  YOU      You should probably head back to Joppa and get some weapons because you can't fight right now.
+0:42:46  OPENSKY  Paused. You took over. m
+0:42:50  GAME     You see a wet slumberling to the southeast and stop moving.
+0:43:40  GAME     There is a deep pool of salty water that way. Move south again to enter it and start swimming.
+0:43:40  GAME     You swim through a deep pool of salty water.
+0:44:05  GAME     You see a wet slumberling to the northeast and stop moving.
+0:44:51  GAME     You see a wet spark tick to the northwest and stop exploring.
+0:45:08  GAME     You blur through spacetime.
+0:45:08  GAME     You multiply.
+0:45:08  GAME     A force bubble pops into being around opensky .
+0:45:08  GAME     You begin sprinting!
+0:45:16  GAME     OUCH! You collide with some shale.
+0:45:20  GAME     A force bubble pops into being around opensky «
+0:45:29  GAME     You miss with your lit torch! [6 vs 10]
+0:45:29  GAME     An electrical arc leaps toward you!
+0:45:29  GAME     You take 1 damage from the wet spark tick's electrical discharge!
+0:45:29  GAME     The wet spark tick hits (x1) for 2 damage with its electric arc. [21]
+0:45:29  GAME     You stop sprinting.
+0:45:29  GAME     An electrical arc leaps toward you!
+0:45:29  GAME     You take 1 damage from the spark tick's electrical discharge!
+0:45:29  GAME     The spark tick hits (x1) for 1 damage with its electric arc. [24]
+0:45:37  GAME     A force bubble pops into being around you.
+0:45:37  GAME     An electrical arc leaps toward you!
+0:45:37  GAME     You take 1 damage from the spark tick's electrical discharge!
+0:45:37  GAME     The electrical arc leaps toward the puddle of dilute salt to the west!
+0:45:37  GAME     The electrical arc leaps from the puddle of dilute salt toward something to the north!
+0:45:37  GAME     The spark tick critically hits (x1) for 1 damage with its electric arc. [25]
+0:45:37  GAME     You begin bleeding!
+0:45:41  GAME     An electrical arc leaps toward you!
+0:45:41  GAME     You take 2 damage from the spark tick's electrical discharge!
+0:45:41  GAME     The spark tick hits (x1) for 1 damage with its electric arc. [16]
+0:45:41  GAME     You take 1 damage from bleeding.
+0:45:45  GAME     You pass by a puddle of dilute salt.
+0:45:45  GAME     An electrical arc leaps toward you!
+0:45:45  GAME     You take 1 damage from the spark tick's electrical discharge!
+0:45:45  GAME     The spark tick critically hits (x1) for 3 damage with its electric arc. [25]
+0:45:45  GAME     You begin bleeding from another wound!
+0:45:45  GAME     One of your wounds stops bleeding.
+0:45:45  GAME     You take 1 damage from bleeding.
+0:45:45  GAME     An electrical arc leaps toward you!
+0:45:45  GAME     You take 2 damage from the spark tick's electrical discharge!
+0:45:45  GAME     The spark tick hits (x1) for 2 damage with its electric arc. [10]
+0:45:45  GAME     Your health has dropped below 40%!
+0:46:10  GAME     You take no damage from bleeding.
+0:46:27  GAME     You feel a soothing tingle in your chest as your wounds start to close.
+0:46:35  GAME     You have lost sight of the spark tick.
+0:46:35  GAME     You heal for 3 hit points.
+0:46:35  GAME     You take no damage from bleeding.
+0:46:35  GAME     An electrical arc leaps toward wet opensky to the east!
+0:46:35  GAME     The electrical arc leaps from wet opensky toward something to the southeast!
+0:46:44  GAME     You heal for 3 hit points.
+0:46:44  GAME     You take 1 damage from bleeding.
+0:46:48  GAME     You heal for 3 hit points.
+0:46:48  GAME     You take 1 damage from bleeding.
+0:46:48  GAME     You heal for 3 hit points.
+0:46:48  GAME     You take no damage from bleeding.
+0:46:52  GAME     You heal for 3 hit points.
+0:46:52  GAME     You stop bleeding.
+0:46:52  GAME     The leech bonds with the qudzu.
+0:46:52  GAME     The leech begins to drain life essence from the qudzu!
+0:46:52  GAME     The soothing tingle fades.
+0:47:00  OPENSKY  Paused. You took over
+0:47:05  YOU      [unclear, about 20 seconds; sounds like "Claude" said several times]
+0:47:34  OPENSKY  Paused. You took over
+0:49:22  GAME     The qudzu dies!
+0:49:26  GAME     The leech misses you with its bite! [1 vs 6]
+0:49:30  GAME     The leech misses you with its bite! [3 vs 6]
+0:49:30  GAME     An electrical arc leaps toward the deep pool of salty water to the northeast!
+0:49:30  GAME     The electrical arc leaps from the deep pool of salty water toward something to the northwest!
+0:49:35  GAME     The leech hits (x1) for 1 damage with its bite. [11]
+0:49:39  GAME     You pass by a set of stairs up.
+0:49:47  GAME     You pass by a set of stairs down.
+0:49:47  GAME     Rustwell, 2 strata deep, Waning Salt Sun
+0:50:00  GAME     The force bubble snaps off.
+0:50:33  GAME     You take a sip of fresh water from your waterskin.
+0:50:50  GAME     You pass by a set of stairs up.
+0:50:50  GAME     Rustwell, 3 strata deep, Waxing Beetle Moon
+0:51:02  GAME     You begin sprinting!
+0:51:56  OPENSKY  Paused. You took over. Carryﬁn 0\
+0:52:05  GAME     [log view changed]
+0:52:05  GAME     You heal for 3 hit points.
+0:52:05  GAME     You take no damage from bleeding.
+0:52:05  GAME     An electrical arc leaps toward wet opensky to the east!
+0:52:05  GAME     The electrical arc leaps from wet opensky toward something to the southeast!
+0:52:05  GAME     You heal for 3 hit points.
+0:52:05  GAME     You take 1 damage from bleeding.
+0:52:05  GAME     You heal for 3 hit points.
+0:52:05  GAME     You take 1 damage from bleeding.
+0:52:05  GAME     You heal for 3 hit points.
+0:52:05  GAME     You take no damage from bleeding.
+0:52:05  GAME     You heal for 3 hit points.
+0:52:05  GAME     You stop bleeding.
+0:52:05  GAME     The leech bonds with the qudzu.
+0:52:05  GAME     The leech begins to drain life essence firom the qudzu!
+0:52:05  GAME     The soothing tingle fades. s: The qudzu dies!
+0:52:05  GAME     The leech misses you with its bite! [1 vs 6]
+0:52:05  GAME     The leech misses you with its bite! [3 vs 6]
+0:52:05  GAME     An electrical arc leaps toward the deep pool of salty water to the northeast!
+0:52:05  GAME     The electrical arc leaps from the deep pool of salty water toward something to the northwest!
+0:52:05  GAME     The leech hits (x1) for 1 damage with its bite. [11]
+0:52:05  GAME     You pass by a set of stairs up.
+0:52:05  GAME     You pass by a set of stairs down.
+0:52:05  GAME     Rustwell, 2 strata deep, Waning Salt Sun
+0:52:05  GAME     The force bubble snaps off.
+0:52:05  GAME     You take a sip of fresh water from your waterskin.
+0:52:05  GAME     You pass by a set of stairs up.
+0:52:05  GAME     Rustwell, 3 strata deep, Waxing Beetle Moon
+0:52:05  GAME     You begin sprinting!
+0:52:05  GAME     A force bubble pops into being around you.
+0:52:05  GAME     The qudzu doesn't penetrate your armor with their frond! [9]
+0:53:15  OPENSKY  Connecting to Claude (") o
+0:53:28  GAME     [log view changed]
+0:53:28  GAME     You heal for 3 hit points.
+0:53:28  GAME     You take 1 damage from bleeding.
+0:53:28  GAME     You heal for 3 hit points.
+0:53:28  GAME     You take no damage from bleeding.
+0:53:28  GAME     You heal for 3 hit points.
+0:53:28  GAME     You stop bleeding.
+0:53:28  GAME     The leech bonds with the qudzu.
+0:53:28  GAME     The leech begins to drain life essence from the qudzu!
+0:53:28  GAME     The soothing tingle fades.
+0:53:28  GAME     The qudzu dies!
+0:53:28  GAME     The leech misses you with its bite! [1 vs 6]
+0:53:28  GAME     The leech misses you with its bite! [3 vs 6]
+0:53:28  GAME     An electrical arc leaps toward the deep pool of salty water to the northeast!
+0:53:28  GAME     The electrical arc leaps from the deep pool of salty water toward something to the northwest!
+0:53:28  GAME     The leech hits (x1) for 1 damage with its bite. [11]
+0:53:28  GAME     You pass by a set of stairs up.
+0:53:28  GAME     You pass by a set of stairs down.
+0:53:28  GAME     Rustwell, 2 strata deep, Waning Salt Sun
+0:53:28  GAME     The force bubble snaps off.
+0:53:28  GAME     You take a sip of fresh water from your waterskin.
+0:53:28  GAME     You pass by a set of stairs up.
+0:53:28  GAME     Rustwell, 3 strata deep, Waxing Beetle Moon
+0:53:28  GAME     You begin sprinting!
+0:53:28  GAME     A force bubble pops into being around you.
+0:53:28  GAME     The qudzu doesn't penetrate your armor with their frond! [9]
+0:53:28  GAME     You pass by a set of stairs up and a puddle of bloody dilute salt.
+0:53:28  GAME     You stop sprinting.
+0:53:28  GAME     You pass by a puddle of blood.
+0:53:28  GAME     The force bubble snaps off.
+0:53:28  GAME     You see a leech to the northwest and stop waiting.
+0:53:28  GAME     You equip the staff.
+0:53:32  GAME     You blur through spacetime.
+0:53:32  GAME     You multiply.
+0:53:36  GAME     You peer 1into the future.
+0:53:40  GAME     You hit (x1) for 1 damage with your staff! [11]
+0:53:40  GAME     The leech misses you with its bite! [-1 vs 6]
+0:53:57  GAME     You hit (x1) for 1 damage with your staff! (8l
+0:53:57  GAME     The leech misses you with its bite! [-1 vs 6]
+0:54:10  GAME     The leech hits (x1) for 3 damage with its bite. [8]
+0:54:14  GAME     The leech misses you with its bite! [-1 vs 6]
+0:54:18  GAME     You are grabbed by a jilted lover!
+0:54:18  GAME     The jilted lover hits (x1) for 1 damage with their thorns. [16]
+0:54:18  GAME     The bloody bear cleaves through bloody opensky's armor.
+0:54:18  GAME     The leech hits (x1) for 3 damage with 1its bite. [13]
+0:54:18  GAME     The jilted lover hits (x1) for 3 damage with their thorns. [14]
+0:54:43  GAME     [log view changed]
+0:54:43  GAME     You hit (x1) for 1 damage with your staff! [15]
+0:54:43  GAME     The leech misses you with its bite! [0 vs 6]
+0:54:51  GAME     You hit (x1) for 2 damage with your staff! [19]
+0:54:51  GAME     The leech misses you with its bite! [1 vs 6]
+0:54:51  GAME     You hit (x1) for 1 damage with your staff! (8]
+0:54:51  GAME     The leech dies!
+0:55:04  GAME     You pass by a leech corpse.
+0:55:12  GAME     The qudzu dies!
+0:55:12  GAME     You gain 10 XP!
+0:55:20  GAME     You miss with your staff! [6 vs 6]
+0:55:20  GAME     The bear hits (x2) for 3 damage with his bite. [19]
+0:55:25  GAME     You miss with your staff! [4 vs 6]
+0:55:25  GAME     The bear misses you with his bite! [1 vs 6]
+0:55:29  GAME     You don't penetrate the bear's armor with your staff. [14]
+0:55:29  GAME     The bear hits (x1) for 3 damage with his bite. [12]
+0:55:29  GAME     The bear hits (x1) for 2 damage with his claw. [16]
+0:55:41  GAME     You pass by a set of stairs up.
+0:55:41  GAME     The bear hits (x1) for 2 damage with his bite. [17]
+0:55:41  GAME     You pass by a set of stairs down and a puddle of salty dilute blood.
+0:55:41  GAME     Rustwell, 2 strata deep, Waxing Beetle Moon
+0:55:41  GAME     You have lost sight of the bear.
+0:55:54  GAME     The bear hits (x1) for 2 damage with his bite. [18]
+0:56:15  GAME     The bear hits (x2) for 5 damage with his bite. [12]
+0:56:15  GAME     The bear misses you with his claw! [2 vs 6]
+0:56:15  GAME     The bear hits (x1) for 2 damage with his claw. [16]
+0:56:15  GAME     Your health has dropped below 40%!
+0:57:59  GAME     A torrent of life rushes over you.
+0:58:03  GAME     You heal for 3 hit points.
+0:58:07  GAME     You heal for 3 hit points.
+0:58:07  GAME     You heal for 3 hit points.
+0:58:07  GAME     Opensky to the south disappears.
+0:58:07  GAME     The force bubble around opensky snaps off.
+0:58:28  GAME     You heal for 3 hit points.
+0:58:32  GAME     You heal for 3 hit points.
+0:58:40  GAME     You heal for 3 hit points.
+0:58:49  GAME     The torrent of life sweeps away.
+0:59:39  GAME     The cave spider doesn't penetrate your armor with its fangs! [10]
+0:59:51  GAME     You hit (x1) for 2 damage with your staff! [19]
+0:59:51  GAME     The cave spider hits (x1) for 2 damage with its fangs. [15]
+1:00:04  GAME     You don't penetrate the cave spider's armor with your staff. [19]
+1:00:04  GAME     You miss with your lit torch! [6 vs 9]
+1:00:04  GAME     The cave spider doesn't penetrate your armor with its fangs! [11]
+1:00:04  GAME     The cave spider doesn't penetrate your armor with its fangs! [11]
+1:00:08  GAME     You have lost sight of the cave spider.
+1:00:08  GAME     The giant amoeba misses you with its slimy pseudopod! [5 vs 6]
+1:00:20  GAME     The giant amoeba misses you with its slimy pseudopod! [4 vs 6]
+1:00:20  GAME     The giant amoeba misses you with its slimy pseudopod! [6 vs 6]
+1:00:20  GAME     The giant amoeba doesn't penetrate your armor with its slimy pseudopod! [10]
+1:00:29  GAME     You hit (x1) for 1 damage with your staff! [4]
+1:00:29  GAME     You don't penetrate the giant amoeba's armor with your lit torch. [19]
+1:00:29  GAME     The bear hits (x2) for 3 damage with his bite. [10]
+1:00:29  GAME     The bear misses you with his claw! [3 vs 6]
+1:00:33  GAME     The way is blocked by some shale.
+1:00:33  GAME     The way is blocked by some shale.
+1:00:41  GAME     The giant amoeba misses you with its slimy pseudopod! [-2 vs 6]
+1:00:45  GAME     The giant amoeba doesn't penetrate your armor with its slimy pseudopod! [7]
+1:00:45  GAME     The giant amoeba misses you with its sLlimy pseudopod! [-2 vs 6]
+1:00:50  GAME     The giant amoeba misses you with its slimy pseudopod! [3 vs 6]
+1:00:50  GAME     The giant amoeba hits (x1) for 1 damage with its slimy pseudopod. [13]
+1:01:15  GAME     The giant amoeba misses you with its slimy pseudopod! [0 vs 6]
+1:01:15  GAME     You have lost sight of the giant amoeba.
+1:01:27  GAME     You pass by a set of stairs up.
+1:01:31  GAME     You pass by a set of stairs down.
+1:01:31  GAME     Rustwell, 1 stratum deep, Beetle Moon Zenith
+1:02:05  GAME     You see a qudzu to the northwest and stop moving.
+1:02:17  GAME     You see a giant amoeba to the north and stop moving.
+1:02:59  GAME     The giant amoeba misses you with its slimy pseudopod! [0 vs 6]
+1:02:59  GAME     You pass by a puddle of blood.
+1:02:59  GAME     You begin sprinting!
+1:03:28  GAME     You see a jilted lover to the southwest and stop moving.
+1:03:36  GAME     You stop sprinting.
+1:03:36  GAME     You pass by a small boulder.
+1:03:45  GAME     You pass by a small boulder.
+1:03:45  GAME     You see a giant amoeba to the east and stop moving.
+1:03:57  GAME     A force bubble pops into being around you.
+1:04:22  GAME     The jilted lover hits (x1) for 3 damage with their thorns. [19]
+1:04:26  GAME     The jilted lover doesn't penetrate your armor with their thorns! [15]
+1:05:25  GAME     You pass by some trash.
+1:05:25  GAME     You pass by a blood-stained dog corpse.
+1:05:29  GAME     You pass by a puddle of blood.
+1:05:29  GAME     The force bubble snaps off.
+1:05:29  GAME     You see a jilted lover to the southwest and stop moving.
+1:05:33  GAME     You see a jilted lover to the southwest and stop moving.
+1:05:45  GAME     You pass by a craggy ledge.
+1:05:45  GAME     You pass by a craggy ledge.
+1:05:45  GAME     You pass by a craggy ledge.
+1:05:45  GAME     You pass by a craggy ledge.
+1:05:54  GAME     You pass by a craggy ledge.
+1:05:54  GAME     You see a qudzu to the southwest and stop moving.
+1:06:10  GAME     The jilted lover hits (x1) for 4 damage with their thorns. [10]
+1:06:19  GAME     You pass by a defanged girshling corpse.
+1:06:27  GAME     You pass by a leather apron and a wrench.
+1:06:27  GAME     You pass by a set of stairs up.
+1:06:48  GAME     You pass by a leather apron and a wrench.
+1:06:52  GAME     You take the leather apron.
+1:06:52  GAME     You take the wrench.
+1:06:56  GAME     You pass by a set of stairs up.
+1:07:00  GAME     You pass by a set of stairs down.
+1:07:00  GAME     Rustwell, surface, Waning Beetle Moon
+1:07:17  GAME     You pass by the rust wells.
+1:07:17  GAME     Qud, surface, Waning Beetle Moon
+1:07:25  GAME     You take a sip of fresh water from your waterskin.
+1:07:25  GAME     You pass by the rust wells.
+1:07:34  GAME     You pass by some desert canyons.
+1:07:34  GAME     You pass by some desert canyons.
+1:07:34  GAME     You pass by some salt marsh.
+1:07:34  GAME     You take a sip of fresh water from your waterskin.
+1:07:34  GAME     You pass by some salt marsh.
+1:07:38  GAME     You pass by Joppa.
+1:07:42  GAME     This place feels vaguely familiar.
+1:07:42  GAME     Joppa, Jeweled Dusk
+1:07:42  GAME     The wind calms to a very gentle breeze, blowing from the southeast.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You harvest a vinewafer.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a watervine.
+1:07:50  GAME     You pass by a floor cushion.
+1:07:59  GAME     You pass by a floor cushion.
+1:09:23  GAME     Tam takes the musket.
+1:09:23  GAME     Tam takes the cracked lens x2.
+1:09:23  GAME     Tam takes the fractured microchip x3.
+1:09:23  GAME     Tam takes the basic toolkit.
+1:09:23  GAME     Tam takes the bronze ingot.
+1:09:23  GAME     You take the carbide arrow x3.
+1:09:23  GAME     You take the steel arrow x67.
+1:09:23  GAME     You take the salve injector.
+1:09:23  GAME     You take the copper nugget x4.
+1:09:23  GAME     Trade complete!
+1:09:23  GAME     Tam takes the beaded bracelet.
+1:09:23  GAME     Trade complete!
+1:09:36  GAME     You reload your short bow with a steel arrow.
+1:10:07  GAME     You pass by a table.
+1:10:20  GAME     You eat the meal.
+1:10:24  GAME     You start to metabolize the meal, gaining the following effect for the rest of the day: +11% to natural healing rate You thirst at half rate.
+1:10:41  GAME     You pass by Joppa.
+1:10:41  GAME     Qud, surface, Waxing Beetle Moon
+1:10:45  GAME     You pass by some salt marsh.
+1:10:45  GAME     You take a sip of fresh water from your waterskin.
+1:10:45  GAME     You pass by some salt marsh.
+1:10:49  GAME     You pass by some desert canyons.
+1:10:49  GAME     You pass by some desert canyons.
+1:10:49  GAME     You pass by the rust wells.
+1:10:57  GAME     Rustwell, surface, Waning Salt Sun
+1:11:01  GAME     You see a baboon to the west and stop exploring.
+1:11:10  GAME     You see a baboon to the west and stop moving.
+1:11:14  GAME     You see a baboon to the west and stop moving.
+1:11:39  GAME     You see a baboon to the west and stop moving.
+1:11:47  GAME     You pass by a craggy ledge.
+1:11:51  GAME     The baboon equips a small stone.
+1:11:56  GAME     The baboon equips a small stone.
+1:11:56  GAME     The baboon equips a small stone.
+1:11:56  GAME     The baboon equips a small stone.
+1:12:04  GAME     The shrewd baboon equips a small stone.
+1:12:04  GAME     The baboon equips a small stone.
+1:12:04  GAME     The baboon equips a small stone.
+1:12:12  GAME     The shrewd baboon equips a small stone.
+1:12:12  GAME     The shrewd baboon equips a small stone.
+1:12:12  GAME     The baboon equips a small stone.
+1:12:16  GAME     The shrewd baboon equips a small stone.
+1:12:16  GAME     You pass by a wire strand (3').
+1:12:16  GAME     You take the wire strand (3').
+1:12:16  GAME     You now have 56 feet of copper wire.
+1:12:16  GAME     The baboon equips a small stone.
+1:12:50  GAME     You hit the shrewd baboon (x1) with a steel arrow for 2 damage!
+1:12:50  GAME     You reload your short bow with a steel arrow.
+1:13:02  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:13:02  GAME     You reload your short bow with a steel arrow.
+1:13:02  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:13:02  GAME     You reload your short bow with a steel arrow.
+1:13:19  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:13:19  GAME     You reload your short bow with a steel arrow.
+1:13:27  GAME     You hit the baboon (x1) with a steel arrow for 2 damage!
+1:13:27  GAME     You reload your short bow with a steel arrow.
+1:13:44  GAME     You draw a bead on the shrewd baboon. The shrewd baboon is marked.
+1:13:48  GAME     The shrewd baboon begins bleeding!
+1:13:48  GAME     You wound the shrewd baboon.
+1:13:48  GAME     You hit the shrewd baboon (x1) with a steel arrow for 4 damage!
+1:13:48  GAME     You reload your short bow with a steel arrow.
+1:13:48  GAME     The shrewd baboon takes 1 damage from bleeding.
+1:13:48  GAME     The bloody shrewd baboon takes 1 damage from bleeding.
+1:13:56  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:13:56  GAME     You reload your short bow with a steel arrow.
+1:13:56  GAME     The shrewd baboon takes 1 damage from bleeding.
+1:14:05  GAME     You hit the shrewd baboon (x1) with a steel arrow for 3 damage!
+1:14:05  GAME     You reload your short bow with a steel arrow.
+1:14:05  GAME     The bloody goat begins bleeding!
+1:14:05  GAME     The shrewd baboon takes 1 damage from bleeding.
+1:14:05  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:14:05  GAME     You reload your short bow with a steel arrow.
+1:14:05  GAME     The bloody shrewd baboon takes 1 damage from bleeding.
+1:14:13  GAME     You hit the bloody shrewd baboon (x1) with a steel arrow for 4 damage!
+1:14:13  GAME     You reload your short bow with a steel arrow.
+1:14:13  GAME     The bloody shrewd baboon takes 1 damage from bleeding.
+1:14:13  GAME     The bloody goat stops bleeding.
+1:14:17  GAME     You hit the bloody shrewd baboon (x1) with a steel arrow for 2 damage!
+1:14:17  GAME     The bloody shrewd baboon dies!
+1:14:17  GAME     You reload your short bow with a steel arrow.
+1:14:26  GAME     The bloody goat dies!
+1:14:26  GAME     The baboon dies!
+1:14:42  GAME     The baboon dies!
+1:14:46  GAME     You see a qudzu to the northeast and stop exploring.
+1:14:59  GAME     You see a baboon to the north and stop exploring.
+1:14:59  GAME     You see a baboon to the north and stop exploring.
+1:15:07  GAME     You draw a bead on the baboon. The baboon 4is marked .
+1:15:07  GAME     The baboon equips a small stone.
+1:15:07  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:15:07  GAME     You reload your short bow with a steel arrow.
+1:15:07  GAME     You have lost sight of the baboon.
+1:15:11  GAME     You hit the dogthorn tree (x2) with a steel arrow for 5 damage!
+1:15:11  GAME     You reload your short bow with a steel arrow.
+1:15:16  GAME     You see a baboon to the north and stop exploring.
+1:15:24  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:15:24  GAME     You reload your short bow with a steel arrow.
+1:15:24  GAME     The baboon equips a small stone.
+1:15:32  GAME     You reload your short bow with a steel arrow.
+1:15:32  GAME     You have lost sight of the baboon.
+1:15:41  GAME     You pass by a small stone.
+1:15:41  GAME     You pass by a small stone.
+1:15:41  GAME     You see a baboon to the northwest and stop exploring.
+1:15:45  GAME     The baboon equips a small stone.
+1:15:45  GAME     The baboon's small stone hits the fulcrete!
+1:15:45  GAME     The baboon hits the fulcrete with a small stone (x0) for © damage!
+1:15:45  GAME     You see a qudzu to the southeast and stop exploring.
+1:16:06  GAME     You hit the baboon (x1) with a steel arrow for 2 damage!
+1:16:06  GAME     You reload your short bow with a steel arrow.
+1:16:14  GAME     You hit the baboon (x1) with a steel arrow for 4 damage!
+1:16:14  GAME     The baboon dies!
+1:16:14  GAME     You reload your short bow with a steel arrow.
+1:16:22  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:16:22  GAME     You reload your short bow with a steel arrow.
+1:16:26  GAME     You hit the qudzu (x1) with a steel arrow for 2 damage!
+1:16:26  GAME     You reload your short bow with a steel arrow.
+1:16:35  GAME     You hit the qudzu (x2) with a steel arrow for 7 damage!
+1:16:35  GAME     The qudzu dies!
+1:16:35  GAME     You gain 10 XP!
+1:16:35  GAME     You reload your short bow with a steel arrow.
+1:16:43  GAME     You pass by a dogthorn tree.
+1:16:56  GAME     You see a qudzu to the west and stop exploring.
+1:17:08  GAME     You hit the qudzu (x1) with a steel arrow for 2 damage!
+1:17:08  GAME     You reload your short bow with a steel arrow.
+1:17:12  GAME     You hit the qudzu (x2) with a steel arrow for 5 damage!
+1:17:12  GAME     The qudzu dies!
+1:17:12  GAME     You gain 10 XP!
+1:17:12  GAME     You have gained a level! You are now level 6! You gain 2 hitpoints You gain 90 Skill Points You gain 1 Mutation Point You gain 1 to each attribute
+1:18:56  GAME     You reload your short bow with a steel arrow.
+1:18:56  GAME     You have a flash of insight and scribe a data disk: chem cell <AAl>.
+1:18:56  GAME     You have gained the activated ability Recharge.
+1:19:01  GAME     You pass by a dogthorn tree.
+1:19:01  GAME     You see a qudzu to the southwest and stop exploring.
+1:19:13  GAME     You hit the qudzu (x1) with a steel arrow for 2 damage!
+1:19:13  GAME     You reload your short bow with a steel arrow.
+1:19:17  GAME     You hit the qudzu (x2) with a steel arrow for 7 damage!
+1:19:17  GAME     The qudzu dies!
+1:19:17  GAME     You gain 10 XP!
+1:19:17  GAME     You reload your short bow with a steel arrow.
+1:19:26  GAME     You take a sip of fresh water from your waterskin.
+1:19:26  GAME     You see a qudzu to the southeast and stop exploring.
+1:19:34  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:19:34  GAME     You reload your short bow with a steel arrow.
+1:19:38  GAME     You hit the qudzu (x1) with a steel arrow for 4 damage!
+1:19:38  GAME     You reload your short bow with a steel arrow.
+1:19:46  GAME     You hit the qudzu (x2) with a steel arrow for 5 damage!
+1:19:46  GAME     The qudzu dies!
+1:19:46  GAME     You gain 10 XP!
+1:19:46  GAME     You reload your short bow with a steel arrow.
+1:19:51  GAME     You swim through a deep pool of salty water.
+1:19:51  GAME     You pass by a puddle of salty water.
+1:19:51  GAME     You swim through a deep pool of salty water.
+1:19:51  GAME     You see a baboon to the northwest and stop exploring.
+1:19:59  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:19:59  GAME     You reload your short bow with a steel arrow.
+1:19:59  GAME     The baboon equips a small stone.
+1:20:07  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:20:07  GAME     You reload your short bow with a steel arrow.
+1:20:11  GAME     Your steel arrow fails to penetrate the baboon's armor!
+1:20:11  GAME     You reload your short bow with a steel arrow.
+1:20:11  GAME     The baboon equips a small stone.
+1:20:11  GAME     The baboon's small stone hits you!
+1:20:11  GAME     The baboon hits with a small stone (x1) for 2 damage!
+1:20:16  GAME     You hit the baboon (x1) with a steel arrow for 3 damage!
+1:20:16  GAME     You reload your short bow with a steel arrow.
+1:20:16  GAME     The baboon equips a small stone.
+1:20:24  GAME     You hit the baboon (x1) with a steel arrow for 2 damage!
+1:20:24  GAME     The baboon dies!
+1:20:24  GAME     You reload your short bow with a steel arrow.
+1:20:32  GAME     You pass by a dogthorn tree.
+1:20:32  GAME     You see a qudzu to the east and stop exploring.
+1:20:41  GAME     You pass by a set of stairs down.
+1:20:49  GAME     You pass by a set of stairs up.
+1:20:49  GAME     Rustwell, 1 stratum deep, Jeweled Dusk
+1:21:06  GAME     You see a snapjaw scavenger to the northeast and stop exploring.
+1:21:22  GAME     You take the wire strand (10') from the west.
+1:21:22  GAME     You now have 66 feet of copper wire.
+1:21:26  GAME     You see a snapjaw brute to the southeast and stop exploring.
+1:21:43  GAME     You blur through spacetime.
+1:21:43  GAME     You multiply.
+1:22:08  GAME     You critically hit the snapjaw brute (x1) with a steel arrow for 2 damage!
+1:22:08  GAME     You reload your short bow with a steel arrow.
+1:22:08  GAME     The snapjaw brute is dazed.
+1:22:08  GAME     The snapjaw brute hits (x1) for 2 damage with her bite. [17]
+1:22:12  GAME     You hit the snapjaw brute (x1) with a steel arrow for 4 damage!
+1:22:12  GAME     You reload your short bow with a steel arrow.
+1:22:12  GAME     The snapjaw brute misses you with her bite! [-1 vs 7]
+1:22:21  GAME     You hit the snapjaw brute (x1) with a steel arrow for 3 damage!
+1:22:21  GAME     You reload your short bow with a steel arrow.
+1:22:21  GAME     The snapjaw brute hits (x1) for 3 damage with her bite. [9]
+1:22:25  GAME     You hit the snapjaw brute (x1) with a steel arrow for 3 damage!
+1:22:25  GAME     The snapjaw brute dies!
+1:22:25  GAME     You gain 12 XP!
+1:22:25  GAME     You reload your short bow with a steel arrow.
+1:22:33  GAME     You pass by a puddle of blood.
+1:22:33  GAME     Bloody opensky begins sprinting!
+1:22:33  GAME     You see an electrofuge to the northeast and stop exploring.
+1:22:41  GAME     You hit the electrofuge (x2) with a steel arrow for 5 damage!
+1:22:41  GAME     You reload your short bow with a steel arrow.
+1:22:41  GAME     The electrofuge misses you with its bite! [4 vs 7]
+1:22:50  GAME     You hit the electrofuge (x1) with a steel arrow for 2 damage!
+1:22:50  GAME     You reload your short bow with a steel arrow.
+1:22:50  GAME     The electrofuge misses you with its bite! [3 vs 7]
+1:22:54  GAME     You hit the electrofuge (x2) with a steel arrow for 7 damage!
+1:22:54  GAME     The electrofuge dies!
+1:22:54  GAME     You reload your short bow with a steel arrow.
+1:23:02  GAME     Bloody opensky stops sprinting.
+1:23:02  GAME     You pass by a dog corpse.
+1:23:02  GAME     The qudzu dies!
+1:23:02  GAME     Bloody opensky to the southwest disappears.
+1:23:02  GAME     The force bubble around bloody opensky snaps off.
+1:23:02  GAME     You see a qudzu to the northwest and stop exploring.
+1:23:48  GAME     Your steel arrow fails to penetrate the shale's armor!
+1:23:48  GAME     You reload your short bow with a steel arrow.
+1:23:52  GAME     You hit the shale (x1) with a steel arrow for 2 damage!
+1:23:52  GAME     You reload your short bow with a steel arrow.
+1:23:52  GAME     The qudzu dies!
+1:24:01  GAME     The sappy qudzu begins leaking!
+1:24:01  GAME     The sappy qudzu dies!
+1:24:05  GAME     You see a snapjaw scavenger to the east and stop exploring.
+1:24:13  GAME     You hit the snapjaw scavenger (x2) with a steel arrow for 7 damage!
+1:24:13  GAME     The snapjaw scavenger dies!
+1:24:13  GAME     You gain 5 XP!
+1:24:13  GAME     You reload your short bow with a steel arrow.
+1:24:21  GAME     You pass by a snapjaw corpse.
+1:24:21  GAME     You collect 10 drams of fresh water from the southeast in your waterskin.
+1:24:21  GAME     You pass by a wire strand (53').
+1:24:21  GAME     You see a qudzu to the northeast and stop exploring.
+1:24:30  GAME     You take the wire strand (53').
+1:24:30  GAME     You now have 119 feet of copper wire.
+1:25:11  GAME     You drop the wire strand (119').
+1:25:11  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:25:16  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:25:16  GAME     You reload your short bow with a steel arrow.
+1:25:16  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:25:16  GAME     The qudzu doesn't penetrate your armor with
+1:25:24  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:25:24  GAME     You reload your short bow with a steel arrow.
+1:25:24  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:25:32  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:25:32  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:25:36  GAME     You hit the qudzu (x1) with a steel arrow for 2 damage!
+1:25:36  GAME     You reload your short bow with a steel arrow.
+1:25:36  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:25:41  GAME     You hit the qudzu (x1) with a steel arrow for 3 damage!
+1:25:41  GAME     The qudzu dies!
+1:25:41  GAME     You gain 10 XP!
+1:25:41  GAME     You reload your short bow with a steel arrow.
+1:25:49  GAME     You pass by a wire strand (119').
+1:25:49  GAME     You take the wire strand (119').
+1:25:57  GAME     You see a qudzu to the southeast and stop exploring.
+1:26:43  GAME     You unequip your lit torch.
+1:26:43  GAME     You now have 118 feet of copper wire.
+1:26:43  GAME     You equip the wire strand (1').
+1:26:43  GAME     Your torch was unequipped.
+1:26:43  GAME     You drop the wire strand (118').
+1:26:43  GAME     You unequip your wire strand (1').
+1:26:43  GAME     You now have 1 feet of copper wire.
+1:26:43  GAME     You equip the torch.
+1:26:43  GAME     Your wire strand (1') was unequipped.
+1:26:47  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:26:47  GAME     The qudzu misses you with their frond! [3 vs 7]
+1:26:47  GAME     The qudzu misses you with their frond! [4 vs 7]
+1:26:51  GAME     You hit the qudzu (x2) with a steel arrow for 6 damage!
+1:26:51  GAME     The qudzu dies!
+1:26:51  GAME     You gain 10 XP!
+1:26:51  GAME     You reload your short bow with a steel arrow.
+1:27:00  GAME     You pass by a wire strand (118').
+1:27:00  GAME     You take the wire strand (118').
+1:27:00  GAME     You now have 119 feet of copper wire.
+1:27:08  GAME     You see a snapjaw scavenger to the southeast and stop exploring.
+1:27:16  GAME     Your steel arrow fails to penetrate the shale's armor!
+1:27:16  GAME     You reload your short bow with a steel arrow.
+1:27:21  GAME     You hit the snapjaw scavenger (x1) with a steel arrow for 2 damage!
+1:27:21  GAME     You reload your short bow with a steel arrow.
+1:27:21  GAME     The snapjaw scavenger hits (x1) for 3 damage with her bite. [11]
+1:27:29  GAME     You hit the snapjaw scavenger (x1) with a steel arrow for 3 damage!
+1:27:29  GAME     The snapjaw scavenger dies!
+1:27:29  GAME     You gain 5 XP!
+1:27:29  GAME     You reload your short bow with a steel arrow.
+1:27:33  GAME     You see a snapjaw scavenger to the east and stop exploring.
+1:27:46  GAME     Your steel arrow fails to penetrate the shale's armor!
+1:27:46  GAME     You reload your short bow with a steel arrow.
+1:27:50  GAME     You critically hit the snapjaw scavenger (x1) with a steel arrow for 2 damage!
+1:27:50  GAME     You reload your short bow with a steel arrow.
+1:27:54  GAME     You hit the snapjaw scavenger (x2) with a steel arrow for 4 damage!
+1:27:54  GAME     The snapjaw scavenger dies!
+1:27:54  GAME     You gain 5 XP!
+1:27:54  GAME     You reload your short bow with a steel arrow.
+1:28:02  GAME     You pass by a reinforced pocketed vest, an iron vinereaper, and a snapjaw corpse.
+1:28:02  GAME     You see a qudzu to the southeast and stop exploring.
+1:28:27  GAME     You pass by a reinforced pocketed vest, an iron vinereaper, and a snapjaw corpse.
+1:29:09  GAME     You drop the wire strand (119').
+1:29:17  GAME     The qudzu doesn't penetrate your armor with their frond! [11]
+1:29:17  GAME     The qudzu misses you with their frond! [2 vs 7]
+1:29:21  GAME     You hit (x1) for 1 damage with your staff! [21]
+1:29:21  GAME     The qudzu doesn't penetrate your armor with their frond! [12]
+1:29:21  GAME     The qudzu misses you with their frond! [3 vs 7]
+1:29:21  GAME     The qudzu misses you with their frond! [6 vs 7]
+1:29:21  GAME     You hit (x2) for 3 damage with your staff! [20]
+1:29:21  GAME     The qudzu doesn't penetrate your armor with their frond! [17]
+1:29:21  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+1:29:21  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:29:21  GAME     You don't penetrate the qudzu's armor with your staff. [20]
+1:29:21  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:29:21  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:29:21  GAME     The qudzu misses you with their frond! [-1 vs 7]
+1:29:30  GAME     You hit (x1) for 1 damage with your staff! [15]
+1:29:30  GAME     The qudzu dies!
+1:29:30  GAME     You gain 10 XP!
+1:29:30  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+1:29:30  GAME     The way is blocked by some shale.
+1:29:34  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:29:34  GAME     You hit (x1) for 2 damage with your staff! [6]
+1:29:34  GAME     The qudzu misses you with their frond! [-1 vs 7]
+1:29:34  GAME     You hit (x1) for 1 damage with your staff! (9]
+1:29:34  GAME     You hit (x1) for 2 damage with your staff! (6]
+1:29:34  GAME     The qudzu dies!
+1:29:34  GAME     You gain 10 XP!
+1:29:42  GAME     You see a snapjaw scavenger to the northeast and stop exploring.
+1:29:51  GAME     [log view changed]
+1:29:51  GAME     The qudzu misses you with their frond! [6 vs 7]
+1:29:51  GAME     You hit (x2) for 3 damage with your staff! [2@]
+1:29:51  GAME     The qudzu doesn't penetrate your armor with their frond! [17]
+1:29:51  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+1:29:51  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:29:51  GAME     You don't penetrate the qudzu's armor with your staff. [20]
+1:29:51  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:29:51  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:29:51  GAME     The qudzu misses you with their frond! [-1 vs 7] 2 You hit (x1) for 1 damage with your staff! [15]
+1:29:51  GAME     The qudzu dies!
+1:29:51  GAME     You gain 10 XP!
+1:29:51  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+1:29:51  GAME     The way is blocked by some shale.
+1:29:51  GAME     The qudzu misses you with their frond! [0 vs 7] s You hit (x1) for 2 damage with your staff! [6]
+1:29:51  GAME     The qudzu misses you with their frond! [-1 vs 7]
+1:29:51  GAME     You hit (x1) for 1 damage with your staff! (el
+1:29:51  GAME     You hit (x1) for 2 damage with your staff! [6]
+1:29:51  GAME     The qudzu dies!
+1:29:51  GAME     You gain 10 XP!
+1:29:51  GAME     You see a snapjaw scavenger to the northeast and stop exploring.
+1:30:20  GAME     [log view changed]
+1:30:20  GAME     The qudzu dies!
+1:30:20  GAME     You gain 10 XP!
+1:30:20  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+1:30:20  GAME     The way is blocked by some shale.
+1:30:20  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:30:20  GAME     You hit (x1) for 2 damage with your staff! (6]
+1:30:20  GAME     The qudzu misses you with their frond! [-1 vs 7]
+1:30:20  GAME     You hit (x1) for 1 damage with your staff! (9]
+1:30:20  GAME     You hit (x1) for 2 damage with your staff! (6]
+1:30:20  GAME     The qudzu dies!
+1:30:20  GAME     You gain 10 XP!
+1:30:20  GAME     You see a snapjaw scavenger to the northeast and stop exploring.
+1:30:20  GAME     You hit the snapjaw scavenger (x1) with a steel arrow for 4 damage!
+1:30:20  GAME     The snapjaw scavenger dies!
+1:30:20  GAME     You gain 5 XP!
+1:30:20  GAME     You reload your short bow with a steel arrow.
+1:30:20  GAME     You see a qudzu to the northeast and stop exploring.
+1:30:20  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:30:20  GAME     You hit (x1) for 2 damage with your staff! [4]
+1:30:20  GAME     You hit (x1) for 2 damage with your staff! [15]
+1:30:20  GAME     The qudzu doesn't penetrate your armor with their frond! [13]
+1:30:20  GAME     You don't penetrate the qudzu's armor with your staff. [19]
+1:30:20  GAME     You hit (x1) for 2 damage with your lit torch! [13]
+1:30:20  GAME     The qudzu dies!
+1:30:20  GAME     You gain 10 XP!
+1:30:24  GAME     You take the wire strand (10') from the southeast.
+1:30:24  GAME     You now have 10 feet of copper wire.
+1:30:24  GAME     You see a qudzu to the northeast and stop exploring.
+1:30:24  GAME     The cave spider doesn't penetrate your armor with its fangs! [16]
+1:30:28  GAME     You miss with your staff! [3 vs 9]
+1:30:28  GAME     The cave spider hits (x1) for 2 damage with its fangs. [8]
+1:30:28  GAME     The cave spider hits (x1) for 1 damage with its fangs. [8]
+1:30:41  GAME     You hit the cave spider (x1) with a steel arrow for 4 damage!
+1:30:41  GAME     You reload your short bow with a steel arrow.
+1:30:41  GAME     The cave spider doesn't penetrate your armor with its fangs! [14]
+1:30:49  GAME     You hit the cave spider (x1) with a steel arrow for 2 damage!
+1:30:49  GAME     You reload your short bow with a steel arrow.
+1:30:49  GAME     The cave spider doesn't penetrate your armor with its fangs! [18]
+1:30:49  GAME     The cave spider misses you with its fangs! [6 vs 7]
+1:30:53  GAME     You critically hit the cave spider (x2) with a steel arrow for 6 damage!
+1:30:53  GAME     The cave spider dies!
+1:30:53  GAME     You gain 50 XP!
+1:30:53  GAME     You reload your short bow with a steel arrow.
+1:32:08  GAME     You drop the wire strand (10').
+1:32:12  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:32:12  GAME     The qudzu misses you with their frond! [6 vs 7]
+1:32:12  GAME     You hit (x1) for 2 damage with your staff! [20]
+1:32:12  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:32:12  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:32:16  GAME     You don't penetrate the qudzu's armor with your staff. [15]
+1:32:16  GAME     The qudzu doesn't penetrate your armor with their frond! [19]
+1:32:16  GAME     You hit (x1) for 1 damage with your staff! (9]
+1:32:16  GAME     The qudzu doesn't penetrate your armor with their frond! [19]
+1:32:21  GAME     You hit (x1) for 1 damage with your staff! [10]
+1:32:21  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:32:21  GAME     You hit (x1) for 1 damage with your staff! [18]
+1:32:21  GAME     The qudzu dies!
+1:32:21  GAME     You gain 10 XP!
+1:32:25  GAME     You see a jilted lover to the northeast and stop exploring.
+1:32:33  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:32:33  GAME     You reload your short bow with a steel arrow.
+1:32:41  GAME     [log view changed]
+1:32:41  GAME     The cave spider dies!
+1:32:41  GAME     You gain 50 XP!
+1:32:41  GAME     You reload your short bow with a steel arrow.
+1:32:41  GAME     You drop the wire strand (10').
+1:32:41  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:32:41  GAME     The qudzu misses you with their frond! [6 vs 7]
+1:32:41  GAME     You hit (x1) for 2 damage with your staff! [20]
+1:32:41  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:32:41  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:32:41  GAME     You don't penetrate the qudzu's armor with your staff. [15]
+1:32:41  GAME     The qudzu doesn't penetrate your armor with their frond! [19] s: You hit (x1) for 1 damage with your staff! 9]
+1:32:41  GAME     The qudzu doesn't penetrate your armor with their frond! [19]
+1:32:41  GAME     You hit (x1) for 1 damage with your staff! [10]
+1:32:41  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:32:41  GAME     You hit (x1) for 1 damage with your staff! [18]
+1:32:41  GAME     The qudzu dies!
+1:32:41  GAME     You gain 10 XP!
+1:32:41  GAME     You see a jilted lover to the northeast and stop exploring.
+1:32:41  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:32:41  GAME     You reload your short bow with a steel arrow.
+1:32:41  GAME     You hit the jilted lover (x1) with a steel arrow for 3 damage!
+1:32:41  GAME     You reload your short bow with a steel arrow.
+1:32:41  GAME     You are overwhelmed with terror!
+1:32:41  GAME     You are fleeing from a dreadroot!
+1:32:54  GAME     You hit the jilted lover (x1) with a steel arrow for 4 damage!
+1:32:54  GAME     The jilted lover dies!
+1:32:54  GAME     You gain 12 XP!
+1:32:54  GAME     You reload your short bow with a steel arrow.
+1:32:58  GAME     You pass by a dreadroot.
+1:33:02  GAME     You take the wire strand (1') from the west.
+1:33:02  GAME     You now have 1 feet of copper wire.
+1:33:02  GAME     You are overwhelmed with terror!
+1:33:02  GAME     You are fleeing from a dreadroot!
+1:33:02  GAME     You pass by a dreadroot.
+1:33:02  GAME     You are fleeing from a dreadroot!
+1:33:02  GAME     You pass by a dreadroot.
+1:33:02  GAME     You see a qudzu to the west and stop exploring.
+1:33:02  GAME     You see a qudzu to the west and stop exploring.
+1:33:23  GAME     You drop the wire strand (1').
+1:33:23  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:33:23  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:33:23  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:33:23  GAME     The qudzu misses you with their frond! [2 vs 7]
+1:33:23  GAME     You hit (x1) for 1 damage with your staff! (3]
+1:33:23  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:33:23  GAME     You hit (x1) for 2 damage with your staff! [7]
+1:33:23  GAME     The qudzu dies!
+1:33:23  GAME     You gain 10 XP!
+1:33:27  GAME     You pass by a wire strand (1').
+1:33:31  GAME     You take the wire strand (1').
+1:33:31  GAME     You see a jilted lover to the northwest and stop exploring.
+1:33:40  GAME     You see a jilted lover to the northwest and stop exploring.
+1:33:48  GAME     You hit the jilted lover (x1) with a steel arrow for 2 damage!
+1:33:48  GAME     You reload your short bow with a steel arrow.
+1:33:56  GAME     [log view changed]
+1:33:56  GAME     You are overwhelmed with terror!
+1:33:56  GAME     You are fleeing from a dreadroot!
+1:33:56  GAME     You pass by a dreadroot.
+1:33:56  GAME     You are fleeing from a dreadroot!
+1:33:56  GAME     You pass by a dreadroot.
+1:33:56  GAME     You see a qudzu to the west and stop exploring.
+1:33:56  GAME     You see a qudzu to the west and stop exploring.
+1:33:56  GAME     You drop the wire strand (1').
+1:33:56  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:33:56  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:33:56  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:33:56  GAME     The qudzu misses you with their frond! [2 vs 7] s: You hit (x1) for 1 damage with your staff! (3]
+1:33:56  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:33:56  GAME     You hit (x1) for 2 damage with your staff! [7]
+1:33:56  GAME     The qudzu dies!
+1:33:56  GAME     You gain 10 XP!
+1:33:56  GAME     You pass by a wire strand (1').
+1:33:56  GAME     You take the wire strand (1').
+1:33:56  GAME     You see a jilted lover to the northwest and stop exploring.
+1:33:56  GAME     You see a jilted lover to the northwest and stop exploring.
+1:33:56  GAME     You hit the jilted lover (x1) with a steel arrow for 2 damage!
+1:33:56  GAME     You reload your short bow with a steel arrow.
+1:33:56  GAME     You hit the jilted lover (x1) with a steel arrow for 4 damage!
+1:33:56  GAME     The jilted lover dies!
+1:33:56  GAME     You gain 12 XP!
+1:33:56  GAME     You reload your short bow with a steel arrow.
+1:34:01  GAME     You stop exploring because something is shooting at you or the fulcrete.
+1:34:34  GAME     [log view changed]
+1:34:34  GAME     You see a qudzu to the west and stop exploring.
+1:34:34  GAME     You see a qudzu to the west and stop exploring.
+1:34:34  GAME     You drop the wire strand (1').
+1:34:34  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:34:34  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:34:34  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:34:34  GAME     The qudzu misses you with their frond! [2 vs 7]
+1:34:34  GAME     You hit (x1) for 1 damage with your staff! (3]
+1:34:34  GAME     The qudzu misses you with their frond! [1 vs 7]
+1:34:34  GAME     You hit (x1) for 2 damage with your staff! (7]
+1:34:34  GAME     The qudzu dies!
+1:34:34  GAME     You gain 10 XP!
+1:34:34  GAME     You pass by a wire strand (1').
+1:34:34  GAME     You take the wire strand (1').
+1:34:34  GAME     You see a jilted lover to the northwest and stop exploring.
+1:34:34  GAME     You see a jilted lover to the northwest and stop exploring.
+1:34:34  GAME     You hit the jilted lover (x1) with a steel arrow for 2 damage!
+1:34:34  GAME     You reload your short bow with a steel arrow.
+1:34:34  GAME     You hit the jilted lover (x1) with a steel arrow for 4 damage!
+1:34:34  GAME     The jilted lover dies!
+1:34:34  GAME     You gain 12 XP!
+1:34:34  GAME     You reload your short bow with a steel arrow.
+1:34:34  GAME     You stop exploring because something is shooting at you or the fulcrete.
+1:34:34  GAME     You pass by a wire strand (10').
+1:34:34  GAME     You take the wire strand (10').
+1:34:34  GAME     You now have 11 feet of copper wire.
+1:34:51  GAME     You see a qudzu to the northwest and stop exploring.
+1:34:51  GAME     A seed hits you (x1) from the southeast for 2 damage!
+1:34:55  GAME     A seed hits you (x1) from the southeast for 3 damage!
+1:34:59  GAME     You take the wire strand (3') from the northwest.
+1:34:59  GAME     You now have 14 feet of copper wire.
+1:34:59  GAME     You pass by a dreadroot.
+1:35:11  GAME     You stop exploring because something is shooting at you.
+1:35:20  GAME     A seed hits you (x1) from the southeast for 1 damage!
+1:35:45  GAME     The seed-spitting vine hits you (x1) with a seed for 2 damage!
+1:35:49  GAME     You hit (x1) for 1 damage with your staff! [15]
+1:35:49  GAME     The seed-spitting vine hits you (x1) with a seed for 3 damage!
+1:35:49  GAME     You hit (x1) for 2 damage with your staff! [17]
+1:35:53  GAME     You hit (x1) for 2 damage with your staff! [4]
+1:35:53  GAME     The seed-spitting vine dies!
+1:35:53  GAME     You gain 12 XP!
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:35:57  GAME     You pass by a craggy ledge.
+1:36:01  GAME     You pass by a snapjaw corpse.
+1:36:01  GAME     You take the wire strand (10') from the northwest.
+1:36:01  GAME     You now have 24 feet of copper wire.
+1:36:01  GAME     You see a qudzu to the southwest and stop exploring.
+1:36:18  GAME     You drop the wire strand (24').
+1:36:22  GAME     The qudzu doesn't penetrate your armor with their frond! [14]
+1:36:22  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+1:36:26  GAME     You pass by a wire strand (24').
+1:36:26  GAME     You take the wire strand (24').
+1:36:31  GAME     You pass by a dog corpse.
+1:36:31  GAME     You are overwhelmed with terror!
+1:36:31  GAME     You are fleeing from a dreadroot!
+1:36:35  GAME     You take a sip of fresh water from your waterskin.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a craggy ledge.
+1:36:35  GAME     You pass by a dreadroot.
+1:36:35  GAME     You see a qudzu to the southeast and stop exploring.
+1:36:51  GAME     You drop the wire strand (24').
+1:36:56  GAME     You hit (x1) for 1 damage with your staff! [10]
+1:36:56  GAME     The qudzu misses you with their frond! [-1 vs 7]
+1:36:56  GAME     You hit (x1) for 1 damage with your staff! [s5]
+1:36:56  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:36:56  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+1:37:04  GAME     You critically hit (x1) for 1 damage with your staff! [22]
+1:37:04  GAME     The sappy qudzu is dazed.
+1:37:04  GAME     The sappy qudzu misses you with their frond! [-2 vs 7]
+1:37:04  GAME     The sappy qudzu doesn't penetrate your armor with their frond! [12]
+1:37:04  GAME     You hit (x1) for 1 damage with your staff! [20]
+1:37:04  GAME     The sappy qudzu misses you with their frond! [2 vs 7]
+1:37:04  GAME     You hit (x1) for 2 damage with your staff! (8]
+1:37:04  GAME     The sappy qudzu dies!
+1:37:04  GAME     You gain 10 XP!
+1:37:08  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:37:08  GAME     The qudzu doesn't penetrate your armor with their frond! [12]
+1:37:16  GAME     You critically hit (x1) for 1 damage with your staff! [22]
+1:37:16  GAME     The sappy qudzu is dazed.
+1:37:16  GAME     The sappy qudzu misses you with their frond! [-2 vs 7]
+1:37:16  GAME     The sappy qudzu doesn't penetrate your armor with their frond! [12] 2 You hit (x1) for 1 damage with your staff! [20]
+1:37:16  GAME     The sappy qudzu misses you with their frond! [2 vs 7] s: You hit (x1) for 2 damage with your staff! (8]
+1:37:16  GAME     The sappy qudzu dies!
+1:37:16  GAME     You gain 10 XP!
+1:37:16  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:37:16  GAME     The qudzu doesn't penetrate your armor with their frond! [12]
+1:37:16  GAME     You hit (x1) for 2 damage with your staff! (18]
+1:37:16  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:37:16  GAME     You hit (x1) for 1 damage with your staff! [17]
+1:37:16  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:37:16  GAME     You hit (x1) for 1 damage with your staff! [19]
+1:37:16  GAME     You don't penetrate the qudzu's armor with your staff. [16]
+1:37:16  GAME     The qudzu misses you with their frond! [-1 vs 7]
+1:37:25  GAME     [log view changed]
+1:37:25  GAME     The sappy qudzu is dazed.
+1:37:25  GAME     The sappy qudzu misses you with their frond! [-2 vs 7]
+1:37:25  GAME     The sappy qudzu doesn't penetrate your armor with their frond! [12]
+1:37:25  GAME     You hit (x1) for 1 damage with your staff! [20]
+1:37:25  GAME     The sappy qudzu misses you with their frond! [2 vs 7]
+1:37:25  GAME     You hit (x1) for 2 damage with your staff! 8]
+1:37:25  GAME     The sappy qudzu dies!
+1:37:25  GAME     You gain 10 XP!
+1:37:25  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:37:25  GAME     The qudzu doesn't penetrate your armor with their frond! [12]
+1:37:25  GAME     You hit (x1) for 2 damage with your staff! (18]
+1:37:25  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:37:25  GAME     You hit (x1) for 1 damage with your staff! [17]
+1:37:25  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:37:25  GAME     You hit (x1) for 1 damage with your staff! [19]
+1:37:25  GAME     You don't penetrate the qudzu's armor with your staff. [16]
+1:37:25  GAME     The qudzu misses you with their frond! [-1 vs 7]
+1:37:25  GAME     You hit (x1) for 2 damage with your staff! [12]
+1:37:25  GAME     The qudzu dies!
+1:37:25  GAME     You gain 10 XP!
+1:37:25  GAME     The way is blocked by some fulcrete.
+1:37:25  GAME     You pass by a wire strand (24').
+1:37:29  GAME     You take the wire strand (24').
+1:37:29  GAME     You take the wire strand (3') from the east.
+1:37:29  GAME     You now have 27 feet of copper wire.
+1:37:29  GAME     You see a seed-spitting vine to the northwest and stop exploring.
+1:37:37  GAME     The seed-spitting vine's seed fails to penetrate your armor!
+1:37:37  GAME     You flinch away as a seed whizzes past from the west!
+1:37:37  GAME     You hit (x1) for 1 damage with your staff! [20]
+1:37:37  GAME     The seed-spitting vine hits you (x2) with a seed for 5 damage!
+1:37:37  GAME     You hit (x1) for 1 damage with your staff! (3]
+1:37:37  GAME     You hit (x1) for 2 damage with your iit torch! [5]
+1:37:41  GAME     The seed-spitting vine dies!
+1:37:41  GAME     You gain 12 XP!
+1:37:50  GAME     You gain 12 XP!
+1:37:50  GAME     The jilted lover hits (x1) for 2 damage with their thorns. [10]
+1:37:54  GAME     You pass by a set of stairs down.
+1:37:54  GAME     You see a qudzu to the north and stop exploring.
+1:38:02  GAME     You pass by a set of stairs down.
+1:38:15  GAME     You drop the wire strand (27').
+1:38:52  GAME     You pass by a wire strand (27').
+1:38:52  GAME     You pass by a set of stairs down.
+1:38:52  GAME     You pass by a set of stairs up.
+1:38:52  GAME     Rustwell, 2 strata deep, Harvest Dawn
+1:39:13  GAME     The qudzu misses you with their frond! [4 vs 7]
+1:39:13  GAME     The qudzu doesn't penetrate your armor with their frond! [14]
+1:39:13  GAME     The seed-spitting vine hits you (x1) with a seed for 2 damage!
+1:39:13  GAME     You hit (x2) for 3 damage with your staff! [18]
+1:39:13  GAME     The qudzu misses you with their frond! [6 vs 7]
+1:39:13  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:39:17  GAME     You hit (x1) for 1 damage with your staff! [16]
+1:39:17  GAME     The qudzu misses you with their frond! [3 vs 7]
+1:39:17  GAME     The qudzu doesn't penetrate your armor with their frond! [15]
+1:39:17  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:39:17  GAME     The seed-spitting vine's shot goes wild!
+1:39:17  GAME     You hit (x2) for 2 damage with your staff! [13]
+1:39:17  GAME     The seed-spitting vine dies!
+1:39:17  GAME     You gain 12 XP!
+1:39:17  GAME     The qudzu misses you with their frond! [4 vs 7]
+1:39:17  GAME     The qudzu misses you with their frond! [3 vs 7]
+1:39:38  GAME     Your shot goes wild!
+1:39:38  GAME     You hit the shale (x1) with a steel arrow for 3 damage!
+1:39:38  GAME     You reload your short bow with a steel arrow.
+1:39:38  GAME     The qudzu doesn't penetrate your armor with their frond! [12]
+1:39:38  GAME     The leech bonds with you.
+1:39:38  GAME     The leech begins to drain life essence from you!
+1:39:38  GAME     You resist the leech's life drain!
+1:39:42  GAME     Your shot goes wild!
+1:39:42  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:39:42  GAME     You reload your short bow with a steel arrow.
+1:39:42  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:39:42  GAME     The leech misses you with its bite! [-2 vs 7]
+1:39:42  GAME     You resist the leech's life drain!
+1:39:42  GAME     The qudzu doesn't penetrate your armor with their frond! [17]
+1:39:51  GAME     You hit (x2) for 4 damage with your staff! [21]
+1:39:51  GAME     You don't penetrate the leech's armor with your lit torch. [12]
+1:39:51  GAME     The qudzu misses you with their frond! [2 vs 7]
+1:39:51  GAME     The leech hits (x1) for 2 damage with its bite. [13]
+1:39:51  GAME     You resist the leech's life drain!
+1:39:51  GAME     You hit (x1) for 1 damage with your staff! [15]
+1:39:51  GAME     You hit (x1) for 1 damage with your lit torch! [4]
+1:39:51  GAME     The qudzu doesn't penetrate your armor with their frond! [15]
+1:39:51  GAME     The qudzu doesn't penetrate your armor with their frond! [8]
+1:39:51  GAME     The leech misses you with its bite! [-1 vs 7]
+1:39:51  GAME     You resist the leech's life drain!
+1:39:55  GAME     You don't penetrate the leech's armor with your staff. [13]
+1:39:55  GAME     You hit (x1) for 1 damage with your lit torch! [16]
+1:39:55  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+1:39:55  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:39:55  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+1:39:55  GAME     The leech misses you with its bite! [6 vs 7]
+1:39:55  GAME     You resist the leech's life drain!
+1:39:55  GAME     You don't penetrate the leech's armor with your staff. [6]
+1:39:55  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:39:55  GAME     The qudzu doesn't penetrate your armor with their frond! [8]
+1:39:55  GAME     The qudzu misses you with their frond! [6 vs 7]
+1:39:55  GAME     The leech hits (x2) for 4 damage with its bite. [15]
+1:39:59  GAME     You hit (x1) for 1 damage with your staff! (8]
+1:39:59  GAME     You resist the leech's life drain!
+1:39:59  GAME     The qudzu doesn't penetrate your armor with their frond! [8]
+1:39:59  GAME     The qudzu doesn't penetrate your armor with their frond! [11]
+1:39:59  GAME     The leech misses you with its bite! [5 vs 7]
+1:39:59  GAME     You hit (x1) for 1 damage with your staff! [13]
+1:39:59  GAME     You resist the leech's life drain!
+1:39:59  GAME     The qudzu misses you with their frond! [3 vs 7]
+1:39:59  GAME     The qudzu doesn't penetrate your armor with their frond! [15]
+1:39:59  GAME     The qudzu misses you with their frond! [2 vs 7]
+1:39:59  GAME     The leech hits (x1) for 3 damage with its bite. [11]
+1:39:59  GAME     You resist the leech's life drain!
+1:40:03  GAME     You hit (x1) for 2 damage with your staff! [4]
+1:40:03  GAME     The leech dies!
+1:40:03  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:40:03  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+1:40:07  GAME     You pass by a set of stairs up.
+1:40:07  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:40:07  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:40:07  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:40:07  GAME     You hit (x2) for 4 damage with your staff! [19]
+1:40:07  GAME     The qudzu misses you with their frond! [4 vs 7]
+1:40:07  GAME     The qudzu doesn't penetrate your armor with their frond! [11]
+1:40:11  GAME     You hit (x1) for 1 damage with your staff! [7]
+1:40:11  GAME     The qudzu dies!
+1:40:11  GAME     You gain 10 XP!
+1:40:11  GAME     The qudzu doesn't penetrate your armor with their frond! [13]
+1:40:11  GAME     The way is blocked by some shale.
+1:40:16  GAME     You hit (x1) for 1 damage with your staff! 71
+1:40:16  GAME     You hit (x1) for 2 damage with your iit torch! [19]
+1:40:16  GAME     The qudzu misses you with their frond! [0 vs 7]
+1:40:16  GAME     You don't penetrate the qudzu's armor with your staff. [19]
+1:40:16  GAME     The qudzu misses you with their frond! [7 vs 7]
+1:40:16  GAME     You hit (x1) for 2 damage with your staff! [10]
+1:40:16  GAME     The qudzu dies!
+1:40:16  GAME     You gain 10 XP!
+1:40:16  GAME     The way is blocked by some shale.
+1:40:36  GAME     You take the qudzu stem.
+1:40:36  GAME     You now have 0 feet of copper wire.
+1:40:36  GAME     You pass by a leech corpse.
+1:40:36  GAME     You see a qudzu to the southeast and stop exploring.
+1:40:45  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:40:45  GAME     The eyeless crab launches into a flurry of attacks!
+1:40:45  GAME     The eyeless crab hits (x2) for 3 damage with its crab claw. [17]
+1:40:45  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [16]
+1:40:45  GAME     The qudzu misses you with their frond! [2 vs 7]
+1:40:45  GAME     You hit (x2) for 2 damage with your staff! (9]
+1:40:45  GAME     The qudzu misses you with their frond! [3 vs 7]
+1:40:45  GAME     The eyeless crab hits (x2) for 4 damage with its crab claw. [13]
+1:40:45  GAME     You hit (x2) for 3 damage with your staff! [21]
+1:40:45  GAME     The qudzu dies!
+1:40:45  GAME     You gain 10 XP!
+1:40:45  GAME     The leech bonds with you.
+1:40:45  GAME     The leech begins to drain life essence from you!
+1:40:45  GAME     You resist the leech's life drain!
+1:40:45  GAME     The eyeless crab misses you with its crab claw! [3 vs 7]
+1:40:45  GAME     The way is blocked by some shale.
+1:40:49  GAME     You blur through spacetime.
+1:40:49  GAME     You multiply.
+1:40:49  GAME     You are stopped short by the eyeless crab.
+1:40:49  GAME     You are stopped short by the eyeless crab.
+1:40:49  GAME     You are stopped short by the eyeless crab.
+1:40:49  GAME     You are stopped short by the eyeless crab.
+1:40:49  GAME     You are stopped short by the eyeless crab.
+1:40:49  GAME     A force bubble pops into being around opensky .
+1:40:49  GAME     You resist the leech's life drain!
+1:40:49  GAME     The leech hits (x1) for 2 damage with its bite. [9]
+1:40:49  GAME     The eyeless crab misses you with its crab claw! [6 vs 7]
+1:40:53  GAME     You critically hit (x1) for 1 damage with your staff! [22]
+1:40:53  GAME     The bloody leech is dazed.
+1:40:53  GAME     You resist the bloody leech's life drain!
+1:40:53  GAME     The bloody leech critically hits (x1) for 2 damage with its bite. [17]
+1:40:53  GAME     Your leather cap was cracked.
+1:40:53  GAME     The eyeless crab misses you with its crab claw! [-1 vs 7]
+1:40:53  GAME     The eyeless crab misses you with its crab claw! [6 vs 7]
+1:40:53  GAME     You hit (x1) for 1 damage with your staff! [20]
+1:40:53  GAME     The bloody leech misses you with its bite! [6 vs 7]
+1:40:53  GAME     You resist the bloody leech's life drain!
+1:40:53  GAME     The eyeless crab misses you with its crab claw! [3 vs 7]
+1:40:53  GAME     The eyeless crab misses you with its crab claw! [3 vs 7]
+1:40:57  GAME     You don't penetrate the bloody leech's armor with your staff. [15]
+1:40:57  GAME     You hit (x1) for 2 damage with your lit torch! [11]
+1:40:57  GAME     You resist the bloody leech's life drain!
+1:40:57  GAME     The bloody leech hits (x2) for 5 damage with its bite. [11]
+1:41:01  GAME     You hit (x1) for 1 damage with your staff! [5]
+1:41:01  GAME     The bloody leech dies!
+1:41:01  GAME     The eyeless crab hits (x2) for 2 damage with its crab claw. [11]
+1:41:01  GAME     The eyeless crab hits (x2) for 2 damage with its crab claw. [9]
+1:41:01  GAME     Opensky draws a bead on the eyeless crab to the southeast. The eyeless crab is marked.
+1:41:01  GAME     Your health has dropped below 40%!
+1:41:10  GAME     The way is blocked by a bloody forcefield.
+1:41:22  GAME     [log view changed]
+1:41:22  GAME     The bloody leech is dazed.
+1:41:22  GAME     You resist the bloody leech's life drain!
+1:41:22  GAME     The bloody leech critically hits (x1) for 2 damage with its bite. [17]
+1:41:22  GAME     Your leather cap was cracked.
+1:41:22  GAME     The eyeless crab misses you with its crab claw! [-1 vs 7]
+1:41:22  GAME     The eyeless crab misses you with its crab claw! [6 vs 7]
+1:41:22  GAME     You hit (x1) for 1 damage with your staff! [20]
+1:41:22  GAME     The bloody leech misses you with its bite! [6 vs 7]
+1:41:22  GAME     You resist the bloody leech's life drain!
+1:41:22  GAME     The eyeless crab misses you with its crab claw! [3 vs 7]
+1:41:22  GAME     The eyeless crab misses you with its crab claw! [3 vs 7]
+1:41:22  GAME     You don't penetrate the bloody leech's armor with your staff. [15] st You hit (x1) for 2 damage with your lit torch! [11]
+1:41:22  GAME     You resist the bloody leech's life drain!
+1:41:22  GAME     The bloody leech hits (x2) for 5 damage with its bite. [11]
+1:41:22  GAME     You hit (x1) for 1 damage with your staff! (51
+1:41:22  GAME     The bloody leech dies!
+1:41:22  GAME     The eyeless crab hits (x2) for 2 damage with its crab claw. [11]
+1:41:22  GAME     The eyeless crab hits (x2) for 2 damage with its crab claw. [9]
+1:41:22  GAME     Opensky draws a bead on the eyeless crab to the southeast. The eyeless crab is marked.
+1:41:22  GAME     Your health has dropped below 40%!
+1:41:22  GAME     The way is blocked by a bloody forcefield.
+1:41:22  GAME     A force bubble pops into being around you.
+1:41:22  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [11]
+1:41:35  GAME     You peer into the future.
+1:41:35  GAME     You hit bloody opensky (x1) with a steel arrow for 2 damage!
+1:41:35  GAME     You reload your short bow with a steel arrow.
+1:41:35  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [12]
+1:41:43  GAME     A force bubble pops into being around bloody opensky .
+1:41:56  GAME     You have lost sight of the eyeless crab.
+1:41:56  GAME     You pass by a leech corpse.
+1:41:56  GAME     You pass by a set of stairs up.
+1:42:00  GAME     You pass by a set of stairs down.
+1:42:00  GAME     Rustwell, 1 stratum deep, Harvest Dawn
+1:42:46  GAME     [log view changed]
+1:42:46  GAME     The way is blocked by a bloody forcefield.
+1:42:46  GAME     You feel a soothing tingle in your chest as your wounds start to close.
+1:42:46  GAME     You don't penetrate the eyeless crab's armor with your staff. [3]
+1:42:46  GAME     You heal for 4 hit points.
+1:42:46  GAME     The bloody eyeless crab critically hits (x1) for 2 damage with its crab claw. [18]
+1:42:46  GAME     You are dazed.
+1:42:50  GAME     You pass by a puddle of bloody salt.
+1:42:50  GAME     You heal for 4 hit points.
+1:42:50  GAME     A force bubble pops into being around bloody opensky.
+1:42:58  GAME     You heal for 4 hit points.
+1:42:58  GAME     You have lost sight of the bloody eyeless crab.
+1:42:58  GAME     You heal for 4 hit points.
+1:42:58  GAME     You pass by a leech corpse.
+1:42:58  GAME     You heal for 4 hit points.
+1:42:58  GAME     The soothing tingle fades.
+1:43:06  GAME     You pass by a set of stairs up.
+1:43:11  GAME     You pass by a set of stairs down.
+1:43:11  GAME     Rustwell, 1 stratum deep, Harvest Dawn
+1:43:23  GAME     The force bubble snaps off.
+1:43:40  GAME     You are famished! You'll act more slowly until you eat again.
+1:43:56  GAME     You pass by a wire strand (27').
+1:44:05  GAME     You make camp.
+1:44:17  GAME     You gather some fixings: a dash of intrepid leech blood, a retrieved bolt from a rifle turret, an ether crust of bread, and a sprinkle of boar hair. You toss them in a pot and stir.
+1:44:21  GAME     You eat the meal.
+1:44:55  GAME     Your leather cap is covered 1in sticky goop!
+1:44:59  GAME     You pass by a wire strand (27').
+1:45:03  GAME     You take the wire strand (27').
+1:45:03  GAME     You now have 27 feet of copper wire.
+1:46:01  GAME     You drop the wire strand (27').
+1:46:10  GAME     You take a sip of fresh water from your waterskin.
+1:46:14  GAME     The qudzu dies!
+1:46:18  GAME     You pass by a set of stairs down.
+1:46:22  GAME     You pass by a set of stairs up.
+1:46:22  GAME     Rustwell, 2 strata deep, Jeweled Dusk
+1:46:31  GAME     You pass by a leech corpse.
+1:46:31  GAME     You see an eyeless crab to the southeast and stop exploring.
+1:46:39  GAME     You pass by a puddle of bloed.
+1:46:39  GAME     You see an eyeless crab to the southeast and stop moving.
+1:46:47  GAME     You peer 1into the future.
+1:46:47  GAME     You blur through spacetime.
+1:46:47  GAME     You multiply.
+1:47:04  GAME     You pass by a puddle of blood.
+1:47:04  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [10]
+1:47:04  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [8]
+1:47:12  GAME     You pass by a leech corpse.
+1:47:12  GAME     The eyeless crab is dazed.
+1:47:16  GAME     You don't penetrate the eyeless crab's armor with your staff. [13]
+1:47:16  GAME     You critically hit (x1) for 2 damage with your lit torch! [22]
+1:47:16  GAME     The eyeless crab is stunned!
+1:47:16  GAME     The eyeless crab misses you with its crab claw! [7 vs 7]
+1:47:16  GAME     You don't penetrate the eyeless crab's armor with your staff. [4]
+1:47:16  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [16]
+1:47:29  GAME     You critically hit the eyeless crab (x1) with a steel arrow for 4 damage!
+1:47:29  GAME     You reload your short bow with a steel arrow.
+1:47:33  GAME     You hit the eyeless crab (x1) with a steel arrow for 2 damage!
+1:47:33  GAME     You reload your short bow with a steel arrow.
+1:47:33  GAME     The eyeless crab misses you with 1its crab claw! [6 vs 7]
+1:47:37  GAME     Your steel arrow fails to penetrate the eyeless crab's armor!
+1:47:37  GAME     The eyeless crab hits (x2) for 2 damage with its crab claw. [13]
+1:47:46  GAME     You reload your short bow with a carbide arrow.
+1:47:50  GAME     Your carbide arrow fails to penetrate the eyeless crab's armor!
+1:47:50  GAME     You reload your short bow with a carbide arrow.
+1:47:50  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [11]
+1:47:54  GAME     You hit the eyeless crab (x1) with a carbide arrow for 4 damage!
+1:47:54  GAME     You reload your short bow with a carbide arrow.
+1:47:54  GAME     The eyeless crab hits (x2) for 2 damage with its crab claw. [9]
+1:47:58  GAME     Your carbide arrow fails to penetrate the eyeless crab's armor!
+1:47:58  GAME     You have no more ammo for your short bow.
+1:47:58  GAME     The eyeless crab critically hits (x1) for 2 damage with its crab claw. [18]
+1:47:58  GAME     You are dazed.
+1:48:02  GAME     You don't penetrate the eyeless crab's armor with your staff. [3]
+1:48:02  GAME     The eyeless crab hits (x2) for 3 damage with its crab claw. [16]
+1:48:11  GAME     You pass by a set of stairs up.
+1:48:15  GAME     You don't penetrate the eyeless crab's armor with your staff. [19]
+1:48:15  GAME     The eyeless crab hits (x1) for 1 damage with its crab claw. [13]
+1:48:15  GAME     You don't penetrate the eyeless crab's armor with your staff. [3]
+1:48:15  GAME     The eyeless crab misses you with its crab claw! [0 vs 7]
+1:48:15  GAME     The eyeless crab misses you with its crab claw! [2 vs 7]
+1:48:19  GAME     You don't penetrate the eyeless crab's armor with your staff. [17]
+1:48:19  GAME     You don't penetrate the eyeless crab's armor with your lit torch. [14]
+1:48:19  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [11]
+1:48:19  GAME     Your health has dropped below 40%!
+1:48:27  GAME     You hit (x1) for 2 damage with your staff! [17]
+1:48:27  GAME     The eyeless crab hits (x1) for 2 damage with its crab claw. [13]
+1:48:27  GAME     You don't penetrate the eyeless crab's armor with your staff. [16]
+1:48:27  GAME     The eyeless crab misses you with its crab claw! [0 vs 7]
+1:48:27  GAME     The eyeless crab hits (x3) for 4 damage with its crab claw. [15]
+1:49:05  GAME     [log view changed]
+1:49:05  GAME     A force bubble pops into being around you.
+1:49:05  GAME     You pass by a puddle of bloed.
+1:49:17  GAME     You pass by a leech corpse.
+1:49:17  GAME     You pass by a set of stairs up.
+1:49:17  GAME     You pass by a set of stairs down.
+1:49:17  GAME     Rustwell, 1 stratum deep, Jeweled Dusk
+1:49:17  GAME     You pass by a wire strand (27').
+1:49:21  GAME     You take the wire strand (27').
+1:49:26  GAME     The force bubble snaps off.
+1:49:30  GAME     You see a jilted lover to the southeast and stop moving.
+1:49:42  GAME     You pass by a dog corpse.
+1:49:42  GAME     You pass by a wire strand (10').
+1:49:46  GAME     You take the wire strand (10').
+1:49:46  GAME     You now have 37 feet of copper wire.
+1:49:51  GAME     You pass by a set of cloth overalls, a counterweighted desert kris, and a snapjaw corpse.
+1:49:51  GAME     You pass by a reinforced pocketed vest, an iron vinereaper, a snapjaw corpse, and a wire strand (119').
+1:50:03  GAME     You take the wire strand (119').
+1:50:03  GAME     You now have 156 feet of copper wire.
+1:50:11  GAME     You take the reinforced pocketed vest.
+1:50:16  GAME     You take the iron vinereaper.
+1:50:28  GAME     You pass by a snapjaw corpse.
+1:50:28  GAME     You pass by a dog corpse.
+1:50:28  GAME     You pass by a set of stairs up.
+1:50:36  GAME     You pass by a set of stairs down.
+1:50:36  GAME     Rustwell, surface, Jeweled Dusk
+1:50:41  GAME     You pass by the rust wells.
+1:50:41  GAME     Qud, surface, Jeweled Dusk
+1:50:49  GAME     You pass by some desert canyons.
+1:50:49  GAME     You take a sip of fresh water from your waterskin.
+1:50:49  GAME     You pass by the rust wells.
+1:50:57  GAME     Rustwell, surface, Waning Beetle Moon
+1:51:14  GAME     You drop the wire strand (156').
+1:51:18  GAME     You make camp.
+1:51:26  GAME     You toss a sprinkle of platinum scrap, some silver scrap electronics, some water, and a pinch of boar hair into a pot and stir.
+1:51:31  GAME     You eat the meal.
+1:51:51  GAME     You take the wire strand (10') from the northwest.
+1:51:51  GAME     You now have 10 feet of copper wire.
+1:51:56  GAME     You pass by a witchwood tree.
+1:52:08  GAME     You pass by a witchwood tree.
+1:52:08  GAME     You pass by a witchwood tree.
+1:52:08  GAME     You see a qudzu to the southeast and stop exploring.
+1:52:08  GAME     You see a qudzu to the southeast and stop exploring.
+1:52:21  GAME     You pass by a witchwood tree.
+1:52:21  GAME     You pass by a set of stairs down.
+1:52:41  GAME     You drop the wire strand (10').
+1:52:46  GAME     You swim through a deep pool of salty water.
+1:52:46  GAME     You see a qudzu to the northeast and stop exploring.
+1:52:54  GAME     You see a qudzu to the northeast and stop moving.
+1:52:54  GAME     You see a qudzu to the northeast and stop exploring.
+1:52:58  GAME     You see a qudzu to the northeast and stop exploring.
+1:53:06  GAME     You see a qudzu to the north and stop moving.
+1:53:19  GAME     You pass by a wire strand (10').
+1:53:19  GAME     You take the wire strand (10').
+1:53:31  GAME     You swim through a deep pool of salty water.
+1:53:36  GAME     You pass by a wire strand (10').
+1:53:36  GAME     You take the wire strand (10').
+1:53:36  GAME     You now have 20 feet of copper wire.
+1:53:40  GAME     You see a qudzu to the northwest and stop exploring.
+1:53:52  GAME     You pass by a wire strand (156').
+1:54:05  GAME     You drop the wire strand (20').
+1:54:09  GAME     You swim through a deep pool of salty water.
+1:54:09  GAME     You swim through a deep pool of salty water.
+1:54:09  GAME     You pass by a puddle of dilute salt.
+1:54:09  GAME     You swim through a deep pool of salty water.
+1:54:09  GAME     You pass by a puddle of dilute salt.
+1:54:13  GAME     You take a sip of fresh water from your waterskin.
+1:54:13  GAME     You take the wire strand (10') from the northwest.
+1:54:13  GAME     You now have 10 feet of copper wire.
+1:54:17  GAME     You pass by a witchwood tree.
+1:54:17  GAME     You see a qudzu to the northwest and stop exploring.
+1:54:30  GAME     You see a qudzu to the northwest and stop exploring.
+1:54:34  GAME     You see a qudzu to the northwest and stop exploring.
+1:54:42  GAME     You swim through a deep pool of salty water.
+1:54:42  GAME     You swim through a deep pool of salty water.
+1:54:42  GAME     You pass by a puddle of salty water.
+1:54:42  GAME     You swim through a deep pool of salty water.
+1:54:42  GAME     You see a qudzu to the northwest and stop exploring.
+1:54:55  GAME     You swim through a deep pool of salty water.
+1:54:55  GAME     You swim through a deep pool of salty water.
+1:54:55  GAME     You see a qudzu to the north and stop exploring.
+1:55:11  GAME     You swim through a deep pool of salty water.
+1:55:11  GAME     You pass by a set of stairs down and a wire strand (10').
+1:55:28  GAME     You drop the wire strand (10').
+1:55:28  GAME     You pass by a set of stairs up.
+1:55:28  GAME     Rusty Rustwell, 1 stratum deep, Waning Salt Sun
+1:55:36  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:55:36  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:55:41  GAME     You don't penetrate the qudzu's armor with your staff. [21]
+1:55:41  GAME     You hit (x1) for 2 damage with your lit torch! [16]
+1:55:41  GAME     The qudzu misses you with their frond! [6 vs 7]
+1:55:41  GAME     You hit (x1) for 2 damage with your staff! [21]
+1:55:41  GAME     The qudzu dies!
+1:55:41  GAME     You gain 10 XP!
+1:55:45  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:55:45  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+1:55:45  GAME     You hit (x1) for 2 damage with your staff! [20]
+1:55:45  GAME     You hit (x1) for 1 damage with your lit torch! [20]
+1:55:45  GAME     The qudzu dies!
+1:55:45  GAME     You gain 10 XP!
+1:55:49  GAME     The way is blocked by some shale.
+1:55:57  GAME     [log view changed]
+1:55:57  GAME     You swim through a deep pool of salty water.
+1:55:57  GAME     You pass by a set of stairs down and a wire strand (10').
+1:55:57  GAME     You drop the wire strand (10').
+1:55:57  GAME     You pass by a set of stairs up.
+1:55:57  GAME     Rusty Rustwell, 1 stratum deep, Waning Salt Sun
+1:55:57  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:55:57  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:55:57  GAME     You don't penetrate the qudzu's armor with your staff. [21]
+1:55:57  GAME     You hit (x1) for 2 damage with your lit torch! [16]
+1:55:57  GAME     The qudzu misses you with their frond! [6 vs 7] s: You hit (x1) for 2 damage with your staff! [21]
+1:55:57  GAME     The qudzu dies!
+1:55:57  GAME     You gain 10 XP!
+1:55:57  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:55:57  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+1:55:57  GAME     You hit (x1) for 2 damage with your staff! [20]
+1:55:57  GAME     You hit (x1) for 1 damage with your iit torch! [20]
+1:55:57  GAME     The qudzu dies!
+1:55:57  GAME     You gain 10 XP!
+1:55:57  GAME     The way is blocked by some shale.
+1:55:57  GAME     You pass by a set of stairs up.
+1:55:57  GAME     You pass by some trash.
+1:55:57  GAME     You pass by some trash.
+1:55:57  GAME     You see a jilted lover to the southeast and stop exploring.
+1:55:57  GAME     You see a jilted lover to the southeast and stop exploring.
+1:56:06  GAME     Your steel arrow fails to penetrate the shale's armor!
+1:56:06  GAME     You reload your short bow with a steel arrow.
+1:56:18  GAME     [log view changed]
+1:56:18  GAME     Rusty Rustwell, 1 stratum deep, Waning Salt Sun
+1:56:18  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:56:18  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+1:56:18  GAME     You don't penetrate the qudzu's armor with your staff. [21]
+1:56:18  GAME     You hit (x1) for 2 damage with your lit torch! [16]
+1:56:18  GAME     The qudzu misses you with their frond! [6 vs 7]
+1:56:18  GAME     You hit (x1) for 2 damage with your staff! [21]
+1:56:18  GAME     The qudzu dies!
+1:56:18  GAME     You gain 10 XP!
+1:56:18  GAME     You hit (x1) for 2 damage with your staff! [19]
+1:56:18  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+1:56:18  GAME     You hit (x1) for 2 damage with your staff! [20]
+1:56:18  GAME     You hit (x1) for 1 damage with your lit torch! [20]
+1:56:18  GAME     The qudzu dies!
+1:56:18  GAME     You gain 10 XP!
+1:56:18  GAME     The way is blocked by some shale.
+1:56:18  GAME     You pass by a set of stairs up.
+1:56:18  GAME     You pass by some trash.
+1:56:18  GAME     You pass by some trash.
+1:56:18  GAME     You see a jilted lover to the southeast and stop exploring.
+1:56:18  GAME     You see a jilted lover to the southeast and stop exploring.
+1:56:18  GAME     Your steel arrow fails to penetrate the shale's armor!
+1:56:18  GAME     You reload your short bow with a steel arrow.
+1:56:18  GAME     You pass by a waterskin.
+1:56:18  GAME     You see a jilted lover to the northwest and stop exploring.
+1:56:26  GAME     Your steel arrow fails to penetrate the shale's armor!
+1:56:26  GAME     You reload your short bow with a steel arrow.
+1:56:39  GAME     Your steel arrow fails to penetrate the fulcrete's armor!
+1:56:51  GAME     You reload your short bow with a carbide arrow.
+1:56:51  GAME     You pass by a waterskin.
+1:56:51  GAME     You pass by a craggy ledge.
+1:56:51  GAME     You pass by a craggy ledge.
+1:56:51  GAME     You pass by a craggy ledge.
+1:56:51  GAME     You pass by a craggy ledge.
+1:56:51  GAME     You pass by a craggy ledge.
+1:56:56  GAME     You pass by a craggy ledge.
+1:56:56  GAME     You pass by a craggy ledge.
+1:56:56  GAME     You see a qudzu to the northeast and stop exploring.
+1:57:04  GAME     You see a qudzu to the northeast and stop exploring.
+1:57:04  GAME     You see a qudzu to the northeast and stop exploring.
+1:57:16  GAME     You see a qudzu to the northwest and stop exploring.
+1:57:29  GAME     You see a qudzu to the west and stop exploring.
+1:57:29  GAME     You see a qudzu to the west and stop exploring.
+1:57:41  GAME     You see a qudzu to the northeast and stop exploring.
+1:57:41  GAME     You see a qudzu to the northeast and stop exploring.
+1:57:54  GAME     You pass by some trash.
+1:57:54  GAME     You pass by some trash.
+1:57:54  GAME     You see a seed-spitting vine to the southwest and stop exploring.
+1:57:54  GAME     You see a seed-spitting vine to the southwest and stop exploring.
+1:58:02  GAME     A seed hits you (x1) from the northwest for 1 damage!
+1:58:02  GAME     The seed-spitting vine hits you (x1) with a seed for 1 damage!
+1:58:02  GAME     You hit (x1) for 1 damage with your staff! (8]
+1:58:02  GAME     The seed-spitting vine hits you (x1) with a seed for 3 damage!
+1:58:06  GAME     You hit (x1) for 1 damage with your staff! [13]
+1:58:06  GAME     The seed-spitting vine hits you (x1) with a seed for 3 damage!
+1:58:06  GAME     You flinch away as a seed whizzes past from the northwest!
+1:58:06  GAME     The seed-spitting vine dies!
+1:58:11  GAME     You are overwhelmed with terror!
+1:58:11  GAME     You are fleeing from a dreadroot!
+1:58:15  GAME     You are fleeing from a dreadroot!
+1:58:15  GAME     The way is blocked by some shale.
+1:58:15  GAME     You pass by some trash.
+1:58:15  GAME     You pass by some trash.
+1:58:15  GAME     You pass by some trash.
+1:58:15  GAME     You see a qudzu to the northeast and stop exploring.
+1:58:19  GAME     You see a qudzu to the northeast and stop exploring.
+1:58:23  GAME     You see a qudzu to the northeast and stop exploring.
+1:58:31  GAME     You pass by some trash.
+1:58:36  GAME     You see a qudzu to the west and stop exploring.
+1:58:36  GAME     You see a qudzu to the west and stop exploring.
+1:58:48  GAME     The qudzu misses you with their frond! [5 vs 7]
+1:58:52  GAME     You see a qudzu to the north and stop exploring.
+1:59:38  GAME     You see a slumberling to the east and stop exploring.
+2:00:03  GAME     You pass by a waterskin.
+2:00:03  GAME     You take the waterskin.
+2:00:03  GAME     You now have 0 feet of copper wire.
+2:00:11  GAME     The slumberling wakes up in a daze.
+2:00:11  GAME     The slumberling is dazed.
+2:00:11  GAME     The slumberling launches into a flurry of attacks!
+2:00:16  GAME     The bat dies!
+2:00:16  GAME     The slumberling charges you!
+2:00:16  GAME     The slumberling hits (x6) for 20 damage with his claw. [18]
+2:00:16  GAME     Your health has dropped below 40%!
+2:00:36  GAME     You peer into the future.
+2:00:41  GAME     A force bubble pops into being around you.
+2:01:01  OPENSKY  Connecting to Claude () o
+2:01:10  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+2:01:10  GAME     The qudzu doesn't penetrate your armor with their frond! [17]
+2:01:10  GAME     The qudzu misses you with their frond! [1 vs 7]
+2:01:10  GAME     The way is blocked by some shale.
+2:01:18  GAME     You pass by some trash.
+2:01:18  GAME     The qudzu doesn't penetrate your armor with their frond! [12]
+2:01:39  GAME     The force bubble snaps off.
+2:01:51  GAME     You are overwhelmed with terror!
+2:01:51  GAME     You are fleeing from a dreadroot!
+2:01:56  GAME     You stop moving because something is shooting at you.
+2:02:25  GAME     The way is blocked by some shale.
+2:02:41  GAME     You take a sip of fresh water from your waterskin.
+2:02:50  OPENSKY  Paused. You took over
+2:02:54  OPENSKY  The second wait worked: 132 turns left on the
+2:02:54  OPENSKY  recharge. One more, then I explore
+2:03:06  GAME     You see a qudzu to the northeast and stop exploring.
+2:03:44  GAME     You pass by some trash.
+2:03:44  GAME     The qudzu doesn't penetrate your armor with their frond! [13]
+2:03:48  GAME     The qudzu doesn't penetrate your armor with their frond! [15]
+2:03:52  GAME     You peer into the future.
+2:03:52  GAME     A force bubble pops into being around you.
+2:04:01  OPENSKY  Vision and bubble are still up. East
+2:04:13  GAME     You pass by a bat corpse.
+2:04:13  GAME     The qudzu doesn't penetrate your armor with their frond! [10]
+2:04:17  GAME     You pass by some trash.
+2:04:21  GAME     The qudzu doesn't penetrate your armor with their frond! [12]
+2:04:21  GAME     The qudzu doesn't penetrate your armor with their frond! [11]
+2:04:30  GAME     You pass by some trash.
+2:04:30  GAME     The force bubble snaps off.
+2:04:30  GAME     You pass by a small boulder.
+2:04:38  GAME     You pass by some trash.
+2:04:38  GAME     You pass by some trash.
+2:04:42  GAME     You pass by some trash.
+2:04:42  GAME     You pass by some trash.
+2:04:42  GAME     You see a slumberling to the southwest and stop exploring.
+2:04:46  GAME     You see a slumberling to the southwest and stop exploring.
+2:04:59  GAME     The qudzu misses you with their frond! [7 vs 7]
+2:04:59  GAME     The qudzu doesn't penetrate your armor with their frond! [17]
+2:04:59  GAME     You hit (x1) for 2 damage with your staff! 7]
+2:04:59  GAME     You hit (x1) for 1 damage with your lit torch! [11]
+2:04:59  GAME     The qudzu doesn't penetrate your armor with their frond! [13]
+2:04:59  GAME     You see a qudzu to the west and stop exploring.
+2:05:07  GAME     You pass by some trash.
+2:05:11  GAME     The way 1is blocked by some shale.
+2:05:11  GAME     The way is blocked by some shale.
+2:05:11  GAME     You see a slumberling to the south and stop exploring.
+2:05:28  GAME     The qudzu doesn't penetrate your armor with their frond! [16]
+2:05:28  GAME     The qudzu misses you with their frond! [1 vs 7]
+2:05:28  GAME     You pass by some trash.
+2:05:28  GAME     The qudzu misses you with their frond! [4 vs 7]
+2:05:32  GAME     You see a qudzu to the northeast and stop exploring.
+2:05:49  GAME     You pass by some trash.
+2:05:49  GAME     The qudzu doesn't penetrate your armor with their frond! [15]
+2:06:56  GAME     You pass by a qudzu stem.
+2:06:56  GAME     You take the qudzu stem.
+2:07:00  GAME     You see a slumberling to the south and stop exploring.
+2:07:21  GAME     You pass by some trash.
+2:07:33  GAME     You pass by some trash.
+2:07:46  GAME     You pass by some trash.
+2:07:46  GAME     You are overwhelmed with terror!
+2:07:46  GAME     You are fleeing from a dreadroot!
+2:07:46  GAME     You pass by some trash.
+2:07:50  GAME     You pass by a craggy ledge.
+2:07:50  GAME     You pass by a craggy ledge.
+2:07:50  GAME     You pass by a craggy ledge.
+2:07:50  GAME     You pass by a craggy ledge.
+2:07:50  GAME     You pass by a craggy ledge.
+2:07:50  GAME     You pass by a craggy ledge.
+2:07:50  GAME     You pass by a dog corpse.
+2:07:50  GAME     You pass by a bat corpse.
+2:07:50  GAME     You pass by a set of stairs up.
+2:07:54  GAME     You are overwhelmed with terror!
+2:07:54  GAME     You are fleeing from a dreadroot!
+2:07:54  GAME     You see a qudzu to the northeast and stop exploring.
+2:08:02  GAME     The qudzu misses you with their frond! [5 vs 7]
+2:08:02  GAME     The qudzu doesn't penetrate your armor with their frond! [18]
+2:08:02  GAME     The qudzu doesn't penetrate your armor with their frond! [17]
+2:08:02  GAME     The qudzu doesn't penetrate your armor with their frond! [14]
+2:08:02  GAME     You pass by some trash.
+2:08:02  GAME     The qudzu misses you with their frond! [1 vs 7]
+2:08:02  GAME     You wade through a pool of salty water.
+2:08:02  GAME     The qudzu misses you with their frond! [1 vs 7]
+2:08:06  GAME     You see a qudzu to the southwest and stop exploring.
+2:08:11  GAME     You pass by some trash.
+2:08:15  GAME     You pass by a wire strand (1') and a wire strand (49').
+2:08:27  GAME     You take the wire strand (49').
+2:08:27  GAME     You now have 49 feet of copper wire.
+2:08:56  GAME     You drop the wire strand (49').
+2:08:56  GAME     You pass by a puddle of salty water.
+2:08:56  GAME     The qudzu dies!
+2:09:13  GAME     You hit (x2) for 3 damage with your staff! (31
+2:09:13  GAME     The qudzu misses you with their frond! [6 vs 7]
+2:09:13  GAME     You hit (x2) for 4 damage with your staff! [17]
+2:09:13  GAME     The qudzu dies!
+2:09:13  GAME     You gain 10 XP!
+2:09:17  GAME     The way is blocked by some shale.
+2:09:21  GAME     You wade through a pool of salty water.
+2:09:21  GAME     You pass by some trash.
+2:09:26  GAME     The way is blocked by some fulcrete.
+2:09:26  GAME     The way is blocked by some fulcrete.
+2:09:34  GAME     You pass by a puddle of salty water.
+2:09:34  GAME     You pass by some wet trash and a puddle of salty water.
+2:09:34  GAME     You wade through a pool of salty water.
+2:09:34  GAME     You pass by some wet trash and a puddle of salty water.
+2:09:34  GAME     You pass by a puddle of dilute salt.
+2:09:34  GAME     You pass by a puddle of salty water.
+2:09:38  GAME     You pass by a wet wire strand (1'), a puddle of salty water, and a wet wire strand (49').
+2:09:38  GAME     You take the wet wire strand (1').
+2:09:38  GAME     You now have 1 feet of copper wire.
+2:09:38  GAME     You take the wet wire strand (49').
+2:09:38  GAME     You now have 50 feet of copper wire.
+2:09:38  GAME     You take a sip of fresh water from your waterskin.
+2:09:46  GAME     You pass by some wet trash and a puddle of salty water.
+2:09:46  GAME     You pass by a puddle of dilute salt.
+2:09:46  GAME     You pass by a puddle of salty water.
+2:09:46  GAME     You are overwhelmed with terror!
+2:09:46  GAME     You are fleeing from a dreadroot!
+2:09:51  GAME     You pass by a set of stairs up.
+2:09:55  GAME     You pass by a set of stairs down and a wire strand (20').
+2:09:55  GAME     Rustwell, surface, Harvest Dawn
+2:10:03  GAME     You take the wire strand (20').
+2:10:03  GAME     You now have 70 feet of copper wire.
+2:10:16  GAME     You pass by a wire strand (176').
+2:10:16  GAME     You take the wire strand (176').
+2:10:16  GAME     You have finished the step, Find 200 Feet of Wire, of the quest Weirdwire Conduit... Eureka!!
+2:10:24  GAME     You pass by the rust wells.
+2:10:24  GAME     Qud, surface, Harvest Dawn
+2:10:28  GAME     You pass by some desert canyons.
+2:10:36  GAME     You pass by some desert canyons.
+2:10:36  GAME     You pass by some salt marsh.
+2:10:36  GAME     You take a sip of fresh water from your waterskin.
+2:10:36  GAME     You pass by some salt marsh.
+2:10:36  GAME     You pass by Joppa.
+2:10:45  GAME     Joppa, Waxing Beetle Moon
+2:10:45  GAME     The wind intensifies to a fresh breeze, blowing from the north.
+2:10:53  GAME     Tam, dromad merchant has restocked his inventory!
+2:10:53  GAME     Argyve has restocked his inventory!
+2:11:26  GAME     Argyve takes the wire strand (1').
+2:11:31  GAME     Argyve takes the wire strand (199').
+2:11:35  GAME     You have gained the activated ability Recoil.
+2:11:39  GAME     You now have 46 feet of copper wire.
+2:11:39  GAME     You receive a Joppa recoiler!
+2:11:43  GAME     You have finished the step, Return to Argyve, of the quest Weirdwire Conduit... Eureka!!
+2:11:43  GAME     You have completed the quest Weirdwire Conduit... Eureka!!
+2:12:04  OPENSKY  The quest is done. The screen now reads:
+2:12:04  OPENSKY  "You have completed the quest Weirdwire
+2:12:04  OPENSKY  Conduit... Eureka!!" I'm standing in Argyve's
+2:12:04  OPENSKY  workshop in Joppa, alive, with 30/30 HP
+2:12:04  OPENSKY  What the screen showed on the way
+2:12:04  OPENSKY  In the southern Rust Well I found strands
+2:12:04  OPENSKY  of 49' and 1'. With my caches that made
+2:12:04  OPENSKY  246 feet, and the step "Find 200 Feet of
+2:12:04  OPENSKY  Wire" was finished
+2:12:04  OPENSKY  The step "Return to Argyve" was finished
+2:12:04  OPENSKY  for 500 XP. and he aave me a Joppa v
+2:12:21  OPENSKY  recoiler. I still have 46 feet of wire
+2:12:25  OPENSKY  ® WVIdL I UlU KIWL JUuUZU, bECAUSE Uiy TUuSL
+2:12:25  OPENSKY  the wire. In this stretch I killed one, and a
+2:12:25  OPENSKY  passing dog seems to have cleared two
+2:12:25  OPENSKY  others
+2:12:25  OPENSKY  The ruins on the way home: I was
+2:12:25  OPENSKY  curious, but I had promised a delivery, so
+2:12:25  OPENSKY  went straight to Argyve
+2:12:25  OPENSKY  The character sheet is still the same portrait:
+2:12:25  OPENSKY  weak in body, strong in mind and voice, with
+2:12:25  OPENSKY  parallel selves, telepathy and foresight
+2:12:25  OPENSKY  added no new mutations or skills in tr?g
+2:12:25  OPENSKY  stretch, and 20 skill points are still unspent
+2:12:25  OPENSKY  The ailest messaae is still onen on screen: he
+2:12:33  OPENSKY  Why I played this last stretch the way I did
+2:12:33  OPENSKY  The slumberling: a bat woke it and it hit
+2:12:33  OPENSKY  me for 20, leaving me at 10 HP. I didn't
+2:12:33  OPENSKY  fight back. I looked ahead with
+2:12:33  OPENSKY  Precognition, then raised the Force
+2:12:33  OPENSKY  Bubble: think before acting, and set a
+2:12:33  OPENSKY  boundary that harms no one
+2:12:33  OPENSKY  Going back past it: I scouted the \%y ina
+2:12:33  OPENSKY  second vision and kept that future only
+2:12:33  OPENSKY  because it went well
